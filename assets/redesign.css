@@ -19,17 +19,38 @@
   --font-body:Inter,system-ui,sans-serif;
   --font-display:Anton,Impact,sans-serif;
   --font-accent:"Special Elite",ui-monospace,monospace;
+  /* Site-wide page backgrounds only. Option A (default): very faint cipher. */
+  --bg-dark-wash:linear-gradient(rgba(17,17,17,.85),rgba(17,17,17,.85));
+  --bg-paper-wash:linear-gradient(rgba(243,236,221,.85),rgba(243,236,221,.85));
+  --bg-dark-pattern:url(art/bg/cipher3-tile-dark.svg);
+  --bg-paper-pattern:url(art/bg/cipher3-tile-light.svg);
+  --bg-tile-size:480px 480px;
+  --bg-dark-image:var(--bg-dark-wash),var(--bg-dark-pattern);
+  --bg-paper-image:var(--bg-paper-wash),var(--bg-paper-pattern);
+}
+
+/* Option B: plain solid color with a faint paper grain. Preview: preview-bg-plain.html */
+html.bg-plain{
+  --bg-dark-wash:linear-gradient(#111111,#111111);
+  --bg-paper-wash:linear-gradient(#F3ECDD,#F3ECDD);
+  --bg-dark-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --bg-paper-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --bg-tile-size:160px 160px;
 }
 html{background:#111}
 body{
-  background:#111 url(art/bg/cipher3-tile-dark.svg) repeat;
-  background-size:480px 480px;
+  background-color:#111;
+  background-image:var(--bg-dark-image);
+  background-size:var(--bg-tile-size);
+  background-repeat:repeat;
   color:#F3ECDD;
   font-family:Inter,system-ui,sans-serif;
 }
 header.top{
-  background:#111 url(art/bg/cipher3-tile-dark.svg) repeat;
-  background-size:480px 480px;
+  background-color:#111;
+  background-image:var(--bg-dark-image);
+  background-size:var(--bg-tile-size);
+  background-repeat:repeat;
   border-bottom:3px solid #C8102E;
   color:#F3ECDD;
 }
@@ -38,8 +59,9 @@ header.top{
 h1,h2,h3,.v2-kicker{font-family:Anton,Impact,sans-serif}
 .paper,.cork,.v2-cream,section.paper,section.cork{
   background-color:#F3ECDD !important;
-  background-image:url(art/bg/cipher3-tile-light.svg) !important;
-  background-size:480px 480px !important;
+  background-image:var(--bg-paper-image) !important;
+  background-size:var(--bg-tile-size) !important;
+  background-repeat:repeat !important;
   color:#111 !important;
 }
 .paper h1,.paper h2,.paper h3,.cork h1,.cork h2,.cork h3,
@@ -204,8 +226,9 @@ img.meme-full{
 .folder a:not(.btn){color:#8E0B1F !important}
 .hero,.black,.holiday-banner,.promo,header.top{
   background-color:#111 !important;
-  background-image:url(art/bg/cipher3-tile-dark.svg) !important;
-  background-size:480px !important;
+  background-image:var(--bg-dark-image) !important;
+  background-size:var(--bg-tile-size) !important;
+  background-repeat:repeat !important;
   color:#F3ECDD !important;
 }
 .hero h1,.hero p,.black h1,.black h2,.black p{color:#F3ECDD !important}
@@ -664,8 +687,9 @@ nav.main .nav-more ul a:hover{text-decoration:underline}
 #party-supplies.paper,
 section.paper.keep-cream{
   background-color:#F3ECDD !important;
-  background-image:url(art/bg/cipher3-tile-light.svg) !important;
-  background-size:480px 480px !important;
+  background-image:var(--bg-paper-image) !important;
+  background-size:var(--bg-tile-size) !important;
+  background-repeat:repeat !important;
   color:#111 !important;
 }
 #party-supplies h2,
