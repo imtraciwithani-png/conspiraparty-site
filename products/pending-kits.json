@@ -1,5 +1,5 @@
 {
-  "note": "Homepage Shop the Kits grid leads with Thanksgiving Table Cards, then prior live kits. Road trip packs removed (Etsy deactivated).",
+  "note": "Homepage Shop the Kits grid leads with Christmas kits already on the site. Thanksgiving Table Cards stay live on their own pages and in the shop catalog, but are not featured on the homepage. Road trip packs removed (Etsy deactivated).",
   "kits": [
     {
       "slug": "thanksgiving-table-cards",
@@ -48,11 +48,6 @@
     }
   ],
   "live_kits_on_homepage_ranked": [
-    {
-      "id": "4605936572",
-      "title": "Conspiracy Thanksgiving Table Cards",
-      "why": "seasonal_thanksgiving_family"
-    },
     {
       "id": "4601155493",
       "title": "Santa Is Watching",
