@@ -355,9 +355,11 @@ nav.main a[href*="memes.html"]::before,
 nav.main a[href*="gift-guide.html"]::before,
 nav.main a[href*="gift-shop.html"]::before,
 nav.main a[href*="leak-it.html"]::before,
-nav.main a[href*="thanksgiving-host.html"]::before,
+nav.main a[href*="christmas-gifts-for-conspiracy-theorists.html"]::before,
 nav.main a[href*="office-christmas-party.html"]::before,
-nav.main a[href*="white-elephant.html"]::before{
+nav.main a[href*="white-elephant.html"]::before,
+nav.main a[href*="funny-christmas-party-games.html"]::before,
+nav.main a[href*="new-years-eve-party-games.html"]::before{
   content:"";
   display:inline-block;
   width:10px;height:10px;
