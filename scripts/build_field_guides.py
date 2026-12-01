@@ -7,6 +7,7 @@ import json
 import re
 import sys
 from pathlib import Path
+META_PIXEL_HEAD = (Path(__file__).resolve().parent / "meta_pixel.html").read_text()
 from urllib.parse import quote
 
 try:
@@ -445,7 +446,9 @@ def share_box(slug: str, title: str, tagline: str) -> str:
 def page_chrome_head(title: str, desc: str, canonical: str, og_image: str) -> str:
     return f'''<!doctype html>
 <html lang="en">
-<head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
+<head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>{esc(title)}</title>
@@ -605,7 +608,9 @@ def render_index() -> str:
         )
     head = f'''<!doctype html>
 <html lang="en">
-<head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
+<head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>Suspicious Field Guides | Conspiraparty</title>

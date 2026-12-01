@@ -5,10 +5,14 @@ Daily Rabbit Holes blog routine should import these (or copy the strings)
 so new posts keep the X follow link in signup + footer.
 """
 from __future__ import annotations
+from pathlib import Path
 
 X_URL = "https://x.com/conspiraparty"
 # Put this in the <head> of every blog post. Indexable pages only.
 BLOG_ROBOTS = '<meta name="robots" content="max-image-preview:large">'
+
+# Put this immediately after <head> on every new blog post (and keep GoatCounter).
+META_PIXEL_HEAD = (Path(__file__).resolve().parent / "meta_pixel.html").read_text()
 FOLLOW_LINK = f'<a href="{X_URL}" target="_blank" rel="noopener">Follow @conspiraparty on X</a>'
 FOLLOW_FOOTER = f'<p class="x-follow">{FOLLOW_LINK}</p>'
 FOLLOW_BTN = (

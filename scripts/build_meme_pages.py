@@ -10,6 +10,7 @@ and points each meme's X / Facebook / Pinterest links at its /m/ page.
 """
 from html import escape
 from pathlib import Path
+META_PIXEL_HEAD = (Path(__file__).resolve().parent / "meta_pixel.html").read_text()
 from urllib.parse import quote
 
 def q(value):
@@ -70,7 +71,9 @@ def page_html(slug, caption, full_name, wide_name, full_size):
     )
     w, h = full_size
     return f"""<!doctype html>
-<html lang="en"><head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
+<html lang="en"><head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>{cap} | Conspiraparty</title>
 <meta name="description" content="{cap}">
