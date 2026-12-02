@@ -155,7 +155,7 @@ BLOCK = re.compile(r"^$")  # never matches
 # Tragedy / death / violence — keep the page fun.
 TRAGEDY = re.compile(
     r"\b("
-    r"dies?|died|dying|death|dead|killed|killing|murder|suicide|fatal|"
+    r"dies?|passes away|passed away|passing of|remembers|in memoriam|died|dying|death|dead|killed|killing|murder|suicide|fatal|"
     r"funeral|obituary|massacre|october 7|oct\.? 7|hostages?|shooting|shot dead|shot at|was shot|shot by|gunman|gunfire|stabbed|"
     r"body found|bodies found|corpse|homicide|executed|beheaded|"
     r"terrorist|terror attack|bombing|explosion kills|"
