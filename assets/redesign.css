@@ -45,8 +45,6 @@ header.top{
   border-bottom:3px solid #C8102E;
   color:#F3ECDD;
 }
-.promo{background:#111;color:#F3ECDD;border-bottom:1px solid rgba(200,16,46,.7)}
-.promo a{color:#fff;border-color:#C8102E}
 h1,h2,h3,.v2-kicker{font-family:Anton,Impact,sans-serif}
 .paper,.cork,.v2-cream,section.paper,section.cork{
   background-color:#F3ECDD !important;
@@ -215,7 +213,7 @@ img.meme-full{
 }
 .folder p,.folder li,.folder h1,.folder h2,.folder h3,.folder .sub{color:#111 !important}
 .folder a:not(.btn){color:#8E0B1F !important}
-.hero,.black,.holiday-banner,.promo,header.top{
+.hero,.black,.holiday-banner,header.top{
   background-color:#111 !important;
   background-image:var(--bg-dark-image) !important;
   background-size:var(--bg-tile-size) !important;
@@ -526,26 +524,6 @@ img.card-stamp{
   box-shadow:0 0 0 2px #111 !important;
 }
 
-/* One sale bar: near-black bold type on cream, red rule. */
-.promo{
-  background:#F3ECDD !important;
-  background-image:none !important;
-  color:#111 !important;
-  border-bottom:3px solid #C8102E !important;
-  font-weight:700;
-  text-align:center;
-}
-.promo a{
-  color:#111 !important;
-  font-weight:700;
-  text-decoration:underline;
-  text-underline-offset:3px;
-  border:0 !important;
-  background:transparent !important;
-  letter-spacing:0;
-  padding:0;
-  margin:0;
-}
 nav.main .nav-more{position:relative}
 nav.main .nav-more summary{
   list-style:none;
@@ -639,7 +617,7 @@ nav.main .nav-more ul a:hover{text-decoration:underline}
 .wyr{display:grid;gap:10px}
 .wyr li{background:#fff;border:2px solid #111;padding:10px 12px;font-weight:700}
 @media print{
-  .promo,header.top,.sticky-cta,footer,.no-print,.share-box{display:none !important}
+  header.top,.sticky-cta,footer,.no-print,.share-box{display:none !important}
   .print-sheet{break-inside:avoid;box-shadow:none}
   body{background:#fff !important}
 }
