@@ -78,7 +78,7 @@ index = must_contain(
     'id="conspiraparty-party-kit"',
     "The download includes invitations.",
     '<p class="price">$12.99</p>',
-    "Etsy holiday sale: 20% off party kits through Dec 1. No code needed.",
+    "Etsy sale: 20% off everything through Dec 24",
     "https://ko-fi.com/s/e35cf6ce46",
     "https://ko-fi.com/s/48c4007b56",
     "https://ko-fi.com/s/0c00270052",
