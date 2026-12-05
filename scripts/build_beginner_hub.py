@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build beginner-hub pages (preview branch only)."""
 from pathlib import Path
+META_PIXEL_HEAD = (Path(__file__).resolve().parent / "meta_pixel.html").read_text()
 import html, urllib.parse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -106,7 +107,9 @@ HUB = '''<p class="beginner-hub-strip">
 def page(title, desc, slug, current, body, extra_js=''):
     url = f'https://conspiraparty.com/{slug}'
     return f'''<!doctype html>
-<html lang="en"><head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
+<html lang="en"><head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>{esc(title)} | Conspiraparty</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
@@ -129,7 +132,7 @@ def page(title, desc, slug, current, body, extra_js=''):
 <link rel="stylesheet" href="assets/beginner-hub.css">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
-<div class="promo"><a href="party-kits.html">Etsy holiday sale: 20% off party kits through Dec 1. No code needed.</a></div>
+<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
 <header class="top"><div class="bar"><a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 {nav(current)}</header>
@@ -601,7 +604,9 @@ join_body = f'''
 '''
 # join page already has signup in template; skip duplicate by using empty signup override — simplest: custom page write
 join_html = f'''<!doctype html>
-<html lang="en"><head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
+<html lang="en"><head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>Join the Agency: Free Agent ID Badge | Conspiraparty</title>
 <meta name="description" content="Join the Shadow Party Committee and get a free Top Secret Agent ID Badge printable. Web3Forms signup. No spam.">
 <link rel="canonical" href="https://conspiraparty.com/join-the-agency.html">
@@ -621,7 +626,7 @@ join_html = f'''<!doctype html>
 <link rel="stylesheet" href="assets/beginner-hub.css">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
-<div class="promo"><a href="party-kits.html">Etsy holiday sale: 20% off party kits through Dec 1. No code needed.</a></div>
+<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
 <header class="top"><div class="bar"><a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 {nav('join-the-agency.html')}</header>

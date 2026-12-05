@@ -7,6 +7,7 @@ import json
 import re
 import sys
 from pathlib import Path
+META_PIXEL_HEAD = (Path(__file__).resolve().parent / "meta_pixel.html").read_text()
 from urllib.parse import quote
 
 try:
@@ -445,7 +446,9 @@ def share_box(slug: str, title: str, tagline: str) -> str:
 def page_chrome_head(title: str, desc: str, canonical: str, og_image: str) -> str:
     return f'''<!doctype html>
 <html lang="en">
-<head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
+<head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>{esc(title)}</title>
@@ -475,7 +478,7 @@ def page_chrome_head(title: str, desc: str, canonical: str, og_image: str) -> st
 
 HEADER = '''<body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="promo"><a href="../party-kits.html">Etsy holiday sale: 20% off party kits through Dec 1. No code needed.</a></div>
+<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
 <header class="top"><div class="bar"><a class="logo" href="../index.html"><img src="../assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 <nav class="main" id="nav" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../party-kits.html">Party Kits</a></li><li><a href="../case-files.html">Case Files</a></li><li><a href="../memes.html">Meme Lab</a></li><li><a href="../gift-guide.html">Gift Guide</a></li><li><a href="../leak-it.html">Share</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="../friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="../start-here.html">Start Here</a></li><li><a href="../quiz.html">Which Conspiracy Are You?</a></li><li><a href="../quiz-cryptid.html">Which Cryptid Are You?</a></li><li><a href="../quiz-theorist.html">Theorist Quiz</a></li><li><a href="../theory-generator.html">Theory Generator</a></li><li><a href="../supply-drop.html">Supply Drop</a></li><li><a href="../field-guides.html">Field Guides</a></li><li><a href="../shorts.html">Videos</a></li><li><a href="../blog/index.html">Rabbit Holes Blog</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="../thanksgiving-host.html">Thanksgiving</a></li><li><a href="../office-christmas-party.html">Office Christmas</a></li><li><a href="../white-elephant.html">White Elephant</a></li><li><a href="../funny-christmas-party-games.html">Christmas Games</a></li><li><a href="../friendsgiving-games.html">Friendsgiving Games</a></li><li><a href="../gift-guide.html">Gift Guide</a></li></ul></nav></header>
@@ -605,7 +608,9 @@ def render_index() -> str:
         )
     head = f'''<!doctype html>
 <html lang="en">
-<head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
+<head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>Suspicious Field Guides | Conspiraparty</title>
@@ -630,7 +635,7 @@ def render_index() -> str:
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="promo"><a href="party-kits.html">Etsy holiday sale: 20% off party kits through Dec 1. No code needed.</a></div>
+<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
 <header class="top"><div class="bar"><a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 <nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="start-here.html">Start Here</a></li><li><a href="quiz.html">Which Conspiracy Are You?</a></li><li><a href="quiz-cryptid.html">Which Cryptid Are You?</a></li><li><a href="quiz-theorist.html">Theorist Quiz</a></li><li><a href="theory-generator.html">Theory Generator</a></li><li><a href="supply-drop.html">Supply Drop</a></li><li><a href="field-guides.html">Field Guides</a></li><li><a href="shorts.html">Videos</a></li><li><a href="blog/index.html">Rabbit Holes Blog</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="thanksgiving-host.html">Thanksgiving</a></li><li><a href="office-christmas-party.html">Office Christmas</a></li><li><a href="white-elephant.html">White Elephant</a></li><li><a href="funny-christmas-party-games.html">Christmas Games</a></li><li><a href="friendsgiving-games.html">Friendsgiving Games</a></li><li><a href="gift-guide.html">Gift Guide</a></li></ul></nav></header>

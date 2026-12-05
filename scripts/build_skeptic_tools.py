@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate skeptic-tools preview pages (do not push to main)."""
 from pathlib import Path
+META_PIXEL_HEAD = (Path(__file__).resolve().parent / "meta_pixel.html").read_text()
 
 ROOT = Path(__file__).resolve().parents[1]
 ACCESS = "a2adf9e4-98f3-48cf-ab94-208e1705280b"
@@ -51,7 +52,9 @@ def page(slug, title, desc, body, strip_idx=0, extra_head="", path_prefix=""):
     css_prefix = path_prefix
     share_url = f"https://conspiraparty.com/{slug}"
     html = f"""<!doctype html>
-<html lang="en"><head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
+<html lang="en"><head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>{title} | Conspiraparty</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{share_url}">
@@ -75,7 +78,7 @@ def page(slug, title, desc, body, strip_idx=0, extra_head="", path_prefix=""):
 {extra_head}
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
-<div class="promo"><a href="party-kits.html">Etsy holiday sale: 20% off party kits through Dec 1. No code needed.</a></div>
+<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
 <header class="top"><div class="bar"><a class="logo" href="{css_prefix}index.html"><img src="{css_prefix}assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 <nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="start-here.html">Start Here</a></li><li><a href="quiz.html">Which Conspiracy Are You?</a></li><li><a href="quiz-cryptid.html">Which Cryptid Are You?</a></li><li><a href="quiz-theorist.html">Theorist Quiz</a></li><li><a href="theory-generator.html">Theory Generator</a></li><li><a href="supply-drop.html">Supply Drop</a></li><li><a href="field-guides.html">Field Guides</a></li><li><a href="shorts.html">Videos</a></li><li><a href="blog/index.html">Rabbit Holes Blog</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="thanksgiving-host.html">Thanksgiving</a></li><li><a href="office-christmas-party.html">Office Christmas</a></li><li><a href="white-elephant.html">White Elephant</a></li><li><a href="funny-christmas-party-games.html">Christmas Games</a></li><li><a href="friendsgiving-games.html">Friendsgiving Games</a></li><li><a href="gift-guide.html">Gift Guide</a></li></ul></nav></header>
@@ -372,7 +375,9 @@ nav = NAV.format(cur_hub=cur_hub)
 # simplify nav hrefs with prefix manually in page() — call page with path_prefix
 share_url = 'https://conspiraparty.com/weekly-dig/issue-01.html'
 html = f"""<!doctype html>
-<html lang="en"><head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
+<html lang="en"><head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>{title} | Conspiraparty</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{share_url}">
@@ -390,7 +395,7 @@ html = f"""<!doctype html>
 <link rel="stylesheet" href="../assets/skeptic-tools.css?v=sk1">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
-<div class="promo"><a href="../party-kits.html">Etsy holiday sale: 20% off party kits through Dec 1. No code needed.</a></div>
+<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
 <header class="top"><div class="bar"><a class="logo" href="../index.html"><img src="../assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 <nav class="main" id="nav" aria-label="Main"><ul><li><a href="../index.html">Home</a></li><li><a href="../party-kits.html">Party Kits</a></li><li><a href="../case-files.html">Case Files</a></li><li><a href="../memes.html">Meme Lab</a></li><li><a href="../gift-guide.html">Gift Guide</a></li><li><a href="../leak-it.html">Share</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="../friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="../start-here.html">Start Here</a></li><li><a href="../quiz.html">Which Conspiracy Are You?</a></li><li><a href="../quiz-cryptid.html">Which Cryptid Are You?</a></li><li><a href="../quiz-theorist.html">Theorist Quiz</a></li><li><a href="../theory-generator.html">Theory Generator</a></li><li><a href="../supply-drop.html">Supply Drop</a></li><li><a href="../field-guides.html">Field Guides</a></li><li><a href="../shorts.html">Videos</a></li><li><a href="../blog/index.html">Rabbit Holes Blog</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="../thanksgiving-host.html">Thanksgiving</a></li><li><a href="../office-christmas-party.html">Office Christmas</a></li><li><a href="../white-elephant.html">White Elephant</a></li><li><a href="../funny-christmas-party-games.html">Christmas Games</a></li><li><a href="../friendsgiving-games.html">Friendsgiving Games</a></li><li><a href="../gift-guide.html">Gift Guide</a></li></ul></nav></header>

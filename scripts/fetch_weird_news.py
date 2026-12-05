@@ -21,6 +21,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+META_PIXEL_HEAD = (Path(__file__).resolve().parent / "meta_pixel.html").read_text()
 
 import sys as _sys
 _sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -154,7 +155,7 @@ BLOCK = re.compile(r"^$")  # never matches
 # Tragedy / death / violence — keep the page fun.
 TRAGEDY = re.compile(
     r"\b("
-    r"dies?|died|dying|death|dead|killed|killing|murder|suicide|fatal|"
+    r"dies?|passes away|passed away|passing of|remembers|in memoriam|died|dying|death|dead|killed|killing|murder|suicide|fatal|"
     r"funeral|obituary|massacre|october 7|oct\.? 7|hostages?|shooting|shot dead|shot at|was shot|shot by|gunman|gunfire|stabbed|"
     r"body found|bodies found|corpse|homicide|executed|beheaded|"
     r"terrorist|terror attack|bombing|explosion kills|"
@@ -759,7 +760,9 @@ def render_html(items: list[dict], generated_at: str) -> str:
 
     return f"""<!doctype html>
 <html lang="en">
-<head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
+<head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="max-image-preview:large">
 <title>Weird News | Conspiraparty</title>
@@ -824,7 +827,7 @@ def render_html(items: list[dict], generated_at: str) -> str:
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="promo"><a href="party-kits.html">Etsy holiday sale: 20% off party kits through Dec 1. No code needed.</a></div>
+<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
 <header class="top">
   <div class="bar">
     <a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>

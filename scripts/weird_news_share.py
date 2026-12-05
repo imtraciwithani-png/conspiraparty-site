@@ -7,6 +7,7 @@ import json
 import sys
 import time
 from pathlib import Path
+META_PIXEL_HEAD = (Path(__file__).resolve().parent / "meta_pixel.html").read_text()
 
 try:
     from PIL import Image, ImageDraw, ImageFont
@@ -100,7 +101,9 @@ def render_share_page(it: dict, slug: str) -> Path:
     anchor_js = json.dumps(anchor)
     page = f"""<!doctype html>
 <html lang="en">
-<head><meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
+<head>
+{META_PIXEL_HEAD}
+<meta name="p:domain_verify" content="b26c4f540597647634b6bc6353fd9f22"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,follow">

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:40:58.517868+00:00",
-  "generated_at_display": "Nov 30, 2026 3:40 PM UTC",
+  "generated_at": "2026-12-05T15:40:38.325350+00:00",
+  "generated_at_display": "Dec 5, 2026 3:40 PM UTC",
   "script": "scripts/fetch_rhmap_news.py",
   "max_per_topic": 6,
   "feed_status": {
@@ -46,10 +46,10 @@
     "The Grayzone": "ok:12",
     "MintPress News": "ok:10",
     "Unlimited Hangout": "ok:15",
-    "Rumble (via Google News)": "ok:64",
+    "Rumble (via Google News)": "ok:100",
     "The Black Vault": "ok:25",
     "The Debrief": "fail",
-    "BBC News": "ok:25",
+    "BBC News": "ok:28",
     "NPR": "ok:10",
     "The Guardian": "ok:45",
     "Politico": "ok:30"
@@ -81,28 +81,28 @@
         "published_iso": "2025-11-15T08:00:00+00:00"
       },
       {
-        "title": "QAnon | Meaning, Beliefs, & Conspiracy Theory - Britannica",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mdGI4OEctR1NuMXpkYXQ1VjhSdUx6a1JqcjB3WGl1OFc2ak40U3RNbHpnVFhnS2gyZU9WM3JFTHdvRTRPd29FTjJvZWVZd0E?oc=5",
+        "title": "Pizzagate | Conspiracy Theory, WikiLeaks, Child Pornography, Hillary Clinton, & QAnon - Britannica",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pVmw0QVlYZzdJTDN4Z3lMa0JBcWxVUzM0bTFueHVEYUpEbHIwTEVOSU1zb3doMmZ4QzJDYjNWajJnY1VKS01PMmMydFVHdEdubWtoMQ?oc=5",
         "source": "Britannica",
         "kind": "Mainstream",
-        "published_display": "Oct 25, 2026",
-        "published_iso": "2026-10-25T07:00:00+00:00"
+        "published_display": "Nov 24, 2026",
+        "published_iso": "2026-11-24T08:00:00+00:00"
       },
       {
-        "title": "Toll of QAnon on families of followers - Harvard Gazette",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUxtOVVqYUdydmRPM0s5OUhjRU5VSzlfT1VhQm9oV0ptSlVFbEUwZ2RPV09XYVNwNnBqczJ4QjgyYWlFRFZRaU9LZjZNX0pmLW9aTm9mS0g4T1BndFN5d0FPU2kwT2Jhd3FiOG5NcXhHNzBrXzc1U3RIQk5ieFBVVjI0by1jRUVZdkU4VnlaYw?oc=5",
-        "source": "Harvard Gazette",
-        "kind": "Mainstream",
-        "published_display": "Aug 30, 2024",
-        "published_iso": "2024-08-30T07:00:00+00:00"
-      },
-      {
-        "title": "Deep State - is IT real? - Rumble",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TZ1NyT1A2M2dObm5ERE9WRFNwMXVjNU1uWmN4M0NqRjQ3bFVPQzliSjViTEJFN2J0Q3JWbU5SZExoWFBjbHZPZWd1eUpXRlFJU0JHV2lUWWdaenFzbEFpbnBDS1hLTGNkZkE?oc=5",
+        "title": "Deep State Strikes Coming Soon | On The Fringe - Rumble",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZjktNFZvTHpTMGFLTzROSjMtdU5NdUZra2RwTHBCTWk5RllkbTZsQVFhbzZyN2NPRE9sRWRnUnZfV0tTN0dNYlRFYTJLbVVySW9sZzVaYXlxYVBBM0hnV3ZlczJGcmRiNFE5V1pHU3luU3BWR244R1FGVWhqb3VhX3Vn?oc=5",
         "source": "Rumble",
         "kind": "Mainstream",
-        "published_display": "Jul 27, 2024",
-        "published_iso": "2024-07-27T07:00:00+00:00"
+        "published_display": "Nov 18, 2026",
+        "published_iso": "2026-11-18T08:00:00+00:00"
+      },
+      {
+        "title": "The election was a trap: QAnon-linked claims misrepresent an executive order as a tool to overturn midterm results - Center for an Informed Public",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzN1MkRucFNfVnc4dU44Nkl2VXpneWJlYlBHQVI3N21TWWJGWVZKdGkyeVZLd3JJNVNKRnlzY2hqdjR0SjhkbDRlcjY3TmozNTNLSGswcXNFS2QyNWk1ZUUzUkdZZW00OGFYTUZfVE1IbmxudnNYWXRoNVFrTUViQTNfN2FvZGgtamc2OXZvUTVMSXc5Xy1yMlJRdTdKcW9Ha2c?oc=5",
+        "source": "Center for an Informed Public",
+        "kind": "Mainstream",
+        "published_display": "Nov 12, 2026",
+        "published_iso": "2026-11-12T08:00:00+00:00"
       }
     ],
     "nine11": [
@@ -131,46 +131,46 @@
         "published_iso": "2026-09-17T05:40:23+00:00"
       },
       {
-        "title": "September 11 attacks | 9/11, History, Map, Location, Timeline, Casualties, & Facts - Britannica",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kcWY5b2lTNTI5VmVFcG1zTW9BclRucmFleHZXelpKUG8wcEktbWsxdFk2aWxxVGYwMUw3SXVLZ3gtMmhBcVZ5NnkySnZVQjhYNFhwOUtmel9qYUF2NElQT2FTaw?oc=5",
+        "title": "How the White House is targeting the left using a post-9/11 playbook - NPR",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2JnN09iNHROVklDcDR5M0NhbWVrQmsyc3NmYXQyMnh6VUVZR1R5d2RHYjZhbERnQUtQQXI2NkN1VkxCUVJBYk9OZEtoOE5MUFRPSXkyaFEtWXJCLVNGRjQ0VV9LckdWZjF2SlExbzBsQ2k2TWJTQkQ2c3FDaG1nY1dkZHdXNGF2QXN1M3lXZUE?oc=5",
+        "source": "NPR",
+        "kind": "Mainstream",
+        "published_display": "Dec 1, 2026",
+        "published_iso": "2026-12-01T10:00:00+00:00"
+      },
+      {
+        "title": "The World Trade Center & the September 11 Attacks - Britannica",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGwyNjVzdjRNUUx5SFR3bXJwck4xR1luV0JrT3FUeEwzamZoYzdrUlZiNmd1ZVZSN3JXekM1ZkpwMU1tSWlQdGdSWkpfZjJFSDE5STZFSFNTeWhNMDR3b2hzVFVtSmFuSnZYNzlfZXE3M015SlY0a2NrU2lFZDB6NUtLX0w5a19zZDk4ay04TDBfVklMM09UWGZhdktiYUU?oc=5",
         "source": "Britannica",
         "kind": "Mainstream",
         "published_display": "Nov 27, 2026",
         "published_iso": "2026-11-27T08:00:00+00:00"
       },
       {
-        "title": "Guess Who's Back, Back Again + The Broken Senate | Bovard, Deace | 11.23.26 - Rumble",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZWpoTTUzU1BENVd5c05DeDhfckgyN0pxSG5QYUcxOXZ5OWtRSkdvX2JER1pCTFhURlhUTHBTVU5VT3ZNTUh6RGpnWTc1RWwzcnVVWUc1NlhfZVZKWjJNNW1XUkxfemdqQ0tnTlIwU1hoMU1wNUtjZnRvLU1HYk4wVS1mS19SVTBsTjhXQTlhY2dxWTItcm1RYkM5OU81bTA?oc=5",
-        "source": "Rumble",
+        "title": "All for one? Allied responses to the 9/11 terrorist attack - DIIS",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdHpBbjJNTW1oX292VjlGMGRqMmRMM0RMd00wWHhmczBueUNiREFWWXZ4M3BWcUZGVTdtUDNma3phbl9Mb0U0YjBRaFNGM1VhTHYxWDM1X3pjeDFsYjZqTFVQc09jWUp4bmx6SVRqeURRc05MU2FXT0pUaXNqQ1UwXzZaNWpzXzVybmZyYQ?oc=5",
+        "source": "DIIS",
         "kind": "Mainstream",
-        "published_display": "Nov 23, 2026",
-        "published_iso": "2026-11-23T16:59:28+00:00"
-      },
-      {
-        "title": "The President Honored the Memory of 9/11 Terrorist Attack Victims in New York - Офіційне інтернет-представництво Президента України",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1dmaXYzMWNRc3lmbHdUVTFyU2VOOHphcmtVQXZQZWYyWVhHbUh2TnMtSTd2M3I4bVoteGwyZjE1M1JsdUNnOEFWNHJZYzBpY1BnRzNuMnRETmxueGZGYnlESFV6X3FHRGtIdUdlRXpraVdRV0Zsa0FLTk53QWdaYVRjcjZySHNKSjgtWTEtSXk5NHIwRlBtNVNySFBpOWpVQk9F?oc=5",
-        "source": "Офіційне інтернет-представництво Президента України",
-        "kind": "Mainstream",
-        "published_display": "Sep 22, 2026",
-        "published_iso": "2026-09-22T07:00:00+00:00"
+        "published_display": "Nov 17, 2026",
+        "published_iso": "2026-11-17T08:13:05+00:00"
       }
     ],
     "uap": [
       {
-        "title": "Confessions Of Government’s Top UAP Man - Rod Dreher's Diary",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kb1M2SWFDYnhkbHR1RjRhejVEX3Y4ejhMNUdNQ3VreHJBRjZDZHZnRGk2N1VuZ3NLdVg3MlRDWnhVc1pSd2pmTEw1cV83QzVKcXNjVXVwU01VaXdkd19wZmdXS25JY3VCSG91aExYMnplTGhnb0E?oc=5",
-        "source": "Rod Dreher's Diary",
-        "kind": "Independent",
-        "published_display": "Oct 15, 2026",
-        "published_iso": "2026-10-15T07:00:00+00:00"
-      },
-      {
-        "title": "Israeli Military Continues the Search for an Unidentified Aerial Object Detected Near Lebanese Border - The Debrief",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUXNjLUtPS2RvcnhfbllEc2h4SVRnZmhzS2Z3YmZ0eTZad241ZHkxdng0cHUtYmZWaVpSM3ZfME1pbGlzaU9PNGFMV0F3allaQTRBb0hNV1VGOGVTb0ZUWkhXYy05TG40bGVlOXZTVnVIYUpJV0FmdG9jV0oxdDBNRjI1Rk1nVU1yM1E4MFhfTmpBN3Y1YWJPNjlxMnZnV1BJMFBTQXRlakN4R2d1UUJ5emRPTnlrSS15cUcxczExQUZLOGNrcTltM3ZnckVhQjlzVnB2MWZmZTdzOHFialJ4Vg?oc=5",
+        "title": "MIT’s “Confronting Unknowns” Returns in 2027 With a Focus on UAP Science and Aerospace Security - The Debrief",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa21jR1hIMVoxNl90N2h2YzFhY01GQTAzSkpyY3FuSktDWmFtak53YUo4cFlJSlJtekNuZ244MmFsd3ljUzNmRnhnbC12THRZNkxGdmtFZlJ5dXpoOHBBZDJhWnpsM0VnbW1JbWVXeFo2MWU5TjFUbUJjSUtWLVVhVm02a2pRU0Zua3pZNmUwU0VLSWhnWS03V21zRlZ0OU8tbFhVbmlETDNjU3BLeDhRZGE5ek9kSDJkS0pzYw?oc=5",
         "source": "The Debrief",
         "kind": "Independent",
-        "published_display": "Oct 15, 2026",
-        "published_iso": "2026-10-15T07:00:00+00:00"
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T16:16:08+00:00"
+      },
+      {
+        "title": "“We Do Have Some Very Anomalous Objects,” New Director of Pentagon’s UAP Investigations Tells Lawmakers - The Debrief",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWnlGRlV4a2h2WmttRDJzN3VxMXRWZDNoZTRhRExRR05DdHZXN2o4bUdkNFRGQ2VHd3ZoZUF1OG5fTXlyejhld0l1eVp1MHNBN2lFYXBHeERucC1lQWdVcFhhem1OdFhEc2ktY01fRlpSa1JnVXB2WTByUHF5ZFZTY2syd3ZiYm1SR1Njd2pZTVFvcl9VaS1ORWxockpWUVZ2T1ZUVkkzSXhGVWl1cm04bklWeTFPRVU0ZWpYZjhZSDhsNlBl?oc=5",
+        "source": "The Debrief",
+        "kind": "Independent",
+        "published_display": "Nov 30, 2026",
+        "published_iso": "2026-11-30T19:37:00+00:00"
       },
       {
         "title": "Larry W. Bryant and the CIA: UFO Investigations, FOIA Disputes, and Government Correspondence",
@@ -181,31 +181,39 @@
         "published_iso": "2026-10-14T12:20:59+00:00"
       },
       {
-        "title": "'Aliens are taunting us, they want to repopulate the Earth': Former Pentagon contractor makes wild claim - Starlust.org",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTFMUGV6WHh2ejAtUlhiM2M1aEtJaFJ4eGIwMm0wT1ZuOGxIeHFacmV5amxpbFczR1p1OHJGSm16UXRrdm9NVmFIRXRLVmJCSGRld2hTVXNlRHp1NWpNWWZhcl9GZVhOT1RrdjE1N1hUV1hGd09yX1FhbTBheWNSTGpuZm14cGtzampQa2FVSFNqNGxqME1VSHJOZGI?oc=5",
-        "source": "Starlust.org",
+        "title": "NC man healed by ETs featured in LIFE magazine, growing bigger in UFO circles - Raleigh News & Observer",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83ckp0SGlTSmQ5MDhBVHlhZFNvS1NxT2NMTVMxWDlNZ2tqNS16S1VrU3hmMURHWVM0VlhRYll0NzV5QnlIaVdxeWM2a2FKUEhOVmdnRWpiRFNzYkJsYmxSbzZLVWdRWkhjcXgzeHZn0gFuQVVfeXFMUHNGanZ1enEzQTJEUjdPRGlWZklqVTZuMmZUWTZ0Q19NaVVsZkZBVW5HU1NqV0FMVjlUTncyUFoyNXpsWG8zUUIwWEg2a1A5MXZ2cHpEaDhCS1dxN0xXd0UwMVRXTDN6MnlCMHRianc?oc=5",
+        "source": "Raleigh News & Observer",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T10:10:55+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T12:00:00+00:00"
       },
       {
-        "title": "New UFO files show Pentagon contractor planned underground vault for \"exotic material\" - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVmhWZHl4Z3BscDFvMHQwQXFmTm5hNTF3cWlIVXdEUW1iekNZeFlSSHl6MnpEV2JxTHlQbEVxNl9PZFhTZXA5b0ZXbVAtMVFBRzJHSFlMdGNpVGw4dHRpd3E0ZTZBM1NTcXVsYVNhXzVENFN3N2hoMjBYc1loeHAyd2R2QUFsVUo5OFVtdnU3QkpwcTdkWFRBOHJNVWpaX090MVE1cXJlbkxkeUZiYkkyZk8yb25RRk9pUXRCc1Jn?oc=5",
-        "source": "CBS News",
+        "title": "Ross Coulthart Q&A: UFO secrets, JFK records and Canada’s UAP investigation | Reality Check - NewsNation",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdHRPRExZY1VTcnVNZExtVkdMZExMeWoycG1yUTREX3BfNHlIT2k3dDJzUzVJdUQtX1drblJjWFlidEFzTTNKQVMzck9EUC1RNmZKR3ZlRHZNcEtkYmxPVnc1VmQtWjJOQkhOYVVKbFMxb3c4Xy1LNURnMzZONk5pc29Qa2tDSFhydjdjdzhmTG54WnpuMy1KV2R5d1dSS1dlZkpiUF9HbTFIY1FKTFRYcWp1TkxSYjVPMFkxUDc4dFBnN1RaaFRydTljR2RKaWVBVXduUUZib0PSAd4BQVVfeXFMTzJjWFd0ZC1JQWlsUGlMNmVndllZVzFsQjJQZlg1QzlPVWRabEJSX0NmZUZYbzRBbHJiM2RFd3B3NTU0Q2ZDSGVQd1VVRTJUX3hncEJMWTFoM042MWp0SWl4MW1iRGFkaHFFWlNxSDRnNlJEdnlDdzFGdUUxX3NnT3lKSXBReTdDX0ZNMXZ3cWNJRTB1NDM1ZGRqbEJvMHJNVk9sZ0xsVGpwVXN1Zk42Tmc0STVacklwcjUyeURDTVgxWERTOG50REtBeHhaUjQxd1V2aGswZ2Y3Ym1yNEhR?oc=5",
+        "source": "NewsNation",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T00:22:00+00:00"
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T16:20:16+00:00"
       },
       {
-        "title": "GTA 6: UFO Walkthrough & How to Find Aliens - Push Square",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpVjZFdEI4ZGdNS2w0MGFiTTNDcEtxNTkwNG11SnAxVGZMUE0tN28zRUpmdTdIcXRBSDJmS2JDRm9HVl9pdTY4WFowdTFCT25YWWYyM2R6X3FWejdwWnFIaDd4UjFjQQ?oc=5",
-        "source": "Push Square",
+        "title": "China tests alien-like hollow aircraft resembling UFO flight in Pentagon files - South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONGxkTnVsMTg0NUV2OXNqa0NRdVdCT2szWU10dDVUZHhDZ1ctc0VCdFoxajFvZWxZM2lITmhCS2daUzVibjB5Q1VkQnIyVFN4blZjMTZKcGlQZVhuMC1JSjFTb1gwZzQ3dDR0dDNwd2dYOTE0TUlVSDE2NDlHSURTRFpNX053TURWVXZnT04wWFdUOUpqZ1h2dzJHNUt2eWpRelBTMF8zb3V2REUwWEQweDdkOW5nckxFcDZZa0VkdFcybXpN0gHEAUFVX3lxTE9jbTN6UWhubXA4OFdSc2V5MndGRS1RaENZaUhPYkFYWTRGbXZsUW9vcjFMMnNFb1JGbFBzY3VZZjA0SFhreUxXNzNJTElWc1J5R0N1Z0YyOWJLSkJSTzUydGtFdkttREUyam1nUjhRWU5DQ1k4TDJoTXNzemktZUVNYlNBVHF1Qi1hYV9YenJsS294TTVpLVQ1N2hzcVBOMGxsc2tfSkVvblZ3ei1ySFAxaUE0UTBoUHVOa1NRTnBBcTNlZFQ?oc=5",
+        "source": "South China Morning Post",
         "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T23:00:00+00:00"
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T13:00:13+00:00"
       }
     ],
     "epstein": [
+      {
+        "title": "\"Name of PAC?\" Epstein ordered a $75K check for a governor's super PAC before he knew its name. - Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE83bWdWMVk3LVJpYUtObmlmZGl5aEZ2OFNLeEdmQ1pidnZJRzZmUDVVUUxWTmVjVWFkMjA0?oc=5",
+        "source": "Howl.Link",
+        "kind": "Independent",
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T13:02:17+00:00"
+      },
       {
         "title": "FBI Files on Jeffrey Epstein",
         "url": "https://www.theblackvault.com/documentarchive/fbi-files-on-jeffrey-epstein/?utm_source=rss&utm_medium=rss&utm_campaign=fbi-files-on-jeffrey-epstein",
@@ -223,86 +231,78 @@
         "published_iso": "2026-11-05T08:00:00+00:00"
       },
       {
-        "title": "Pedophile President: Trump & Epstein Argued Over Who would Take 13-Year-Old’s Virginity, New House Report States",
-        "url": "https://www.mintpressnews.com/pedophile-president-trump-epstein-argued-over-who-would-take-13-year-olds-virginity-new-house-report-states/291281/",
-        "source": "mintpressnews.com",
-        "kind": "Independent",
-        "published_display": "Oct 30, 2026",
-        "published_iso": "2026-10-30T18:14:00+00:00"
-      },
-      {
-        "title": "Ecstasy pills shaped like Jeffrey Epstein’s face seized in Spain - The Telegraph",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGkxU0J2dDJISmh4STJhNWtBVHNrMVNCaDU2SklfbHU1LVhyNXJTXy01aDVhWHhCM2N5MVk5SFdNZ3ozZE5HVHFNTTJOS3lnZE8zNTVwYkxkdG1kRkVHQ29EUEppYmVIdEg3OHFOLVVwMmgwaTEwNXJTVWNxUTU3alNSbk1HYnYzMkV0TzRBdkc0OGREZFQ0UVd6VjhTWUE1NVVmdDM4amtTRkZVQjBJ?oc=5",
-        "source": "The Telegraph",
+        "title": "Rep. Thomas Massie says new Epstein bill has made it to president's desk - WLKY",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnhJa3VyZ3RUQjFzR3JWRlpQUk82MGpYcHJaaWZJQS00ZjdFMElUSlJGU09CNzUwVUNiZWw1VlhnSnV2bmdCamppVG4wcHFydW5oZ1ZlWFc5bE5ETTI0cE1iVDJfazNLeGU4dVpNUE1MLXNMdFdtYTd6eE5uOExmeHE2NVdRTjV1dXZBXw?oc=5",
+        "source": "WLKY",
         "kind": "Mainstream",
-        "published_display": "Nov 29, 2026",
-        "published_iso": "2026-11-29T14:30:00+00:00"
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T23:10:00+00:00"
       },
       {
-        "title": "‘Jeffrey Epstein wasn’t suicide’: the doctor staking his name on it - The Times",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNTJDcHFuWmdHMGhLOGdySFMwbjllNmNic3V1WVhpdVYzYnRPcTVUcnViaWU0ak5yRy1iU2Vyekt5alhEdnpMeURwQzVWdWZ3RGhTdnp2Z2R4NjNRZmpUdjJlU2ZJUUNjdGlBVzZaWklZRHBqQmFOdGJteUdoUzFRYTBCNnFPVVE4ZVUyX2lfbWc1elJRNUFHeks5eXhBaVVsblBlUQ?oc=5",
-        "source": "The Times",
-        "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T13:13:35+00:00"
-      },
-      {
-        "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLXFQVE9rajFJTEZwNkdWclA1REhFRjFDRWR2dWczN0FmWmNmVGVQU2wtYlZ5UmtZY1BxcGd2al9zakwyelluMnBha2M5OUJVeEFuUDFNXzRvbjNwcElydnJibFF1Rnl3NER4TkxyaTVreUlRdHpUUGRMc09JNHcwQnRHYTZ2UUJhY1ZHVA?oc=5",
+        "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release - The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqekxRd3dzbnVFSzEwcjJsOVcxUlg0c1pieGpuanFySkRycmRQTEU3aDc2RnhEVFdvNU5Ca05zVHc4cGxLMGVuWW9LclBYTW1DenZpZm1WanVrdlVmSkQtUmtNQ0MzMXI2QTNkNlAyMnZqSm5vWi1sOU9IMFQ?oc=5",
         "source": "The Guardian",
         "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T12:02:00+00:00"
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T22:28:00+00:00"
+      },
+      {
+        "title": "Trump says will look at Epstein bill, warns of 'very tricky territory' - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVHk0clNDSW9fVEpoeUczS2NGVHFKSnE1cXJiSDI4Z2JaMTFPbXRBWEJhWGV6eVlfaHRVQmdWS05IYTR4VkxmSDNHVHlOU0pYNWR4d2wtT20yeUxjcHA1bEV2NjBLR004a1FyakR0dkxhOUNXVTZJY2FUV2k3TG9oWW03NmJwVWNxSlVGd2RUQjJwaUFKN1poclR1VmF2RzlkM1dNM0trcw?oc=5",
+        "source": "Reuters",
+        "kind": "Mainstream",
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T20:12:55+00:00"
       }
     ],
     "jfk": [
       {
-        "title": "Congress Moved Quickly to Name Kennedy Center in Wake of JFK Assassination - The Contrarian",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qZ0dhS1Fpa0Q4WTVSc2VtOTBLLTRGcVdad0puRU9NcHNFdlU3a2NndTk0dFZxNEdiWlVkbUZoa2twRHJhbDg4MEtITzJyWGpJMVRUeGJFaFB4cWEzc3Etc09kSktzcDJhZ0RMeTV3M2lWNDRkdnQxRHNjbw?oc=5",
-        "source": "The Contrarian",
-        "kind": "Independent",
-        "published_display": "Sep 16, 2026",
-        "published_iso": "2026-09-16T07:00:00+00:00"
-      },
-      {
-        "title": "The mystery of the missing JFK witness - The New World | Substack",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UeFFZejA0aXl6dk1VSzhNUEdjUmZlYnFpYU1MMUY2RnUtcjNSSDRsT0VjTDc1Rkd0Y2M0TW9ncTJUQURNQ3RRSTNQSG83US1aak1mZktVV2lFTE96WXNZMjZ2emMtWDlzU0NZeXVyNlRJQzdzWW43cWhLY1g0dw?oc=5",
-        "source": "The New World | Substack",
-        "kind": "Independent",
-        "published_display": "Apr 22, 2026",
-        "published_iso": "2026-04-22T07:00:00+00:00"
-      },
-      {
-        "title": "EXCLUSIVE: JFK's Secretary Called His Assassination a 'Professional Political Murder' - JFK Facts | Jefferson Morley",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qZThBYkNzV2dNX1d1a1VZQkNONU9VYVJXMDJtNXNlUWgzQThVTWFOR283RGoza3F2WmtGRVNfZXlOaWlVN1kwa283LWd3bE1YYVplYVpCNmc0eGhKazhhdEtQc0lDRDFJcllZNDlWd2l6eW5QVlE?oc=5",
+        "title": "How American Media Are Covering the House Task Force’s JFK Report - JFK Facts | Jefferson Morley",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xbTl6SUJkemh2MHVsX2N2NmwwUDRwcGN3bWRFTFRKczkwaDdBSl9OVnluUU9LdW9WLVFYZVJ5MzRXZTcwbWFHWkdzODRZeDc2dndrTFRRMms4bTlZdWJxRTRaQU9ILUpXektFdGhxcTZPeFUzRFE?oc=5",
         "source": "JFK Facts | Jefferson Morley",
         "kind": "Independent",
-        "published_display": "Mar 27, 2026",
-        "published_iso": "2026-03-27T07:00:00+00:00"
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T20:45:57+00:00"
       },
       {
-        "title": "CIA accused of decades-long cover-up over JFK assassination in new House report - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSWFHWGJWalF5Y21hRVJVU1hLWnJUMFRKNUdvT3FHS2V2OHJhZlJQQUhncTNGWGxHOFZlc1FTcnRNZURQQjhocG5fZTV3WFFtQ0w3S2ZxbW5PUVZHV1ZnQTd1MWJaZ3VGN29FXzdMNHhuckctdGozeDJJWjlMR1BtTlJxdEtTclpGUjV5cFQwVEhMYzQ?oc=5",
-        "source": "The Guardian",
-        "kind": "Mainstream",
+        "title": "BREAKING: Congress Releases Report on Status of JFK Assassination Files - JFK Facts | Jefferson Morley",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYcjBKTGVKQ1lYWkhBQmQ3VmV4SWRkMWlmd081RUVIdG9uYWFHdmJOSGxiVU50UTd2eE5kVXFaSy1aSUVVRlZibjFKeXhjZWtkbDRRM21GUWJQaVpQS1hUM3lDa0pmVDdBMlhEZmZvak8tNWM?oc=5",
+        "source": "JFK Facts | Jefferson Morley",
+        "kind": "Independent",
         "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T15:16:00+00:00"
+        "published_iso": "2026-11-30T19:02:02+00:00"
       },
       {
-        "title": "Did the Mafia kill JFK? Assassination theories dredge up tales of oil drums, basement hits and mob murders - LiveNOW from FOX",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQb0RJSWlFbm94Y2YzMnJGenF3ZW1iUHNrblVGUUUzdDZYWDY0RlBqQk5BbDdDOFlVV0FSMGNYMmY0d0V4X0dEZVJsRmlVLW9NNHYyVUhSbkxZWkttenJrcGZReGRYM0NPTElWNExTWXAxZVlGQkNyeWJVVW9MUXF0Ul85dXIyV0M2TzFHb3hnNEV1RGpQRW5oS2dsM2gyQVM1X0JTMnpFZHNnUGM5aGNvSXhrN2ZEN2hURldLWXZYM2E3QmM?oc=5",
-        "source": "LiveNOW from FOX",
-        "kind": "Mainstream",
-        "published_display": "Nov 29, 2026",
-        "published_iso": "2026-11-29T17:21:56+00:00"
+        "title": "CIA Misled Investigators, Withheld Records and Shaped Public Opinion, Congressional JFK Report Finds",
+        "url": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
+        "source": "theblackvault.com",
+        "kind": "Independent",
+        "published_display": "Nov 30, 2026",
+        "published_iso": "2026-11-30T18:15:57+00:00"
       },
       {
-        "title": "Jack Ruby - Britannica",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KTi1aU0FQU3l1c3lEUVZZMkl3dDB0YTBXVFZObDBVNmRlNm9MVG9FazhWNVlSb1JpZjlDUHFVTDhaQjB4b3dCVjhYOXkzbno5cE9uMmVudUtvdw?oc=5",
-        "source": "Britannica",
+        "title": "JFK files report alleges CIA hid key Oswald details - NewsNation",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vbUJGTEIzbGd5MUZjV29hbVVBSHJaMWRnOHhiajNOY21tWnpPZkh3aVhiS0tpYVY4N0l5TnpXaHlJSlV5NXRUN0RlRXI4OUpqTXFscjBOa1lmZmFvU0NpUWY4YW9zc0dIendIMVM3dHNPYXR0V1NNSDZvY2RUZ9IBgwFBVV95cUxOZ1VpTU5zbzN1RGdrdUZMQlhDQUhTR1RJekRNWlBrU3pRYVBRQ3VpTEZsSVlZU0dSVm5aZGw3dTg5SEM1X1lhQmhtMmFzcDBMa092YWxPSi1XV1FYaFREbUhNemY3WjRpeTlISmwzdk93SjQ3VjNIZkFBMTNWQ0lUcEdkTQ?oc=5",
+        "source": "NewsNation",
         "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T08:00:00+00:00"
+        "published_display": "Dec 3, 2026",
+        "published_iso": "2026-12-03T17:56:43+00:00"
+      },
+      {
+        "title": "House Oversight Panel Report Says CIA Concealed JFK Assassination Information for Decades: 23 outlets compared - NewsCord",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNaDNIM1B6VVNjZUdHaFphWnhWVnlzSnpXOGZnZDFZbGswWTFZT2dTNXExb2FBVXB6b0tkM0o0QWZITDU4SENlMWZ5NEVLQlRNLUJ3cmw0cTM3RzY1dlRSeVBCR284UXpEckFKTVhQN1hpaVJsM21rZm1LNUNrV09aTlI1RnI0dXpEbjdiTWprSjZ3QmJXX3ZmblFRemtNTGdOaS16ZDhhNUpYNFN4Q2N6bHBfMmVKNDQ3ZVUyelVDRnlnUWU3dDZQWFZWdFZ6eklOVjltLXJGazhicldkbm0xdE5HbEZNOHBwQ0E?oc=5",
+        "source": "NewsCord",
+        "kind": "Mainstream",
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T05:21:46+00:00"
+      },
+      {
+        "title": "New report raises questions about JFK's assassination - wandtv.com",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdVFXaWJYT0tTSV9jc3A2cGctOEpYb3psMzhRTkJoMmp0c0RCY2xKYjNseWZBUW5IR3M2SnpCblpMQzl6OGJveVc4RDc0RFR2R1JoM0FDV0ExYkVVTXhXUmZmZmk4dV9oWjB4STBJNU5VaGVWNG5UeUt1NXVQSjI5blNBRnpOR19sYXBKbFlHaVhKSFdPdHM2OA?oc=5",
+        "source": "wandtv.com",
+        "kind": "Mainstream",
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T00:02:00+00:00"
       }
     ],
     "moon": [
@@ -331,31 +331,39 @@
         "published_iso": "2026-06-04T07:00:00+00:00"
       },
       {
+        "title": "Artemis 3 Mission: NASA Prepares for Lunar Landing System Tests | Dec. 2, 2026 | News 19 at 6 p.m. - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObU9rWlNWVDZXTTF2Umk3bTNtQjJJbV9tMjk5NWpnN1ZiSXR5Wmt3RnlHMlFUak9sTHdHNUFXbHNhbnBMOFV1VldteGpma2F6VE1GTUM2Y1RsVXZGTnIxd1dncGRQQnIybDdZdGFjMHlJUG0tN0pFV0JHOEZqWnpQdmlkLXozMDg?oc=5",
+        "source": "Yahoo",
+        "kind": "Mainstream",
+        "published_display": "Dec 3, 2026",
+        "published_iso": "2026-12-03T00:23:00+00:00"
+      },
+      {
+        "title": "What do rocks collected during Apollo 11 reveal about the Moon and beyond? - Britannica",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWY3YUtRcVlLTlJBYXZhcE9ORWZoNWhvZnNtQTF2VzREQ042ZGNSWUZYeW5qMmY3N2hzMm82amFrb2dkTkxYd3lEVEd6aVAtX3loaFdJbFNxQ1hlV1NEZGR3N3VTZF9CcDYxVlFKeUY3TnpYZlJWU3BOM0dqWTk0RDFjV3J5bGlsdGFCbThsTk01Zw?oc=5",
+        "source": "Britannica",
+        "kind": "Mainstream",
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T08:00:00+00:00"
+      },
+      {
         "title": "Dropping the ball on the moon landing conspiracy - Eagle-Tribune",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOT2l3YkY5WVRESHFkcERybHhsUi13UWMtY1A0RHZtcmI0ZFZTRVh0MWFzbV83LXg3TTBuUlpwQTFQSmNjNFR2T1hJVFZFTEt0NkdtWFJxOThkVTFiS2plazhpMmdmWXU1OTB6a19RcjdXS21taDM2V3ZrRWx2a3Y0bVp3OUJTNkZHTGhPaGxuS1RtcDI0Q2JwWERSOXd4MGN1cUJvZGRfSE0zeFRuN0FGYVhCNzVab3VzZVNWWVFqX1FCbkNBTGdiLUw1eC03ME9oS1pxajBYM1Q2d2M?oc=5",
         "source": "Eagle-Tribune",
         "kind": "Mainstream",
         "published_display": "Nov 30, 2026",
         "published_iso": "2026-11-30T10:00:00+00:00"
-      },
-      {
-        "title": "Pakistani astronaut returns to Earth after historic China space mission - Gulf News",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3h5cGJUbW84OTdKLXNUZFdvenl4WWZNQ2NPSmxyZ3pNbW9lSXZHaUxHTEoyWk9obzl4aUpRRHh6LUVUTXNQSlhxVjd4RDlmaXdlV25TNFNJREl0WGNEUkRYR0hJSFBoUG1HMlQ3dGhWN3Q0TTBDaXNlTUprc3JVdFl2WnJqcFFhQmEwZ2hMb3dPTkEzcGlOSzQ5a1pRX1Q2MnFJTllZQ1FDZTZ1SVlxMzgxTXpyRjBlbWR5SV9CdS1oZ9IB1wFBVV95cUxQMXJhSy11TEtXSkM1Q01QMnI2aEVXcEpkbnlIbFhhWmtXSWY1aTRkZ2hFNml0UEh4WUtYak1qbFh0TFNlODJkMFNNemNwYUZrUmFaeXBjRWUxSjdBRnktcS1wbXluN1dJQWdxWFBYdWhOWVRQNk5iaDhkdnJjOGM4cXhsOTNBNUR0RnlrMGZCUnUtckM0al9uUWhFX1dkQUF4VF9yQmNVSHBYUG92cDJpdUhHbXltU0paM3RUdXJoT0Z5NWdqb0pzczh5UUZDZHp5LWp4SlJtZw?oc=5",
-        "source": "Gulf News",
-        "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T04:06:32+00:00"
-      },
-      {
-        "title": "Did Apollo 11 astronauts sign autographs as insurance covers? - Snopes",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5weHVSeC15RDNjclRwcndPblNWdlJseHJkWWlfMXJtd2FiQkhwbENWMTloaDJCNGNuRmc1bloyYzgwYl94RjR4czFyajNja04zS2w1dTFrcmdxTlFOcDBuNXBWaHk4R1ZDajYwdzFBMm81dllaX0JQc3dn?oc=5",
-        "source": "Snopes",
-        "kind": "Mainstream",
-        "published_display": "Nov 27, 2026",
-        "published_iso": "2026-11-27T21:05:49+00:00"
       }
     ],
     "deepstate": [
+      {
+        "title": "CIA Misled Investigators, Withheld Records and Shaped Public Opinion, Congressional JFK Report Finds",
+        "url": "https://www.theblackvault.com/documentarchive/cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds/?utm_source=rss&utm_medium=rss&utm_campaign=cia-misled-investigators-withheld-records-and-shaped-public-opinion-congressional-jfk-report-finds",
+        "source": "theblackvault.com",
+        "kind": "Independent",
+        "published_display": "Nov 30, 2026",
+        "published_iso": "2026-11-30T18:15:57+00:00"
+      },
       {
         "title": "‘The deep state stole my mini-budget’: An exclusive extract from Liz Truss’s new book - The New World | Substack",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54Q1dqQXIxXzU5akxWdW11RERRMlJOVXRyb1FreXJBZEd4NE5vRUs4YTgtVDFwb0x5d1FuYXpLbGJYUnc5S2VFV3ZsQktFcWFJVV85YWdkclp0RHRVRVU4cmlndlY3Y3ZMa2dJal93NVhuUWFCcFNzd0l3?oc=5",
@@ -373,62 +381,62 @@
         "published_iso": "2026-10-09T21:25:39+00:00"
       },
       {
-        "title": "CIA Release Reveals Internal Bin Laden Raid Talking Points, Q&A and Declassification Records",
-        "url": "https://www.theblackvault.com/documentarchive/cia-release-reveals-internal-bin-laden-raid-talking-points-qa-and-declassification-records/?utm_source=rss&utm_medium=rss&utm_campaign=cia-release-reveals-internal-bin-laden-raid-talking-points-qa-and-declassification-records",
-        "source": "theblackvault.com",
-        "kind": "Independent",
-        "published_display": "Oct 7, 2026",
-        "published_iso": "2026-10-07T12:57:02+00:00"
+        "title": "Shkreli cites unnamed sources claiming OpenAI disclosed P=BQP to intelligence community - Digg",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1UT1dHWmFoVV9oazk2RkxsVEVxekZIbWViNlVUZmF0Vy1wTER4VHZpLXd5Z1hJT0R3WmNMR1AyMHVxQQ?oc=5",
+        "source": "Digg",
+        "kind": "Mainstream",
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T21:11:39+00:00"
       },
       {
-        "title": "How the Deep State manipulated Israel's elections - Israel National News",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtVTVXdTY5ZkJrU1RYUDRLQmE3Zk94a2daODNUTEZUamEzZjBQM0otS2RGWkoyYktJeDh2SmtTZ2RFYWl6SDhyUGJLVXpEVVVrdnQ4SHlrVF8xZw?oc=5",
-        "source": "Israel National News",
+        "title": "Proteus Space gets backing from venture arms of Lockheed, intelligence community - Washington Technology",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOWg5REpLVDdMRUY2MXUwSVlNTV9fbzVTd2FUTm55QzJKd1FwcEg1ZnUxajlQMkk0VGhOQnR1dW5XYjhlcVNaU2p1X2pjb192elFTSEFZSWhwUWVGN0ViNHRwOTZrUElTN1Ntc2JCM1JheHVTMnhuRnh3UEo4YllKNDNmOWViclhHWVdXSENnRzhIbEszVzh2Z2FUV2RJUnlnSXVHcEpGemdiRVBWS0c0c1Y4WnVYbzlfaE9BUFdYaDMzQTJocVVoeUZRMFo5LS14eXh3UHN5RkVpRXFwX2xISWZ1MWZXemdyc0YyeEdB?oc=5",
+        "source": "Washington Technology",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T09:47:11+00:00"
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T19:16:13+00:00"
       },
       {
-        "title": "De Gennaro and the role of the Deep State - la Repubblica",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFpaT09vckFWY0dfSWVYM1JsdTB2SzUzZVlZaUFKbHA3YXdVMEM5OU1sTGNkT3oyQi1tSGhMSXh2WGJPSUhwWWlTajJTMDJtTnIwb3pIdTRkZU1McXc0aXotcjF1dmlyWm51ZVdRRlhHUlByc05aaTY2VDJPT0NQSWU3dzVGbjF3QlJmRVkxQndFVUpnNEZmOHNBdXVJcTMtbi04ZmNYdnA?oc=5",
-        "source": "la Repubblica",
+        "title": "Aeonyx Announces Appointment of Senior Intelligence Executive John Douglas to its Advisory Board - The Detroit News",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxONkpPWDhrYzJWMzIxc3I2czRqX2MwdDY1U0dFRWNwTXBTbmNmTVRCZTl2VFVBclpIRGtpdFlGQkNRNjlJRHhNVmI5dXRDYXZpX0swWEtUNE5LdThyYzhsd0RCdzREVGJaYkswbjh3WWs4aXFTOXNVWWNOZDI2MEdNOTRJZzhROWZ6V0JxMU9GQ214QnBKdWJiVlM2SFBkSlR5OU82WVVsMXdKZk5uNjdRU0NzWWJJNEV0UTlRdVdLb0NMOGE0WDdDWXoxU0hHU3duZzNCdXB6MkZ3SXZnbTlGd3FZYy16M2M?oc=5",
+        "source": "The Detroit News",
         "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T23:01:00+00:00"
-      },
-      {
-        "title": "Kobakhidze Suggests “Deep State” May Be Behind Russia’s Sanctions on Georgian Companies - BM.GE",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0ZBZUJTUHI1am51ZXBoSHB6X0E0MEVWVUVlUUp1RDQ0SjlnSUdvdnhTQVNSRTI0enp3VFlUaGpSTVBHdlY5ckJEdGNWNTV4SlRCVXg2QUpqQjZoa2lvOUxhLXNFX0wyQ3R5dWkwQkJxUk5sV2lCMTVwQ1RJU2ZNMVUwQ2QyQmpPSXF3Skk1aEFDTm5wYkh2b2Vic0ZYRlgzV0FxclVlZHFJQQ?oc=5",
-        "source": "BM.GE",
-        "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T13:40:19+00:00"
+        "published_display": "Dec 1, 2026",
+        "published_iso": "2026-12-01T12:42:11+00:00"
       }
     ],
     "election2016": [
       {
-        "title": "Substack Live with Katie Phang - Civil Discourse with Joyce Vance",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TV05zUXlSYXE5VzROX1FWLTRDOGNaaTMyS0p0NG9ndTZJbGZiVnhSeE51RW9CYTd2U2NRTnZwZWlOa1dybE5vb1V2eDlyYmZpMi1lS1IteDdHWmZaRjUwLU8wY24xSzFvNzdvRmYyWWs3cnJpTjdZ?oc=5",
-        "source": "Civil Discourse with Joyce Vance",
+        "title": "Trumps’ Homes Reveal Secret Reality of Their Marriage: Author - The Daily Beast",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSVR5VFNaS2tGYkczWDlYQTA2ZnhpUjRMb2w1S1ViaUVNdmlTQU5VamZ3cFl0UVZJb05sVFpUblJMTzg1anVuc1JmRlZSNi1TS3Y0dkxtR0U4NllXbXNDUUxOLXlPcFE3SFV0RGFtOWpLS0NmaVpOMWNGdk9rMWNjbEkyMkVVRndBdzVaTjdqNHNOOGIwWlUwbUVTZ1pyVmlQYXMxV0l3?oc=5",
+        "source": "The Daily Beast",
         "kind": "Independent",
-        "published_display": "Nov 27, 2026",
-        "published_iso": "2026-11-27T04:58:40+00:00"
+        "published_display": "Aug 3, 2026",
+        "published_iso": "2026-08-03T07:00:00+00:00"
       },
       {
-        "title": "What Was Actually in the Mueller Report - Civil Discourse with Joyce Vance",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYQkpuMGRHT1ZRcWFwZklPLWM1QlJuQXhnbXJRYVBKOXlQWjdwWi1fVWxLNExLRFdSQmxITzUwX1VtTTI3dzM3ZTVfa2w4cExxVkZhM1RUbHBwd0xRUDBzU0ZHSi0yMTQwc0VmQkYyUVFtS0J1?oc=5",
-        "source": "Civil Discourse with Joyce Vance",
+        "title": "Trump WILL Try to Steal the Midterms. Here's How - Robert Reich | Substack",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oVUpyX3FWSnZfQlB1aGNtYmRNTVNIRHRiTUhkeTdCYUY2MXh3VF9MWDktODFkbEhPMFpIWHVBYmcxVk80dmx5Z3ZaNUh0aHBwODBkWGxmWWkza19JMTRQZGM2ZThxdENaUFNtWk55ZmxZdkJBdmhPYkxXMA?oc=5",
+        "source": "Robert Reich | Substack",
         "kind": "Independent",
-        "published_display": "Mar 24, 2026",
-        "published_iso": "2026-03-24T07:00:00+00:00"
+        "published_display": "Jul 11, 2026",
+        "published_iso": "2026-07-11T07:00:00+00:00"
       },
       {
-        "title": "American Muslims in the 2016 Election and Beyond - Institute for Social Policy and Understanding",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPam1EUWxkTU1hemtqX0RGRFpwMmlQVjJUTXc2WGs5bi1uTGl0OEZlTWRBWkRmZ0IxLVZTSUlPNy0wM1BRMExzRWpwRHphakZxVk5CSTRoRlAyRVJwN1lpMzZVOXNNOTY4bnEzR1k4ZHk0Yklac2hSa2l5V3VoRlZ3aWcwbjZXXzVM?oc=5",
-        "source": "Institute for Social Policy and Understanding",
+        "title": "The 2016 Election's Biggest Winner: Gary Johnson and The Libertarian Party? - Independent Voter News",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV1pQQWxUaFZfYWU5QWh5azVaQ3gwOGZ1UF9KdUtjX3REYy1nV25jSDN2VWsxT3dvRXBhWkRtWVVKR0s3bzZySHBEVmxpMlJaX1ZIS3pXTklNLVZJaTFRNGJxUEUzZEtndFE1Z21wTzMtZEtGeGRaajM0V04wRHlEMFZn?oc=5",
+        "source": "Independent Voter News",
         "kind": "Independent",
-        "published_display": "Feb 25, 2026",
-        "published_iso": "2026-02-25T23:50:27+00:00"
+        "published_display": "May 19, 2026",
+        "published_iso": "2026-05-19T04:04:12+00:00"
+      },
+      {
+        "title": "'You are going to lose' - President Mahama recalls Duncan-Williams' 2016 election prediction - GhanaWeb",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTlVkdjg2czJHUTV6Tkc1S2piSUducVFEYjdUREhlSTRMc0pJeC1SalI0MkJMNWpsWU41YWpFTGZ5Y1h6NGNPOGVGVnpneHZPbi1hMUhLRjAtY3VIazFYSmRQSWExX0MxSHdhYkE5c21UWUo2ZDJKbWViVjhNaHlwNjJXY2IwUlBPN0ZXT3U5bWhsN3dCWXIwR2JFbU1OdktkdjZFaFVPeXpvQkZuR0U3NU1JTFhXb3pfYjRubkdkazI1OXlpWjI5SFJHbWNlcHJYSkQ3T0N5Y1ZCeEx0WnFr?oc=5",
+        "source": "GhanaWeb",
+        "kind": "Mainstream",
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T12:11:12+00:00"
       },
       {
         "title": "North Dakota 2016 Election Results - MultiState",
@@ -445,67 +453,75 @@
         "kind": "Mainstream",
         "published_display": "Nov 27, 2026",
         "published_iso": "2026-11-27T06:13:24+00:00"
-      },
-      {
-        "title": "Florida 2016 Election Results - MultiState",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2bUVJMTVSZWFudVoydjYyRlg0aFV5WEtVZkxuejFEc1N2OXgxaF9CazlIbkZJZWlhVlpERDl4ZERuQ1JzWXdBV1ByLUtZTDV4d21hcTA4N1pHdkhQRTNVR2ZnQXhTOTA?oc=5",
-        "source": "MultiState",
-        "kind": "Mainstream",
-        "published_display": "Nov 10, 2026",
-        "published_iso": "2026-11-10T05:48:03+00:00"
       }
     ],
     "election2020": [
       {
-        "title": "They’re Building The Excuse Now - Civil Discourse with Joyce Vance",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JRGRTTkxZZXVmMENhcHdCMDJEZU5ZYmlFcC1GRU53WkFweGFaQ1NLZGRUSDhvelVhSGJ2NWVVaGYwRUw2bG1ZLUktR3VWb1Q0b1BuY3ZPNy13LW5JelU4NUxQN3BDRkFweUFCTFlZOGdJdw?oc=5",
-        "source": "Civil Discourse with Joyce Vance",
+        "title": "Ten Senate Democrats vote to confirm Trump judge who wouldn’t say Biden won the 2020 election - Nomination Notes",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSkN5VnFaazBvSDR5ODZfMjdvbTVUblFSUDY2S0dtanI2V092Uk00ODF5akgwem1ZeDdIa1ZrMlo1c1F4S0ZpckRYOVdWWmpMX1lZS2Jrbkl6WElhZ19FbVhEUDlwczd0TVlHbjBnLW5tdlAtSmVjdjF1clgzZUJYNg?oc=5",
+        "source": "Nomination Notes",
         "kind": "Independent",
-        "published_display": "Aug 21, 2026",
-        "published_iso": "2026-08-21T07:00:00+00:00"
+        "published_display": "Dec 1, 2026",
+        "published_iso": "2026-12-01T00:27:20+00:00"
       },
       {
-        "title": "Trump's New Election Conspiracy Isn't About 2020. It's About November. - Civil Discourse with Joyce Vance",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EMHhTNnIzZHNtYmVrR1Q1TGlPSG1wZG1jakgwOWxnbHNTVDhwUVotMTBWTG1ERm5vaXZSWkZFMzVQX0p4WGFVU0NNTFNmV2NMU01uUVZ1SndsWFFYMGoyZVpJcjY0X285ZG9OQjNqR0dsb0ZiUURCXw?oc=5",
-        "source": "Civil Discourse with Joyce Vance",
+        "title": "Seven judicial nominees refuse to say that Joe Biden won the 2020 election - Nomination Notes",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5b3ZMUWNqU090b0V4WW1vS2JTMndkMTFKZVJKekpBSUZVUUJaQjhmdDM0VEhKdlBITU1Pb2NGeUJCVXdnbzVSVllUQUFVX0QyeUZtTF91bXp5UEprVlhFMU1ZQ0JHTUZ4Q3VlNzhCR1FJTnVlNnhnTVFzT3M?oc=5",
+        "source": "Nomination Notes",
         "kind": "Independent",
-        "published_display": "Jul 17, 2026",
-        "published_iso": "2026-07-17T07:00:00+00:00"
+        "published_display": "Nov 18, 2026",
+        "published_iso": "2026-11-18T08:00:00+00:00"
       },
       {
-        "title": "How Trump’s ‘stolen election’ conspiracy has become his test of trust - Channel 4 News | Substack",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IMFFCbU1Wajc4Y1RrZ3g5cHZuWmh3UERudFRNcVVvTjI5djhqcTkzM1dSLVlFa3RBTEtNRUlGeWNWMzR6VTJmUFFJeVk3U1NGME15VlZtWVNuejI1dzhtWXB6UXc5Vi01cGs3MTdsT0RmYWhhZ3FuLUdRU3lVZw?oc=5",
-        "source": "Channel 4 News | Substack",
+        "title": "Six more judicial nominees won’t say that Biden won the 2020 election - Nomination Notes",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXVVV1MF9SSS1ZYlpmbW5jdHJqYi1fZGtuYW9kLVQyUEhhTzQyekhWZmpxTU1kdVdJZ2gzMjdyUnVCNFhFSEJRX2JyTEFnbVVCakpISjVBQ095WUtKWFJFeXZMcUVKZUZFMEMyTUV6X3VWaEhMVXNYcDU2OXhqcEk?oc=5",
+        "source": "Nomination Notes",
         "kind": "Independent",
-        "published_display": "Jul 16, 2026",
-        "published_iso": "2026-07-16T07:00:00+00:00"
+        "published_display": "Sep 16, 2026",
+        "published_iso": "2026-09-16T07:00:00+00:00"
       },
       {
-        "title": "Judge pauses order requiring Fulton County to hand over unredacted 2020 election records - TheGrio",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFQ4MDUxbWVWejBOTjQtd1I1RlJNMEkzY3QxVjFpRjZTdFBDeXlzelZXbXhzQ1IxMVViWWdjYl9BSzhsRlJOSjI3SlJ5ZGxWeEYwMTY3QTFOY0VDRGdFdGQ0am9iQTE1bEJQdnR4RDRjN1VyXzR1Q0hUWXVwaXhJSFpPYWZYSDg?oc=5",
-        "source": "TheGrio",
+        "title": "Trump nominates Louie Gohmert, who attempted to overturn 2020 election, for top Texas U.S. attorney - Democracy Docket",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWEdzX2NkX1RVemRRVmhxeFVncXo3LVBlUTdkMjdQSVhGTk52bmpERVFaNGo1TUw1UVFvM1JKV3FOUlkyWVdRaWhpcURJQ2ZIQUxZNC1zdGxGZjE2TzZvMWV0dmJjZzBpYm90SkhhOFZTcFE2WVEzYnowSUw4QUxfUmFFWks0V191c1RScV82TGN0bF82QXVReDN1RWgxUlk3ZlFkMC1zVnloN1pReFotcWlma1ZTZ29jcFg5OTkzcFJIVGttcGFwY0hDWVhwajNLZDVpUURGNU0?oc=5",
+        "source": "Democracy Docket",
         "kind": "Mainstream",
-        "published_display": "Nov 27, 2026",
-        "published_iso": "2026-11-27T00:39:26+00:00"
+        "published_display": "Dec 1, 2026",
+        "published_iso": "2026-12-01T15:49:41+00:00"
       },
       {
-        "title": "Judge pauses order requiring Fulton County to turn over 2020 election records - 11Alive.com",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYnkza2tzbEFSVVZaMWthdTRhMDB1V3FOamdmNl9jZE5ZNFRwRFZZbU1QODI5N29VOTN6R29KZHZrNE5WS241UGR6d05Hd3g5ME1IS2JkZy1iZEIwYzBLcGtmbXg0OXRqWWcwN3NaRnB5emQ2QzNublVTSG95TjEtSzNYZzZQS3E2QUdYMmUyUFJlZGJ4QUpCR2dWMzY5ZnNRUXdEOG4wVWFqQkx5NGhQV09pNF9tdGxVNUQzMm9vRzNXNHFWanRhSzlCRFZieUNsOE9LN05aOUE5UkN5bDlHcndBcDZ5a3hBbWpnNnAxMWhmZw?oc=5",
-        "source": "11Alive.com",
+        "title": "Trump Revives 2020 Election Conspiracy Theories as Midterms Loom - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXhKaTVnNXBJdjgySzZaQnpYWEYxelVXQ2lsSFJrVVV5TF8ybnFVSURSQWxrQUZiRG1JNEg0REJBSDNzY2paVVRLbURQYlA3aG1CWGd0ZzRSa2o5OEcwRU9fY3RScnVVM3BWSE9BRzJnUkZ0a1l6aFFYZUNLMWZOckgyR1Q3NWFxZ01uUk5n?oc=5",
+        "source": "The New York Times",
+        "kind": "Mainstream",
+        "published_display": "Nov 30, 2026",
+        "published_iso": "2026-11-30T08:00:00+00:00"
+      },
+      {
+        "title": "Alabama 2020 Election Results - MultiState",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ic0UxSGZFNkJoMDZQRUFRc0R3SVhzbmFwdlNZTDVSTFJkZ1FXWFdFQzltRncyVjJYcUxjNG5qVW1hZExIa00wei1Lb21pbEhyMy1wUDdSSEhlVVJ6TWdmUTAwVzg0aHM?oc=5",
+        "source": "MultiState",
         "kind": "Mainstream",
         "published_display": "Nov 25, 2026",
-        "published_iso": "2026-11-25T22:51:00+00:00"
-      },
-      {
-        "title": "Judge halts order for Fulton County to give 2020 election records to state election board - 11Alive.com",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSEprSEJaOVFxTlR5Rkk5MDdwU2xjV0dUUTg5SzhnVERJTFBHTlNsYzdna0RDSlpwZXhNd05nRmh6ZXFQMWxwa0JsQ0FnOVdJS1IzUTNsLUVObm1adUlqSmVWbVBmRE8xckhUZ29VS2NiOHJIdnA4cEZvMHQ1aWcyWXdzOHgwbDh6NWtZWEw1QUVmWkdIZGhuUzRKejlyR0JyMWU0WUhDbktRUksxRVUxbk5SUWlnNFI4ZkQ1c2xfY0k5R1Frd3A5a3oyNTJwSEwzRXloTFRjSzVhUmxicnhQdWFDNWZPbWJIcEhDZDFfUUIyZmxSYy05b05rMnRlemtJdUZJWGVkd25saDRYYzQzZA?oc=5",
-        "source": "11Alive.com",
-        "kind": "Mainstream",
-        "published_display": "Nov 25, 2026",
-        "published_iso": "2026-11-25T22:26:00+00:00"
+        "published_iso": "2026-11-25T18:25:12+00:00"
       }
     ],
     "covid": [
+      {
+        "title": "The Fauci Case is About More than One Man - Roger Pielke Jr. | Substack",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wTEhyMDZQUzJZN185RkdSRkJLWU9YR3dGRVZMR2d4dGxjT291SFYtcVV5Wl80V0N1emw3TlN0OGZ2di1oRzI1UnFyc3V5R0NQU1VyT1ZXazVxOEdfQWZ2cnViVmdrdTFmUHkxcFBNUWVCcnZKalQ4RkN3?oc=5",
+        "source": "Roger Pielke Jr. | Substack",
+        "kind": "Independent",
+        "published_display": "Aug 17, 2026",
+        "published_iso": "2026-08-17T07:00:00+00:00"
+      },
+      {
+        "title": "Did COVID-19 Actually Come From a Lab? Two Top Scientists Debate Its Origins - Zeteo | Substack",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BSkVoNnVKRW8yaDJTX0pSWHVZS3ZNRlMzZjFMbm1kUHpoaVZXbjFESzZfOE81RU5sMldIODdnSFlPSUw1YkdYZldXVWJVNl85ZFdBRTZDR1RNLXpD?oc=5",
+        "source": "Zeteo | Substack",
+        "kind": "Independent",
+        "published_display": "Aug 13, 2026",
+        "published_iso": "2026-08-13T07:00:00+00:00"
+      },
       {
         "title": "What Fauci's diary says about COVID's origins, schools, and boosters - https://www.celinegounder.com/",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oQkZYMmk2WV9DNzFPaE1UWVBHVWYyeGYxNkl4ai05elVNMmJ6amotcVdnRUxRa2M3aWNpb043OFRTdWdIZDFQRW5md2VMREVwa2hBSWplZFVVQm14SXN5OFk1dWtyN0ZuX1d1aDRoM3pJQXM?oc=5",
@@ -513,30 +529,6 @@
         "kind": "Independent",
         "published_display": "Jul 28, 2026",
         "published_iso": "2026-07-28T07:00:00+00:00"
-      },
-      {
-        "title": "Why Did This Man Mislead Us? - The Weekly Dish | Andrew Sullivan",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FUnlhc2dmRTlBazVqdGl1aXZ1Q0ZtMWQxQURuS0gyWVI0YklJNXN5RjBjZS0zZEJlNFQwa3I0U2VwbmtXY2VMc01EcWxlaTZKQm8wQ21lNC1sMHRZallUYjUwTjZlNW1faXAyQ3Etc3R4d1Jsd2dmeA?oc=5",
-        "source": "The Weekly Dish | Andrew Sullivan",
-        "kind": "Independent",
-        "published_display": "Mar 21, 2025",
-        "published_iso": "2025-03-21T07:00:00+00:00"
-      },
-      {
-        "title": "Lab Leak Mania - Paul Offit | Substack",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAza2ttX2ZEeGs1NW9WSEZZQlBtWVluOXpycWxMVUV1Nl9rc3o3MllXakF2dnFhYklFMXpVWThfSDc4cF9QclVWb1JWQXJ6cG1wOURsbWVOV01aemM?oc=5",
-        "source": "Paul Offit | Substack",
-        "kind": "Independent",
-        "published_display": "Jun 24, 2024",
-        "published_iso": "2024-06-24T07:00:00+00:00"
-      },
-      {
-        "title": "USAID-Funded Coronavirus Research That Killed Millions Of People, Says Elon Musk - Health and Me",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORFU5Ujc4Z2Y3emhtNDk0dFZhVmVDeV9VWmV1Vld6X3MxOEhlMUhJYjllSng2UEtHeXhudEoweDdhNlRLaDd5SWJEX0RoOVRJOW84TEZ3MHlLNWZaWmtxdEt6MnlKVjdkZl9SZ2ZERU1WVEcxRXpfSFZQV3pNWW1xWV9sM2dlWXVhTzVkMndraXo0MUpnNjNYalA0Z1lRVlBiMUVoNmtTdy1Oa2lBNWFHUGoza3VYeHZCOWdsa0ZKMm9TYkUyb2FJSjN6R3NwTWJwX2NB?oc=5",
-        "source": "Health and Me",
-        "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T06:51:25+00:00"
       },
       {
         "title": "Former CIA officer challenges secrecy over COVID origins records - U.S. Right to Know",
@@ -550,6 +542,14 @@
         "title": "NIH asks if Fauci secretly wrote paper that dismissed Covid lab leak theory - Politico",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTGVxMW50Qmx3LXh5NkRMOEJQYmJzWjhRdk85ak9JeERTOS1YQ0hVSURnenJYOTJ0OVdRQ1ZXWDB3NXdJOURaSWwwZlJYRDVuaThtTlh5NUgxZkJ6R3JlUGg0WnphdGxkeGRoZExVYnRVNW1IbXVUNi1lOENyRkFRM2xEd3RqbjlHVlI5WGhIM0NaanVnZlphMWZ5cHVnWWs2MEdfUjZsVXQ?oc=5",
         "source": "Politico",
+        "kind": "Mainstream",
+        "published_display": "Nov 18, 2026",
+        "published_iso": "2026-11-18T08:00:00+00:00"
+      },
+      {
+        "title": "Trump admin demands Nature Medicine magazine probe ‘ghostwritten’ paper that dismissed COVID lab leak - New York Post",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVHZ0WWptMElONFJ2ZWY4WHQ4T002TmNlOGV1b2UwbVZxQXlkS0VsZHhYTkowOXJUVXEzMFh1LXNDRVYtOHRvcDY5Z0dLWWFHRkRmckxaSWd5cUZ2M3FUbElWSWx0MHh2N0dUZm5KUVl6TWpob2U1YUtraGtidVdlTHItRmtIWXBaYWdoX3ZkYXNLcHo5ZjJIVWkwbG1lNHFnRUI1dDduRVVJWG9mcnppZWFILUoyZW5TUVR5d0h0b3U0ejFxOTJlclVR?oc=5",
+        "source": "New York Post",
         "kind": "Mainstream",
         "published_display": "Nov 18, 2026",
         "published_iso": "2026-11-18T08:00:00+00:00"
@@ -581,28 +581,28 @@
         "published_iso": "2026-09-01T07:00:00+00:00"
       },
       {
-        "title": "High-risk carbon credits for marine geoengineering - Umweltbundesamt",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSUhhbzVjeXV0Nnc3MkVLWU5hdG91enBpYXN5dU9sVklJWmJ1R0Z3cE5xeW5DWi1sMTE5TUJ2QjRBcXNMdVJjc2tFd1NlZkFiaklfek5NZlRVbmYxR25iWVhjZWIyWURGNUVMbXVuSTVSUE5CTVZ4WjU2SFExa0hpY2ZjOENDVWlIUWZYdnVXRGN4LWRrbWc?oc=5",
-        "source": "Umweltbundesamt",
+        "title": "Chernobyl Cloud Seeding: Did Pilots Save Moscow? - MiGFlug",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjZXcllmWXJvVWZWV0RQQlltaVE2bjBiS3htZmJlZjlCSm5QQll1X2s0dnl0cnM5TEVkU2ZjUjZlczJGNHFYVy1obm1NOXdRT0IxMThYNlhESnhKdUpsVzRPSmxsa21ERmtPMzRpdjNhR19ETmNLY1lpVC1NeFBWUTVYdjFLZ2w3QVBTQUpqaDgwNHFvbkN0NjNqbk1QY01VaDBVSnFvM3ZiZVVLWjVj?oc=5",
+        "source": "MiGFlug",
         "kind": "Mainstream",
-        "published_display": "Nov 27, 2026",
-        "published_iso": "2026-11-27T16:35:47+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T15:29:31+00:00"
       },
       {
-        "title": "DA expands irrigation, cloud seeding to counter El Niño - Philippine News Agency",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON0I0VS1SVFFmME1FVlVPQ0p3NnIteW45RVZnWGdzRmZ3ZlJyVE9HZ1lwNGNzc0FYejExOXExUHRHdUY3aVY0VEc4eVRoUm5IUVZaODZsV3RXMGtzRzVwS2puR0l3MkRnbjhYNURNMlVvRGJoakJMYmhHUEpNQWhXVHlvR0dEYzcwNUFMNHVR?oc=5",
-        "source": "Philippine News Agency",
+        "title": "TV meteorologists set record straight on “chemtrails” - FOX6 News Milwaukee",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90bTNoM1R4ZkZWLUN1aVlnLV9CSFJyYlNtT1RQQmRpckF6YXo1elJsU196ejlyQVpXeEFINmFVdlFXRlpsMnBPaEJOUkl5QW9BQi1Jc0dBX2JfSkZRa3pj0gFkQVVfeXFMT2VNOGpIOS01WEVDU1U5aVpfczhzbXRGM0ZCcm9LTURNM1dmNEpQWU9VaU01QXVJMURQbHVSWVNnWi1CdnJleU9LdUVHa1A1dU1VZFd4SGJGbWd6SXpsQnZ6M2RqeA?oc=5",
+        "source": "FOX6 News Milwaukee",
         "kind": "Mainstream",
-        "published_display": "Nov 27, 2026",
-        "published_iso": "2026-11-27T05:34:00+00:00"
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T22:56:41+00:00"
       },
       {
-        "title": "How the first human-made snowstorm was created - The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGlHSUNrTWhuTFh3UDVWdFd0dnR2VFBMTFdUY2ZTdUg2aFB4cE1oNlZoUkduc2xoekFfNEZZYTVCdDJwWHFIcVV6U0VybzNyN2laUW5xWXBGM3owdHcxQ0I3OENUNl94WUlvM3VJRWJyajFQdDdIUmFqY0pzNGxUQXJMSjI2dy12YWozU0x5WERpdm1Vc3c?oc=5",
-        "source": "The Guardian",
+        "title": "Geoengineering could cut global warming impact of methane on the cheap - Engineering and Technology Magazine",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWNQX2lXMzhkaGRQa2tmTGZfUTZrTk9QSlZpME5FbmV5dGNZRmdZalEzVlFtQU5JeW82WHJ6NHBQX3FTb2hOTnJjNzJ5LTlHWWUtSUc3bkxobEpGa1VLbUM5cHctelFodFJHMWlTdC04QkhuVURnRGcySmNaLTF2Nk1WNDZadldodGh2b0dPSzJ5SnBSZmZkV01ld3M?oc=5",
+        "source": "Engineering and Technology Magazine",
         "kind": "Mainstream",
-        "published_display": "Nov 26, 2026",
-        "published_iso": "2026-11-26T06:00:00+00:00"
+        "published_display": "Dec 1, 2026",
+        "published_iso": "2026-12-01T16:46:49+00:00"
       }
     ],
     "mkultra": [
@@ -631,28 +631,28 @@
         "published_iso": "2026-02-23T08:00:00+00:00"
       },
       {
-        "title": "CIA Mind Control, MKUltra & Energy Weapons Are Real: Why A Pentagon Advisor Won’t Rule Out Telepathy - Institute for National Strategic Studies (INSS)",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUkN6eHE3QV9iS1gtRWxCU2JWa200SVBSUHlCQ1lENXk2RmdUQ0ZSMlk0M2pLQzdIVVlKTURlNDBlamFkN0pUVFoyOTVScVhvTlFnWHo1U0tGOHAzYWFJYXAwREFFVUFuQ1JXVWpLZHpkcndkelppZURYUFI4NkhwclFBd2FmMldvdW5HR1ZMNkZab2x6Z3hWOVdZMFhiREpzZUZQeks4RjhSOFlCek9kZFdXbXJwUFZIVVNValZFMUE2R2M1ZUpmemtMQkJyQktoT0tYYjZPMS1fbzYtVzZ2Yml2YmppNnRIeDV5QTVmd1U?oc=5",
-        "source": "Institute for National Strategic Studies (INSS)",
+        "title": "Joe Rogan went so deep down the MKUltra rabbit hole that even he started losing track of his OWN conspiracy theories 😭 Rogan and Taylor McMahon discussed the CIA's 149 MKUltra subprojects, psychedelic experiments on pris",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56QW9wcWNXYXlDVU9HbTBuUmxDa2UwVkE5M1RVU1hzbEh4RnpOaWJiZWwwWGRhajIwbXNGejN2eVMxaDFpd2FkSFk4a1ZWUEZVWkNmOG5MTUg2azFHUWhDSnUySGVSWFUtNmdWQQ?oc=5",
+        "source": "X",
         "kind": "Mainstream",
-        "published_display": "Sep 11, 2026",
-        "published_iso": "2026-09-11T22:55:32+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T05:00:01+00:00"
       },
       {
-        "title": "MK-Ultra: The CIA's secret pursuit of 'mind control' - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01bjlGZkhXNktzOXRTNHNSdGJHcnRmR1BoNkdEZ3hTaElzbm9kVXVxbXJxWE5MZVpfYUtZTW9Rc21oMl94a2xreW9OT25zTC0ybG0ySmF0bkk?oc=5",
-        "source": "BBC",
+        "title": "CIA Secretly Funded MKUltra Mind Control Experiments on Canadian Patients. Their Families Are Still Suing - Military.com",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbndkZkw1M282cGdPQ09FeXg0YW8wQmFiX3pXTG9fY1kxRUxrcDNHRVR4MHdOOVVGSUtaS1JTWW1Dd3ZZeUFFSlJOcDNYUXRYMmYxZ1BCVjc1WmIybXlFR0M1dWc2RG9oNmpKRTRub1JBTGtZQWVWSGhxcE55Uk0tLTZ5T3I3OVNKcWFPQjU1Y2VDdjk1?oc=5",
+        "source": "Military.com",
         "kind": "Mainstream",
-        "published_display": "Aug 12, 2026",
-        "published_iso": "2026-08-12T07:00:00+00:00"
+        "published_display": "Nov 30, 2026",
+        "published_iso": "2026-11-30T10:00:16+00:00"
       },
       {
-        "title": "The CIA's Human Experiments With Mind Control - History.com",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS05UQ1d5MkdOalRORldMdUhndnpIMDNsdWlROS12U0Y4N184TkJaUVVGSWpSYl9jOVZfQlVobkwtYmNUMkM3MVB2WFA1ekpoOHhCNXk4VUgzY0lETW5laDJtS2ZrQmx0d3hPbUlZX0U4d3A3cTJzeElzNVVjZDRFQjNuc0ZBZGxYUlVJSkRsbw?oc=5",
-        "source": "History.com",
+        "title": "Before MKUltra, the CIA used Korean War prisoners in a secret mind-control program: it wanted to know if it could make someone crash a plane - El Cronista",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObzV1azBpVUhtSUJlTFh5WU5LWjMzNENVMGpsNzJTbFFNR082V1d6RnN6aS1uUkEtRGF0UHV0WlFxUGdiSE5hSEtwZWlnY0tKYkhSMjhIY2sxd0ZHbW9TTGlJZjdlazBzUWhwRGNUd2oxdGIwSUhtSUVSdjJRdkF5X3dVX1lBVHNwWG5jMkhNS19iY0tSVkgxZjB0NTRZaW5CSUp4Z1VmSUlyMmo1TVJRTEFVclJqaWF0aWNRektCNjdQa3dTSDdqRFh4UkVJZXNrYUI5RnlDenlJMFBJSGh1Z0l4bTR0bVhHWVNoTFJpdVhHTXplYzFhR0tRaTh0UXhkaTNN?oc=5",
+        "source": "El Cronista",
         "kind": "Mainstream",
-        "published_display": "Aug 12, 2026",
-        "published_iso": "2026-08-12T07:00:00+00:00"
+        "published_display": "Nov 12, 2026",
+        "published_iso": "2026-11-12T08:00:00+00:00"
       }
     ],
     "area51": [
@@ -665,94 +665,94 @@
         "published_iso": "2026-07-27T07:00:00+00:00"
       },
       {
-        "title": "Researcher has 'vault' of 3.8M alien files wiped days after Trump says government will release UFO files - UNILAD Tech",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVEJaaHNpZUtHdzFETDBQUVpZd2hZel9jeTdHWHFFOGtGQnpvdnZXQlNzd2lpRk42VzdiYTNfdnJjQU9pLUpWRWxqUWpnVzgxd1dtS2RleGdGeWNzek5Bc0pUNFJqWF9nQmVYOVNPV0JmQzF6c3N5VVZDbjlQd2FaZUNLQ0dJemxWaXBSQ3BtdGhWeVl3Z3NXeVJmNUIwMTUzdm1PemhWUzFTNVNOdENFSzJLSTVMU0E?oc=5",
-        "source": "UNILAD Tech",
+        "title": "Navy Acting Secretary Downplays Blue Angels' Close Beach Flyover: 'Sound of Freedom' - Military.com",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGc0N1VWZlhxUHdNRnRTN0VMS2sxRGZrY1QwZzEycnIxa2VyMGNxVHBuTVA2LTdycHpPQnJQcmkxblRmVWtYeWhfTm5oUHRvUkl3UU93OVNidEdDRmdZRW5EV3hBLXRpU2lGcldUUml0YWdZRFpzbDVYLWFYeWtOT2lqS1lWdGdGTms2ZXctdzJiX2szZnJn?oc=5",
+        "source": "Military.com",
         "kind": "Independent",
-        "published_display": "Feb 26, 2026",
-        "published_iso": "2026-02-26T08:00:00+00:00"
+        "published_display": "Jul 16, 2026",
+        "published_iso": "2026-07-16T07:00:00+00:00"
       },
       {
-        "title": "Dell's Alienware Area 51 lineup is back for 2025: here's what you need to know - theshortcut.com",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFFZNVpWaDVlcGxNejVGTHF4b0dXdF94WjM1bl9kNExyTGVHN2Z4Q0s3NE9GVnZzMmlfTzVqRkF6aGx5S2JhMkhIb1Y0S3hvM2NSMUNBV2dtTmhGMGwtX3hocVZzcmF1X1NUYW1XZ3EyZ1RlZVo1ejlLN2NxM1FfZi12SHhrUVg4R2dhTU9pc3M4V2NqbE1xS2dkeUVFTTBXOHg3VkEyYmc?oc=5",
-        "source": "theshortcut.com",
+        "title": "What would've happened in the lost Stargate Atlantis movie Extinction: Mystery aliens, time travel & more - Substack",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1RaUhubnljVDNzWXVFb2pwYV84TC1rMTRHSDMtSUZHTmVyZUl4aV8tYTl4Rl96cTNKdF9BY1hiT1MyNEdJQnRuS19lUzVxMGF0bEpJZ21Vd3d0SjQwd05YQ3VBZTYxaDB0VG5DT0x2ZGlfSno4dEZzeXR3?oc=5",
+        "source": "Substack",
         "kind": "Independent",
-        "published_display": "Mar 26, 2025",
-        "published_iso": "2025-03-26T07:00:00+00:00"
+        "published_display": "Jul 10, 2026",
+        "published_iso": "2026-07-10T07:00:00+00:00"
       },
       {
-        "title": "Alienware 18 Area-51 is $2,799.99 for Cyber Monday, $199 under a MacBook Pro 16 - The Mac Observer",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiM3RxODBrQ3lzaUNkeHlGRXlGSG9oRndhM1A1RUh0X3g0cWFhME1taUZZNkF1bWZROG5lVEpzaWdGc19vNkJHZUN2cUVRRnlIN1ZNMVRuVEVPb2hiTzVZc1BiOVFTNVg2ckJ1SW51UEMtYWNLanZ6N3JFSnVMZ0E?oc=5",
-        "source": "The Mac Observer",
+        "title": "Battlefield 6 Frozen Aces links Vegas Strip to Area 51 on December 8, 2026 - jeu.video",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoU0dyeUZtLVpDWC1SZG5VN1F0R0hNNC1HMC04cWtKSXlQZ040YXdxdlAxRmxuVHZ2dlZLaHdHc2FybGllSm1mWW9rM2VYWnJRM0o4Mzh5ZjVTMVduQV96Q25GdklCYXpMY2xhTzFn?oc=5",
+        "source": "jeu.video",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T14:02:31+00:00"
+        "published_display": "Dec 3, 2026",
+        "published_iso": "2026-12-03T23:03:25+00:00"
       },
       {
-        "title": "Cheema Y Follows Bermuda Triangle With New Album AREA 51 - Rolling Stone Canada",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfTjh6R051WVpKZkM3Y1BYZmNxU3YyX3ZxVTc1SGtQZXBEY2ItS2xrcE9jVHhGZDl5azA4ZVdTNUNiY2tmdEw3MGtqUHptelV5RlNMMUcwS2FDREtLUGdGMnlQbk5mQVhNa3JaakllUm5nNXc?oc=5",
-        "source": "Rolling Stone Canada",
+        "title": "AREA 51 Cupcakery Expands To Bolingbrook With Third Suburban Location - Patch",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTmFOR0x1VUZSdXNZNU9CTDYtSU5hakQ5VDh1TkZOcDNYSVhGLXpUVjlYc3RrT2RqdFhFa19qQjVsSjJHbVQzU2Y0WllfUkZpQ0xyZnVoaXczTHNRY3FVaVhYbkduVmRzaVJvR0N1bm5QeU9DSlI3Q1lZT1Z6T3l0a3hCVnUzUmM1R3VsaW50dVNEejJYb3FscDE3eUw5MFhFYThGMU16eEZqUUMwRFJKQWhFdFNUdjh1WHNndXRB0gG-AUFVX3lxTE5OYU5HTHVVRlJ1c1k1T0JMNi1JTmFqRDlUOHVORk5wM1hJWEYtelRWOVhzdGtPZGp0WEVrX2pCNWxKMkdtVDNTZjRaWV9SRmlDTHJmdWhpdzNMc1FjcVVpWFhuR25WZHNpUm9HQ3VublB5T0NKUjdDWVlPVnpPeXRreEJWdTNSYzVHdWxpbnR1U0R6MlhvcWxwMTd5TDkwWEVhOEYxTXp4RmpRQzBEUkpBaEV0U1R2OHVYc2d1dEE?oc=5",
+        "source": "Patch",
         "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T15:28:23+00:00"
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T16:31:38+00:00"
       },
       {
-        "title": "The Alienware 18 Area-51 RTX 5070 Gaming Laptop with 32GB of RAM Drops to $2,260 for Black Friday - IGN",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFVidDFDS2NuSjVUREtqZzN1UlBqQk9zQ2k5eUozeldjdjhpVGpYMG1ma19sYzN0YXhxY0FwSk9zVVdsZ0JJOS1wN2s0TXBIbEJEUU1qdlhvclpTR2kwa3B1ejhySEhrM2l1czhkOW93MkdVQi1mWERuS1pjYWMyZEFlbHBQbTJ5NEtyMG5rckhvM1gxazVlbmNaQkp2TTByV3c?oc=5",
-        "source": "IGN",
+        "title": "Mizzou researchers gain rare access near Area 51 to search for Earth’s earliest animals - Show Me Mizzou",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnljd05FRV9VSTVRQnZESlQ3ckJGTTNXSFE5dmsydFhjUlBoM213N1NxdGxKSDVTX1RuOXJraDdOVEFKNmVNaEd2Q3hwVklYOGp2SGc2WU1OTk1oa2JBVU92SllENU1OXy11LXlrejJtY0dtZFZQRnptRXhzTU1UWU5YRmRHcnJPa1V3VkstdGtMbWxwekNSVGxodkh3c1l5V29TdldvT2lKc184R1Y5czRhZFJHOEJVbGhsWQ?oc=5",
+        "source": "Show Me Mizzou",
         "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T00:49:00+00:00"
+        "published_display": "Dec 1, 2026",
+        "published_iso": "2026-12-01T14:00:35+00:00"
       }
     ],
     "bigfoot": [
       {
-        "title": "BIGFOOT RUMBLE TO 6-0 SHUTOUT WIN OVER OILERS - Idaho Steelheads",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVm4yb1VIYVhwd3BuUU95cEw2Tng2TWlPTnh1ZDZINTJkdmJPYzZvR2JGTEZmdlk4QkQ3Q25pRU00OU1LaVN2MjhoS3lKWE5HUVlfSzNzSXZ4RFc3QWY5SVZsR2VmWlVLTmRIc2E3Y2paZmZIUTVEdVJzX2pjYXZINzJhY1BJdTZKMzRheThUOA?oc=5",
-        "source": "Idaho Steelheads",
-        "kind": "Independent",
-        "published_display": "Mar 20, 2026",
-        "published_iso": "2026-03-20T07:00:00+00:00"
-      },
-      {
-        "title": "Sneaky Sasquatch comes to hundreds of Apple Retail Store locations this holiday season - Substack",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uVUlRSzNwQUFZTUhtZEV5V3VFWnFQaUJkM19XbFE4RjlrMDFOSmpKZkJHQWpCaTVoRTcxVnI3RUZscnpQZWx3TENncXBNa2JadkR6NnBMMmtSckpYb0E0YV9HVmtkQQ?oc=5",
+        "title": "A Strange Episode in My Life: Part 1 - Substack",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93LVZTRFhaTFBBelNqc2V4Njhuc2FPLW83OFZfeHlWZlhOWGhYaGFQTmlYaWFxc3VYODdBZFdybU9oWVhGcEFNVkxEelN1bXc2RFlzdg?oc=5",
         "source": "Substack",
         "kind": "Independent",
-        "published_display": "Dec 9, 2025",
-        "published_iso": "2025-12-09T08:00:00+00:00"
+        "published_display": "Nov 16, 2026",
+        "published_iso": "2026-11-16T08:00:00+00:00"
       },
       {
-        "title": "Local fighters go nearly perfect at Alberta mixed martial arts event - Energeticcity",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzBTejMxT0N6WjNfNGdKTTFsOEVsdk9CZFBxVm9MTlJET2JZcWZLOTdQM24yck1WcDh2bk8zdTV2REw3a0ExQ2NDMlp4dFMzdVNKc1UwSnJMTGQ1U3M5MTVTLTFnTkFpNnJzUTNZSjM1d3c4ZlVOanVtT3R4Nk1QNTBObmwzb2xwakRtLTljT2FrNy1OY3pyaVRyOFpFQ1B4bzNkZnhCa0U?oc=5",
-        "source": "Energeticcity",
+        "title": "Denver Riggleman (@denverriggleman) - Substack",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IeDM0MzQwRDhHcEJpMTdaNFhsUzJPVFlhYzlzTERwRk1LcGFnVUNPZWtLZUoxTkVXcVE0VWhmNVhKMjJCXzViNWpQelNYQXQwVUl6Q0MyWUhQR1V2M0FJYXNHN2Y?oc=5",
+        "source": "Substack",
         "kind": "Independent",
-        "published_display": "Oct 10, 2025",
-        "published_iso": "2025-10-10T07:00:00+00:00"
+        "published_display": "Oct 23, 2026",
+        "published_iso": "2026-10-23T07:00:00+00:00"
       },
       {
-        "title": "Bigfoot, big laughs take the center stage - The N'West Iowa REVIEW",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMjZwWGFwQ2VseFVjeTNHeUV5ak1RS2R2TEhCRzR4ZUhzYzRnTHJicFlZZ255LVE2SG5IX2NIRnhURzI1V3FnMXFBUjQybnNRTnM4a1RCcEF5MmtJV1ZrN3lJNFJFQ2JoUEpDaVYyVnlvaUpJQWV1czNmeDAxOHc3ZkVTckJQYk5pMU1RcDB5TGFpcWFCcEMxeFlOU2FTODh6MGliczNkTG13Vk9XLVBsWU1EM1JNNVNXdlZlcjlxUU1jel9YSm1j?oc=5",
-        "source": "The N'West Iowa REVIEW",
-        "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T14:00:00+00:00"
+        "title": "Retired Paramedic Says Bigfoot Swam Into Lake James - Substack",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcEdWQk9kaUNMZGhRUHBlcWg0RV9zbmxFNGlDQ0ZjNm1hSk5xcGhKZnZDZ3BFMy1LdFZ6NEE1eGQwcHg0UXZRMzFDb2dheGhPMEl3aXFRbmRCR19oWlRlQVlleVNUcjFYUmR1MTBLV0NjMHdCMFRvS016UG5GdUtSYU1rUmdfVHZLQVg4U1hB?oc=5",
+        "source": "Substack",
+        "kind": "Independent",
+        "published_display": "Aug 29, 2026",
+        "published_iso": "2026-08-29T07:00:00+00:00"
       },
       {
-        "title": "The U.S. Forest Service Just Published Three Documents Detailing Supposed Sightings of Bigfoot Over 62 Years. What's Behind the Release? - Smithsonian Magazine",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYWs4Tkp2NFY5MUZLc0RtaVVsYlh3Mld4ZDBNMURvdDl5clRIMjllR1k2eVVjZEdWZDNSZXl4X1lld0pmTlR0TnY4RmNsMV9zVEpYTzVJLTYxYWlQUFFfLTlyRnZ2SlBPeHNkSEg2QmItZTZ5M2sxTjdiVkMyWTJVZm1IMXJSeEJHWjFpREx1WDJ1enFfREN6NGZrNzZFSnkzelo3cVphV0dzN0hUTVFpOVAxRF9WMGtNMTI4aEN0S0VLeDdnOEoySG1IOXo5b2lPNEtkYUNqR0V2TFd6U2tfSkZQNE9XVk1pa05URkMzSW1xQ1duQXhqVkFvMkhvbjZfTEhvejdCSnBzTjdvQ3c?oc=5",
-        "source": "Smithsonian Magazine",
+        "title": "The “Bigfoot Files” Have Been Released - Answers in Genesis",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTR3ZhVERkUGZiVXp6UjNXUkM2ZWhqdG81bTNtdFMwSnZYd1BzUFB5TGhZdS1ZdkRtYjIxVjlKQWxiSGlxNVVjSE91cDFzNmxaelJ6X3FGUFAySkZ3cEVOYkhIclBXaXRRUHlvZS1rWUdJcTUya1RXMTd3?oc=5",
+        "source": "Answers in Genesis",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T13:00:00+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T11:05:43+00:00"
       },
       {
-        "title": "Did Finding Bigfoot Cast Bobo Weight Loss? All the Facts Here! - Comité Asesor de Vacunas de la AEP",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaTQ5MXBDZDd5VkhwYkpxRlNaU0RJNjlCYXgtWUNaLVpUS1pGaEdOTXhXQXRwLUQ2VG9XMlpGWVdGeFA1M2s5SndUZ3RDZXA5ZlgzMWp5azhkRWdZRXNDaHUwd1A0LS1wczlsYjZRNC1MYTVKRXg5dVhNT2tTRVhCRzlUWGtpYk5NNTE5dlQwd3VFR1RjdWpqdF91WkFLNk9pRllXZV84c3Q1WjJzS01JaUV0QjJNUUwxSDJmbVQ4UVJUdzdCTzdIV0dpYXdxWWNiZDdlc01mQ1hpbG44VkN2SnpEdWU1bHlEbXdlQmxRR3lKZw?oc=5",
-        "source": "Comité Asesor de Vacunas de la AEP",
+        "title": "Postcard from Boise: From chicken soup to Bigfoot to a blue field and hopeful Aztecs fans - San Diego Union-Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWi1nVTU5YXI0bFAzYkNLQWMyOFFXbGF2djNJNEplWkV4UTF1RVB3Umx5WWRFYWVKdF9ocEVLTUliMEM5Rm82dEx4cUsxcElQZ2NvMWMzN1BSN1RMcmE5Q2VaTTUtSEMtWWI5NjNLODFtWWxUUldKcUVZT0FodmFZS1hENUljUm9xb1k1dWM1NDhlN3lfUXVrSGZxTGxiQzNnN2VVcW1fYUNlTDV5Rk1zaUdkX2dOdk1YdEx6YnZ1NkVSSDY1NkxtZWpGeU5pZGtIY01r?oc=5",
+        "source": "San Diego Union-Tribune",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T00:55:03+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T09:43:40+00:00"
+      },
+      {
+        "title": "Bigfoot Investigator Reveals What the Government Knows - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSlAwTUY4NURMZ2hxVXZfRFJZck0wSE10WXRyTnQxakFXX0VoRmZUYkE0S2I0a2lIUHlVdFVLc2xfQjRkOXRYbXhRU2tZYWJVRmxOS2pn?oc=5",
+        "source": "Fox News",
+        "kind": "Mainstream",
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T21:18:43+00:00"
       }
     ],
     "flatearth": [
@@ -765,14 +765,6 @@
         "published_iso": "2026-11-07T03:08:52+00:00"
       },
       {
-        "title": "Pilot risks career video flat earth sun moon from airplane - YouTube",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1LTVF6eFNiMVNHdi1neVN4MHRuZG5OVmhTcEYxeDZuYnNmZjdyR0xRN3JMekZObFZ5anJPUjRDZGRiQQ?oc=5",
-        "source": "YouTube",
-        "kind": "Independent",
-        "published_display": "Sep 5, 2026",
-        "published_iso": "2026-09-05T07:00:00+00:00"
-      },
-      {
         "title": "Living Inside Collapse: An Interview with Anika Jade Levy - Chicago Review of Books",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTS1Zbk1DRkl1NVgyQnphZVNFNm9LSmRGalZremVaZzZzcnhNOTZFU2NuenFCR2puOFY4eFJ1SmJmMU54eVdZQ0xNSjFOSkNkeV82VDB2TE9obkw3bTV1My1ualBBUW1qVzh6bGpFdHpqSHJTTjJFR1cxOGZGbXNTUTlXeEE5ZFJzRFRRd0I0M3NNcG5EU193WVJqaW5BZ9IBowFBVV95cUxQTmRGeWFOVVZuTEJ6TjhqMmpBYlBLLVp0dHM0QTRrOHpTbHptWlhZdzUyakR5Ry1GRUN4ZzkybnRYR21qZUt1WF9TZV9wWS1obVBYUGM3aTRzYXRLVG9EMXV4eFd1UzJhYnB4R3RQVGJwbWlWOVQwcFpLaF9wUGhHMENWOVlQYks0VjZxWUM2VDV5YlgtNnRFZXp1blZOOUVFdzM0?oc=5",
         "source": "Chicago Review of Books",
@@ -781,12 +773,20 @@
         "published_iso": "2025-11-05T08:00:00+00:00"
       },
       {
-        "title": "Chhota Bheem’s love story, Kerala’s flat-earth moment— ‘What if’ reels are strangely good - ThePrint",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU2RLSUt4bVBINVBuZ3A0LVJiWFIzclprMmdqVEdoWl8xUWJ4QXBJRXJuY0lTdm0wZE5GcmlvaVFqYTdlUE1lempYS2dTb0hZQ2syUDQ0SU5GY0dYalZNYklvc0ctNV9lTDBkdjZxeGJwWnhRNl9BMkdiWjdfVDFOX2xFWXlHRmowa2FLN2JUQdIBlAFBVV95cUxOVWhfWHM3WW1aR0JoY0tWOFo2YzZMMTRSMEZYZmxOS2hpVjc3UUtwVTdGREc4X1hGbkVvWVo5RGJSRkZIRHdQaHRHazZ2WjVNVkR3OE9KZ1ZCOGFqQ0M4WGZSQXpmY0RFTjhJUkM3U29VaUNvd1p3ZU9IX1VmZldyVzdPQWxoUWRPcjdwQ0JGckV1YjZm?oc=5",
-        "source": "ThePrint",
+        "title": "'Bugonia' (2025): Review - by Asha Bardon, MA - Substack",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSNDZheEdaUmlTdjlZTC1BY3laYTlqU0JLdnRPQjhzOUpHY0JiMDJ1WEdpcjZUa05qdjFKN3k2c2QyeWVHTE1rc25hQTdTREI5dDJxeXBGMWxvV2txa3VyNzlUdlFpeEk?oc=5",
+        "source": "Substack",
+        "kind": "Independent",
+        "published_display": "Nov 4, 2025",
+        "published_iso": "2025-11-04T08:00:00+00:00"
+      },
+      {
+        "title": "10 biggest conspiracy theories in space science ever – number 9 is absolutely ridiculous - BBC Sky at Night Magazine",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTDN5aUhtNzBXa3FiUmZYWG9SN1NyVEpzOEItYVh5VFpkMHNadnRiQVhKU1hhZjNSQ1NtazRHY19PMXhkd0Ztdkl3SUlVai1pVm41X0FEWUw3VTRCWV9YWDR5b3lENW0zR0Iwc1czYWpSazlacXVWSUthMzZMTU16NnczY1V2b2hSZ3lqTw?oc=5",
+        "source": "BBC Sky at Night Magazine",
         "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T14:49:11+00:00"
+        "published_display": "Dec 2, 2026",
+        "published_iso": "2026-12-02T14:43:49+00:00"
       },
       {
         "title": "Doctored video falsely attributes flat-Earth remarks to Pakistani astronaut - Global Times",
@@ -797,12 +797,12 @@
         "published_iso": "2026-11-28T07:51:00+00:00"
       },
       {
-        "title": "flat earth trend - CILISOS",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb0JTb3oyaDAyWExvTmNHa1BEZ29taS16Q1hQMS1IRHFXQjRBZTJGYXBKTDVoZ0FhUk1VZF9PUkltNGdtTE9mSmt2cTdMcUxwRlhQSTBaNk5aS0doUHFOY09YTER6Y3NmckFrUFY5S180M1lYY3FTOGVjSmNzU19xZVJGRHA2anJIRWtqYzRGVC0yUGpuM3lYcmctQ3JGSjdLalpITW1YajJ1a2FsN0HSAa4BQVVfeXFMT29CU296MmgwMlhMb05jR2tQRGdvbWktekNYUDEtSERxV0I0QWUyRmFwSkw1aGdBYVJNVWRfT1JJbTRnbUxPZkprdnE3THFMcEZYUEkwWjZOWktHaFBxTmNPWExEemNzZnJBa1BWOUtfNDNZWGNxUzhlY0pjc1NfcWVSRkRwNmpySEVramM0RlQtMlBqbjN5WHJnLUNyRko3S2paSE1tWGoydWthbDdB?oc=5",
-        "source": "CILISOS",
+        "title": "Kim Kardashian doubles down on moon landing conspiracy but draws the line at flat earth theory - HOLA",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHRfa1ZSSFRCS1BMaUdQYTI1V2JUdUJzNmNZZ28wR1RFZmZWaFVVS0c4NTNURURlZF9YeVFheXdJMGpoODc2VDhTRTl0bUwzTE5fSlFabmNIeHV1T1JNVnFiX3RESmRFelQxUWRGRGYwVk0xOHZoalFJSjRKQnBJX2dIdG9PNFFLOFNJZ3J1eWVtTXl0MkxjTlZYY0x6dw?oc=5",
+        "source": "HOLA",
         "kind": "Mainstream",
-        "published_display": "Nov 28, 2026",
-        "published_iso": "2026-11-28T05:17:08+00:00"
+        "published_display": "Nov 19, 2026",
+        "published_iso": "2026-11-19T08:00:00+00:00"
       }
     ],
     "birds": [
@@ -831,6 +831,14 @@
         "published_iso": "2026-11-24T13:03:41+00:00"
       },
       {
+        "title": "The truth behind the ‘Birds Aren’t Real’ conspiracy theory - The Telegraph",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSmNld2t6b25KV3J2Qmw3cldvOEVVRzVLY3c2YVU1M0NXc2NEc2pnVlZ3NWYtMGxwWktRSzFhc0JodWU0U1RZbDBCWjNtcjVib18zWWJvM2ttMW1rUGFHYUU3RkU0bzRYWk1weVZzSllTZGxNYVBuRVpXNzl1dDZycTBZT19DaF92TlFDR0VCUk1DVVRLN1lNM3RKNUZGR1poT1E?oc=5",
+        "source": "The Telegraph",
+        "kind": "Mainstream",
+        "published_display": "Jul 9, 2026",
+        "published_iso": "2026-07-09T07:00:00+00:00"
+      },
+      {
         "title": "The Birds Aren't Real - IMDb",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40ZWxCemtmb2RZWmlkQVB4SkJoTEN3TVc0aHZLaHVxVDFLRGNFLVVhR0JVZVY5SnF5am9Dbm9wRFl2N0l3Sm5mUWJpTlJucjNienJmLVJ1dlRMdDVLbGdpU19jLTYtYlhPNlpjUU9Paw?oc=5",
         "source": "IMDb",
@@ -845,17 +853,17 @@
         "kind": "Mainstream",
         "published_display": "Feb 2, 2026",
         "published_iso": "2026-02-02T08:00:00+00:00"
-      },
-      {
-        "title": "Everything You’ve Been Told About Birds Is a Lie (Published 2024) - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaWx6S0dxY1lRN3RXSkNsVXBrakNyYVBHQlJFVmRVemh0dFNXU1FOVVhmZHVLWUV3S0Q4aXRzNVZMb2pzRGxFVnVtUzdRaDVqQXFfdmFBeEx0MUdBeVBMR0VSVjFwUHAzeXpFaWhVcUtNS0FraUM3MXN4WXhCWXEyQWxRTHpZVFZnWEJSRTctX204dEgxOE9YWFl3UG5JUQ?oc=5",
-        "source": "The New York Times",
-        "kind": "Mainstream",
-        "published_display": "Jun 5, 2024",
-        "published_iso": "2024-06-05T07:00:00+00:00"
       }
     ],
     "rothschilds": [
+      {
+        "title": "Trump’s inner circle are now his most dangerous opponents - The New World | Substack",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1abXRCSnU0UDBMMTNyWDdGQ0RNRDg1dkdWdHJzbWkzTUhiNDVrZmY5YVRvaTNRVnRXVllJSHVvb2VEWDQ5dDh4SDJfeDZiNGNLQkxZNFZaYzgxQU1RZnRJejdzdzAtSWJYd2RDYWh2Vmk5NTRtZ20yaWd2bw?oc=5",
+        "source": "The New World | Substack",
+        "kind": "Independent",
+        "published_display": "Sep 11, 2026",
+        "published_iso": "2026-09-11T07:00:00+00:00"
+      },
       {
         "title": "Guy Burgess, Cambridge and Marx's Apostles - The Lownie Report | Substack",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN1JfSndmTkNLSUNucUV4T3BSWjNCMFZfeXVLT1prRTdqblhScGw2X2hiQnJZVTAzNXRiV2tlYS0wX2pGODZMamJDc1I1ZjE3Um9uTENUd29WbjF1UnczMm1FdXFZV2JOTnVpUWZvc1ZMX3VYZC1oX0V4SzVtUGFlNGFR?oc=5",
@@ -865,44 +873,36 @@
         "published_iso": "2026-07-19T07:00:00+00:00"
       },
       {
-        "title": "Jeffrey Epstein Pursued Swiss Rothschild Bank to Finance Israeli Cyberweapons Empire - Drop Site News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVG42VEhQcllaOEVEMWMtcEZGYk0zOTA2dHFmb3VJTEhiTm93RlF0aU85RHFwV3Bna0FwYVpFT3pKX08tRmZmc3Z1bThRT0V0VDY0Q3pzYTI3QWZIUjhOUG1XSUc5UmVJQXllUDR1SXVQQ3ZXOF9OQTUtTkdLaXZKZjE0b3V6NjlvZmFVeDMwR0FtWGs0VXowNFdkYVpkMXhZMEJqRWxFMmxLTWkzWk9N?oc=5",
-        "source": "Drop Site News",
+        "title": "Listed: the bankers named in the Epstein files - TheBanker.com",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MWlVqSUUzS090Z1BPUGpaOU9ld2pQSUhaUGU1dEhhdzZwbVJSWnlEU1VaQU5uZUpMMzVOaWxDRjFuNXhYRkh4cjJqQkFwTUczMmYxNnFwb2k2QjFubXI4VUtGamxnMFNrYnBZNHlXa3piUUFGU1VESkF3?oc=5",
+        "source": "TheBanker.com",
         "kind": "Independent",
-        "published_display": "Nov 18, 2025",
-        "published_iso": "2025-11-18T08:00:00+00:00"
-      },
-      {
-        "title": "The Passing of the Ultimate Royal Insider - royals extra by sally bedell smith",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FTEZ5MTBLWkdXQkdLRncyaGlCTlRHbFQ1WUtfSGxRakpxZUlacmJuaUV6NnM4bndDek9zbTBNX2lXRzVzM2R1ckRaS2FxR2NwVm5RSnhWQ0JPeDFDcFJ5WEhHUkR5d2xPOW9XRjlYWjZWZk1odE9Pb1JWR3lUQQ?oc=5",
-        "source": "royals extra by sally bedell smith",
-        "kind": "Independent",
-        "published_display": "Apr 6, 2025",
-        "published_iso": "2025-04-06T07:00:00+00:00"
-      },
-      {
-        "title": "Where Do Antisemitic Conspiracy Theories About the Rothschild Family Come From? - Britannica",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU9Qb2tkYWMweEpqNldqWDBhb1BPdmwwMDhpeG5FbW9iU2dOaGN6R01XdzJBTDh4bDFTTWtBQWl5c21oUDAzV1FKMWZ1dHpQaG9oRnBWSnUwQjVibWkzNEVaSVdwREpGY1hCVEVWdXZCV0xtTklhalNaYnptbmRQMWYwaVJmaE9KcktqMTBYZ205TEQwODdVRU1CRC1YMlo3NlhLSV9MVUdmN1NqcFBRWjdn?oc=5",
-        "source": "Britannica",
-        "kind": "Mainstream",
-        "published_display": "Nov 26, 2026",
-        "published_iso": "2026-11-26T08:00:00+00:00"
+        "published_display": "Jul 16, 2026",
+        "published_iso": "2026-07-16T07:00:00+00:00"
       },
       {
         "title": "Rothschild & Co Swiss Wealth Management business named 'Best Private Bank' at Citywire's Private Banking Awards 2026 - Rothschild & Co",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOM3RBYnA0bWc3SFZSNTZNUUdCNURpVXJaQmJyUFpmbHl0Y1hQT2w3eGRKdk82QzY4R1hZVEN1QVRtZWVoY1ZDdFl1TllzbDNBT3E3czhQdUZzQkRIY19GVEtUcndmV0wtZ1QzLVBHSDlzMWVmZ3ctcUVtLUxPZFExQUR2ZzhmMUtmVE9TRS05bWhvZG04VFJtTTJtNnE5SURTMF9KT0VaVy1pZy14YVMyX1M4VnNxWC03a2d6RXJ2X1RISVY3aWd4RVEtaU5MMGdxc0d2Y2xyV05oTVZOQ2ZKX3I1ckJOTFVQMVQtZnY2dUR2VVJkVXg0ZzhnYw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOXZ6dENhMy11UnEySGw3MmVaR3lzczZhdWhJVTFnaDhJbXNHaDlreHlwMy1rZGloWmxEdHRNVlNjZlJzdzNMUWFKSTZpdDROTEFBNjVxU1BGMzQ3S2w1cUl1X3hPekRTYmpkaUFMZDZ0Q3c3QUwtdE1GU1kta1A2WF8xM2Z6QlZhdGtUOXNmVl93d0I3UExRejB6c3U3eG1MU1lsd2FLLW1yVGYyWHRyUEFXU29YR21vLWNyVERFRS1JMnUybkxsMVlsd2lnQ0M5azhPanJsbFRKNHJ3UjJZTnA5V0c5T2o0VzE5VzR2Sm5yWUotRm85Wkt6RQ?oc=5",
         "source": "Rothschild & Co",
         "kind": "Mainstream",
         "published_display": "Nov 19, 2026",
-        "published_iso": "2026-11-19T17:57:58+00:00"
+        "published_iso": "2026-11-19T08:00:00+00:00"
       },
       {
-        "title": "Rothschild & Co’s Swiss Wealth Management business wins ‘Best Private Bank for Succession Planning in Switzerland’ at Global Private Banking Awards 2026 - Rothschild & Co",
-        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPYW9TWjVhbU1ld3N5RXdzdVY3NG83czdjZ1FOUldmY1I5SXlGdzNqYnlsb1lVSEhKMzBfM09XdWtuRlB1V29tNWJrOUNEOXpMbE1jc2czMlJuUU5JelhzOWl1V3lZWFlyaVVPbjgxMTA4V1ZfMFY3Rk1GTHlhQXpPSDRuVDd5OTktMEtxYTE2cmFLNjhsSFlUaC1zeUpPTm1SclV0bVM4U2lVck5xbTE2VFh0azI3ZzlwUTZiN3prVzlCeV9Wc1lCelljeGdUX0tURThPbTJ3T1lXWlhBNGV3ZDY2ZHNYbGk2bW1BZUJmYm5sajRKTTN4aXAxTEpzYnBYREVTdlRkTU16RGhhNTlWeUdtRGNtMWt4QVlTVE0yaGNHTHNiOUNuZkg2SGxrZzRj?oc=5",
-        "source": "Rothschild & Co",
+        "title": "Rothschild & Co's Italian Strategy Central To Growth – Report - Wealth Briefing",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM1BHdHNWbHNSeWVtOWF6V09nUl9rWnpTOU0tVXBfQnliSjR0S1Rab3gyXzhnTUFZb2k5WW5oUjRzRzA1a2pwVkdnTm42XzhzUDQ5bXZTQ2lqZHdOQV94c3ZSbElZMVYweEl1SlNSeEc5Rm8xRmtfZEM1ZVRCcDc0ZmdRVy1za2QtNDNMMHV2c1c2eVpKcFBhVEptMWZpR0FWaF8yWWV5Z2g5RThWSUstZzJR?oc=5",
+        "source": "Wealth Briefing",
         "kind": "Mainstream",
-        "published_display": "Nov 6, 2026",
-        "published_iso": "2026-11-06T08:00:00+00:00"
+        "published_display": "Nov 18, 2026",
+        "published_iso": "2026-11-18T08:00:00+00:00"
+      },
+      {
+        "title": "Rothschild & Co appoints Geoffory De Ridder as new group tech and ops chief - FinTech Futures",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSkFVM0dwVUxDcFJzc3o1Uk12NGVYQzBYZ3ItTlRGNUp0SFFyNUk4dE9mOXRyMHFKSmRjRjg4Njdtd1BRNzNyS3dfS1h1N2gzM2NrZUpOZEFXU3JHQ3p6d0p6bWp5ZjFFZklsRUs0NktwRjdMTHNzZDY0WXdGU0FObVd3QUNCSmlpa0JOUExYYlZ0Zl9nNlREY3pXcFcwV0ZsY2x6aXRlSmlxcFhkQkVlMVdUQ1NpeXdZVEdIQlJmbjJlUUZWNmpnaDVCaEs4R1pqZFJF?oc=5",
+        "source": "FinTech Futures",
+        "kind": "Mainstream",
+        "published_display": "Nov 16, 2026",
+        "published_iso": "2026-11-16T07:01:12+00:00"
       }
     ],
     "fed": [
@@ -931,78 +931,78 @@
         "published_iso": "2026-10-12T07:00:00+00:00"
       },
       {
-        "title": "Markets All But Certain Of December Fed Rate Hike, See Another Likely In January - CU Today",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa2Q0MGdicXlnd0V3T01sVUNrM21TOVZoUF9JdmNFczlGc1Q4SVBwMEkySFRzNEp2UzUzSE1NdTM2M19WT0llXzcwU195QnpLeG5WZzdXX1VXem5zdGVnVUdMZXVhaHZPazJpamM4VWVTZXVuMkpmbTRaUXczNERfZFRvazVzLUI0eGVVam5Md1R0SlpTVmw4MUM4OU5MUEI1NGVHQW1OMDRMRlgxd1FGWndfZHphYm8?oc=5",
-        "source": "CU Today",
+        "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week - Eagle-Tribune",
+        "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOGdIQ2VraklqYkxPSUpLOUNDbVZ4bzVpU2xCN0IwSFhPcVc5OVFrZ19mUnkzZ1NzVjM3VG1IZmNMa1k0cWpXZ2hkRDF6OTVnUzQ3eGZxSXJNZWpjS2cxbUN2RjMzajNHYXRTaXdnZVYyTEt4YlhtTVdHcHY0RWQ5YVBKVmVBWEh4dDFQY1RxN1h0eWxPMk1md25OS3FwdnFJWm9mZ0htMzhaTDlIMzZWUUlNWk93WkJneXlGbldIY0JqN1V3LUQ3Q0Ffd3NNVG56Mks4Tnp2R1Jueld5VkJyZ0JmcnVoekw2Unh3amtJRTEtTnVacWhTYWFwX3dOcjhHRE13M0dVVTdCcG9idzFYaUtMZGYwaVE?oc=5",
+        "source": "Eagle-Tribune",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T14:20:43+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T15:00:00+00:00"
       },
       {
-        "title": "Federal Reserve: Three further hikes expected - Deutsche Bank - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0N3UHFtT0h3Nm80azM2YUZBOVU0TVVxd3JVUDJZaWxvdW5jTTEwNm9yRTNkYUtiVlJjLVhVX1kzaW1Pa0ZjT0xDQWVsajhuUU82MjhSNTFLaS1hbXpsSDJOek1EQ0s3Nk5JSjBOaVgtTEVfT2huNzFNbDYzNHliQnlVZTh0YnhFSnl5RUJfQ0hqUXM2WnVvQWxLVFNjSXdWY2M4?oc=5",
-        "source": "FXStreet",
+        "title": "Eyes turn to Fed rate decision after surprise US job losses - Anadolu Ajansı",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFFpMTRuU0xybHNnd1NmYXo0RUFfdVQ2MnJFeUU4UFBjT21YbFBtZlo3QnJhYnA2SS1hcDdvajlpVHBvaDE0X1E2WV81MmJidjFXSXZ3RTJ6dGpRWjlqYUVzb2t3NFRIV3Ztay1ZLS01R0lsSC1uMDRaUVd1cUhlNHBUMnpVb3VDaGxhNkZ5Q1daLWVJRE8zRTZ0WkI?oc=5",
+        "source": "Anadolu Ajansı",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T13:51:58+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T10:06:16+00:00"
       },
       {
-        "title": "Federal Reserve: Policy divisions cloud December decision - Rabobank - FXStreet",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUnNtM1hnNXBhY2stOTYxQnlfR1BMNkczM3pOUi1HMDc0TlBVYmdPYUFTbjFPTm9BUFZUOVhnSm5qcXdtWVA2TVRUZF9jQnVWZXZhSnozRFZjMEVGaldCUF9mSnFPUDhadE5FQ3d0dGk2ZXdrY0dNNW9RaFZ1RURLSXRVeFdXLS1sbVBTVVp5MVBQSU9MYjJoelVmZERSZk9GS0JGZWRPd243Umly?oc=5",
-        "source": "FXStreet",
+        "title": "Fed rate hike seen next week, with two on tap in 2027 - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+        "source": "Reuters",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T13:02:21+00:00"
+        "published_display": "Dec 4, 2026",
+        "published_iso": "2026-12-04T22:55:51+00:00"
       }
     ],
     "bilderberg": [
       {
-        "title": "Chartbook 428 To matter or not to matter: Two theories of Davos 2026. - Adam Tooze | Substack",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJd245eU5Ic2UyREFGR2VnVFNSMTdsdUVkZE5OYmUyb0RyZGd5Q0VrN1djby1uUWVVSktiSFFMRnh5clcybGlQU3FReFN4eXR4ZjQxcjBNOXBUclE1SFctY1lqdExoUWFHUEcyUl9mcDRNSFU?oc=5",
-        "source": "Adam Tooze | Substack",
+        "title": "There Is No Job Apocalypse - Metatrends",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fMjdhbkk5OGo3MXRwU01GS2FUUk8yaDVETjJNMDd0TFVlblNCdHZvSVhLV3hyQzNSOXhfWXRuVldraWFLTFNGSW1iRHlldGN3aDRqWV9RYUZFbU1PMEFaNHJaaEhoMGZTNDFwMg?oc=5",
+        "source": "Metatrends",
         "kind": "Independent",
-        "published_display": "Jan 20, 2026",
-        "published_iso": "2026-01-20T08:00:00+00:00"
+        "published_display": "Sep 2, 2026",
+        "published_iso": "2026-09-02T07:00:00+00:00"
       },
       {
-        "title": "World Economic Forum: A debrief of Davos 2025 - McKinsey & Company",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLWVTY2tFWW9Lby0xOTdKT0ZQaXBReHlvNkdndnNvSFFROVE2Zk5nQ1pXcWtVMmZNeldTY3JVcnUtZHR0UkJYZ1dkd3Y2azFQMWtsbkxpNnRyOUk0cUFLVXRVdFkyYzkxTFZndl9yYVhtQUJGVEgxTGVhTHNXWEZDQmh1MmhIZURkS0dlVUU0VkNsemlIaEQ0U283YVFxRGVpZXlNai1SUWNMdkNJQlFZ?oc=5",
-        "source": "McKinsey & Company",
+        "title": "Joe Oliver: Mark Carney really is a WEF Davos man - Yahoo! Finance Canada",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTDVDZU40dVQ5NWUxSVAzZEF2T2N0N2xBalZZTGNid3U5ZXZENVJMUnVwV0pyaXM1OXljS01aYkdWNVc5V3BJLWhlUGhlWGsxanVqaGFtcERWSzZWRkN1d1VfRmNzRVNaWUlhSzFrUHVaNDVQeS11UGllSTkyZTJuSUE4cGU?oc=5",
+        "source": "Yahoo! Finance Canada",
         "kind": "Independent",
-        "published_display": "Feb 4, 2025",
-        "published_iso": "2025-02-04T21:53:12+00:00"
+        "published_display": "May 21, 2026",
+        "published_iso": "2026-05-21T07:00:00+00:00"
       },
       {
-        "title": "Davos Debrief: Authentic and David Beckham at the World Economic Forum - Authentic Brands Group",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnRSSHMzME84LXFqSFBGRUo1QjBOenZPVHVKeXN1UWRTeVltNGJuRzNHTzJsYnplV1ZVbU1FanZWNzJnMllZVFdJRXlnUmxHQjVWem9RV2h2RnduY05lNTVVb2xRbks4OFlqWXBXN2dqd1JqdEthdk9mYmJNc3ZPS3hTdmp5dWZNdzRaRVdxMUduWDhT?oc=5",
-        "source": "Authentic Brands Group",
+        "title": "The Race to Build God: AI's Existential Gamble –Yoshua Bengio & Tristan Harris at Davos - [ Center for Humane Technology ] | Substack",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZHVVOHJIV1dkRG56dmNxRXMzV2tjU3VJbXZSemtkWGR5WmpJb0YxMF9JN1VZcjRlYWNFU2xYcjR5YnhkdzlzcXhXZVNXbkdMWDgyckFFcGJxdmRZVXhQTnBZWkdFQU03d0lablBvd0JVVS0weGdiZkd4dndlUTRVOUpBX1RjRkdJMHl2aVJXOA?oc=5",
+        "source": "[ Center for Humane Technology ] | Substack",
         "kind": "Independent",
-        "published_display": "Jan 24, 2025",
-        "published_iso": "2025-01-24T08:00:00+00:00"
+        "published_display": "Feb 19, 2026",
+        "published_iso": "2026-02-19T08:00:00+00:00"
       },
       {
-        "title": "Making the Green Transition Work for Local Economies - World Economic Forum",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU2xWbkZkWEhvazlJRWtFVHNMTVdEMjR1cnQyNGo4dWptUGUwQzVoM0dleVA5OFdMNnl3dkFrWUVCNmlHX0IwcFQ4N1BrOE82QWg1dlFteGhpMUVkMi1TNG1aMW4tZ2xvV0ZrODNkTkItWXUxMmR0NnVMRkRLNlREMnJ4dzY2aGw0Q2hEdEtSdHV6eHc?oc=5",
-        "source": "World Economic Forum",
+        "title": "World Economic Forum board votes to offer Christine Lagarde its chair, with a start planned for late March, WEF says - Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQnlEUVhBMF9JMmg3SlptWDdKMmtJcDZYLUhvWWZ2Q2VWTnN1OUpuUFp0Qjh6dVdkcng3YVVfU21LY1hPRTNoT2x0SEJIc1RtbFlpSWVFTHFJRXBqT056UmZsN25WSjNTQU9jOUZFOFFINGJQMXJnZTRwOWdwbXNfXzJydUEwN0tDMjNlTGF1MjhZZGJmUHBUT0hvNmg2bGw5c1V3a2tGVklQT0lITHFncXJTSXlIQzVLTDh2dTZGeVVIZkhDLWdyaHluSFdRNzUwSmk5a3hXcE8zQ2p2dWsyRnFn?oc=5",
+        "source": "Dealroom",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T12:29:13+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T08:38:46+00:00"
       },
       {
-        "title": "Why the Global Economy Needs a Materials Transition Now - World Economic Forum",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNnhMbGZMMEp3dFZEZE9RT0tOOEYzY0FZbEk0YTJ1MlA1Q25RQXFVYkVZRThzd2Z3R0VGUk9ITm5ZSS1OVVhOU2U4dUt2X1pySEJ4UWh3cVlQdHdFclcxcDR4MUtIdlZfcVFiMWJ6U1pQR3BNV0stTjYxZTF2Y0RpeTRxaTg2cktFa1Q0TDRWWF9MS05RTUE?oc=5",
-        "source": "World Economic Forum",
+        "title": "Christine Lagarde elected president of World Economic Forum - AzerNews",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWUnB6c180aUFXQ3lWa2ZSM05QQ0Jwc0lJQU1leDFGYUtNVHV0N3ZmUTdXTEhxSmVOcFZNekFuN0dEdXZMaFphT1lxTFA5QnBOVmp0Sw?oc=5",
+        "source": "AzerNews",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T11:21:08+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T08:16:00+00:00"
       },
       {
-        "title": "ASEAN Summit: Regional Solidarity and Global Influence - World Economic Forum",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFV6WFNxWWE4SEhwRGZ1LUR3bVEzSHpCSVlUV2dZb3BxN2dSNWNPc2Y0QkZ4R3d3UDlEMC1QUVMzdG5QNlg1aUEwUGY1YkJadXI5TnZFZ0tLMHNMVTBrMHVwcUNhOHItYTNPeXkxOUNHbkwxZWhqSGRZbkpQUUxvV1dNZjAwVTY0OU5lRmFON1lrcnJSczlrWTY5aFd2RV9lUVE?oc=5",
-        "source": "World Economic Forum",
+        "title": "What Christine Lagarde’s World Economic Forum Appointment Means for Business - CEOWORLD magazine",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0tCOHI3MWx3azlKMkVSQ2tRMHZSaHJEbTJLTjVrR0RDdjhUbm0xc1RJbjlXZU12SEhnLXNKMU9LQ3YwTFhnUEdwTlZrSjhaS0cwOVdqcHZ0V09mN1ljbF8xSlF3T3R3Z0RNSWFkMUxRWXNCcUdvVDZweG96bUlmbDVETkRUaXFtT0lPcWtKeEVRM3VNeEJqTnd2alFGdHl0Y3BiOEctbWVHZE55?oc=5",
+        "source": "CEOWORLD magazine",
         "kind": "Mainstream",
-        "published_display": "Nov 30, 2026",
-        "published_iso": "2026-11-30T10:10:28+00:00"
+        "published_display": "Dec 5, 2026",
+        "published_iso": "2026-12-05T07:13:24+00:00"
       }
     ]
   },
