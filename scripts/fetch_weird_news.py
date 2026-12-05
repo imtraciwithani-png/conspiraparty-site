@@ -827,7 +827,7 @@ def render_html(items: list[dict], generated_at: str) -> str:
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Etsy sale: 20% off everything through Dec 24</a></div>
+<div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
 <header class="top">
   <div class="bar">
     <a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
