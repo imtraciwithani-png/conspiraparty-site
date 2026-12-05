@@ -506,15 +506,24 @@ section.cork{
 /* ===== Forms / signup ===== */
 .signup{max-width:640px;margin:0 auto;text-align:center}
 .signup form,.signup-form{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}
-.signup input,.signup-form input{
-  font:inherit;padding:14px 16px;min-width:240px;flex:1;
-  border:0;border-radius:var(--radius-sm);
+.signup input,.signup-form input,
+.signup select,.signup-form select,
+.signup textarea,.signup-form textarea{
+  font:inherit;font-weight:700;padding:14px 16px;min-width:240px;flex:1;
+  border:2px solid #111;border-radius:var(--radius-sm);
+  background:#fff;color:#111;
   box-shadow:0 2px 0 rgba(0,0,0,.2);
 }
+.signup input::placeholder,.signup-form input::placeholder{
+  color:#333;font-weight:700;opacity:1;
+}
+.signup button[type=submit],.signup-form button[type=submit]{
+  font-weight:800;
+}
 .notice{
-  display:inline-block;background:#ffef8a;color:#000;
-  padding:4px 10px;font-size:var(--fs-small);
-  border:2px dashed #000;margin-top:10px;border-radius:4px;
+  display:inline-block;background:#ffef8a;color:#111;
+  padding:8px 12px;font-size:var(--fs-small);font-weight:800;
+  border:2px solid #111;margin-top:10px;border-radius:4px;
 }
 .signup .notice:empty{display:none}
 

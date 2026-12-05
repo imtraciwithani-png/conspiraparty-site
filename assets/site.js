@@ -19,6 +19,7 @@ document.querySelectorAll('form[data-signup]').forEach(f=>{
       clearTimeout(t);
       const j=await r.json().catch(()=>({}));
       if(r.ok&&(j.success===true||j.success==='true')){
+        n.textContent='You’re in, agent. Taking you to your free download…';
         const next=(f.querySelector('[name=redirect]')||{}).value||'/thanks.html';
         location.href=next;return;
       }
