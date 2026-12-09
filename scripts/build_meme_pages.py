@@ -55,19 +55,32 @@ def page_html(slug, caption, full_name, wide_name, full_size):
     full = f"{SITE}/assets/share/memes/{full_name}"
     wide = f"{SITE}/assets/share/memes/{wide_name}"
     cap = escape(caption, quote=True)
+    share_text = caption + " — via conspiraparty.com"
+    share_text_attr = escape(share_text, quote=True)
     x = escape(
-        "https://x.com/intent/post?text=" + q(caption) + "&url=" + q(page),
+        "https://x.com/intent/post?text=" + q(share_text) + "&url=" + q(page),
         quote=True,
     )
     fb = escape("https://www.facebook.com/sharer/sharer.php?u=" + q(page), quote=True)
     pin = escape(
         "https://www.pinterest.com/pin/create/button/?url="
         + q(page)
-        + "&media="
-        + q(wide)
         + "&description="
-        + q(caption),
+        + q(share_text)
+        + "&media="
+        + q(wide),
         quote=True,
+    )
+    share_box = (
+        f'<div class="share-box page-share" data-share-url="{escape(page, quote=True)}" '
+        f'data-share-text="{share_text_attr}" data-share-image="{escape(wide, quote=True)}">'
+        f'<button class="btn sm share-native" data-share type="button">Share this</button>'
+        f'<div class="share-links" hidden>'
+        f'<a class="btn sm" href="{x}" rel="noopener noreferrer" target="_blank">X</a>'
+        f'<a class="btn sm" href="{fb}" rel="noopener noreferrer" target="_blank">Facebook</a>'
+        f'<a class="btn sm" href="{pin}" rel="noopener noreferrer" target="_blank">Pinterest</a>'
+        f'<button class="btn sm share-copy" data-copy type="button">Copy link</button>'
+        f"</div></div>"
     )
     w, h = full_size
     return f"""<!doctype html>
@@ -111,7 +124,7 @@ def page_html(slug, caption, full_name, wide_name, full_size):
 <h1>{cap}</h1>
 <img class="meme-full" src="../assets/share/memes/{full_name}" alt="{cap}" width="{w}" height="{h}">
 <p><a class="btn" href="../assets/share/memes/{full_name}" download>Download</a></p>
-<p><a href="{x}" rel="noopener" target="_blank">Share on X</a> · <a href="{fb}" rel="noopener" target="_blank">Facebook</a> · <a href="{pin}" rel="noopener" target="_blank">Pinterest</a></p>
+{share_box}
 <p><a href="../memes.html">Make your own in Meme Lab</a></p>
 </div></section>
 </main>
@@ -122,6 +135,7 @@ def page_html(slug, caption, full_name, wide_name, full_size):
 <p>All conspiracies on this site are for entertainment. Question everything, especially us. © 2026 Conspiraparty.com</p>
 </div></footer>
 <script src="../assets/site.js" defer></script>
+<script defer src="../assets/share.js"></script>
 <script data-goatcounter="https://conspiraparty.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
 """
