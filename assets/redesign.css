@@ -350,6 +350,8 @@ img.head-sticker.tilt{
 
 /* Nav pins match the red push pin on the cards. */
 nav.main a[href*="party-kits.html"]::before,
+nav.main a[href*="free-printables.html"]::before,
+nav.main a[href*="#signup"]::before,
 nav.main a[href*="case-files.html"]::before,
 nav.main a[href*="memes.html"]::before,
 nav.main a[href*="gift-guide.html"]::before,
@@ -731,5 +733,35 @@ section.paper.keep-cream{
   font-weight:700 !important;
   color:#111 !important;
   margin-top:18px;
+  opacity:1;
+}
+
+/* Compact email signup directly under the homepage hero. */
+section.signup-compact{
+  padding:22px 0 26px !important;
+  border-top:0;
+  scroll-margin-top:110px;
+}
+section.signup-compact h2{
+  color:#fff !important;
+  font-size:clamp(1.7rem, 4vw, 2.4rem);
+  margin:6px 0 8px;
+}
+section.signup-compact p,
+section.signup-compact .stamp{
+  color:#fff !important;
+  font-weight:700;
+}
+section.signup-compact .signup-form{
+  margin-top:12px;
+}
+section.signup-compact .signup-form input{
+  color:#111 !important;
+  background:#fff !important;
+  font-weight:700;
+}
+section.signup-compact .signup-form input::placeholder{
+  color:#333 !important;
+  font-weight:700;
   opacity:1;
 }
