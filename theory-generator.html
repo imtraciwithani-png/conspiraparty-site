@@ -41,6 +41,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="assets/fonts/SpecialElite-Regular.ttf" rel="preload" type="font/ttf"/>
 <link href="assets/style.css?v=kofi1" rel="stylesheet"/><link href="assets/redesign.css?v=v2" rel="stylesheet"><link href="assets/share.css" rel="stylesheet"/>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&amp;display=swap">
 <style>
 .theory-box{background:var(--paper);color:var(--ink);padding:36px 24px;max-width:720px;margin:0 auto;border-top:24px solid var(--kraft);box-shadow:6px 8px 0 rgba(0,0,0,.5);position:relative;min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
 .theory-box .stamp{position:absolute;top:-28px;right:12px;background:var(--paper)}
@@ -49,6 +50,11 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 .theory-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
 .theory-box .btn.alt,.theory-box .btn.sm.alt{color:#111!important;border-color:#111!important}
 .cork .theory-box,.cork .theory-box p,.cork .theory-box .theory-text,.cork .theory-box .theory-meta{color:#111!important}
+.mini-signup{background:#fff;color:#111;border-top:4px solid #C8102E;margin:28px auto 0;max-width:720px;padding:16px}
+.mini-signup h2,.mini-signup p,.mini-signup label{font-family:Poppins,Inter,system-ui,sans-serif;color:#111;font-weight:800}
+.mini-signup h2{font-size:1.4rem;margin:0 0 8px}
+.mini-signup .notice:empty{display:none}
+.mini-signup .notice{color:#111}
 
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Conspiracy Theory Generator","description":"Random funny conspiracy topics for PowerPoint Night parties.","url":"https://conspiraparty.com/theory-generator.html","applicationCategory":"EntertainmentApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
@@ -82,6 +88,23 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <button class="btn alt sm" id="copy-theory" type="button">Copy</button>
 <a class="btn sm alt" id="share-x" rel="noopener" target="_blank">Share to X</a>
 </div>
+</div>
+<div class="mini-signup">
+<h2>Get the free mini kit</h2>
+<p>Get the free mini kit: an invitation and an agent badge from the $12.99 party kit. One email. No spam.</p>
+<form action="https://api.web3forms.com/submit" class="signup-form" data-connected="true" data-signup method="POST">
+<input name="access_key" type="hidden" value="a2adf9e4-98f3-48cf-ab94-208e1705280b"/>
+<input name="subject" type="hidden" value="Conspiraparty mini kit signup"/>
+<input name="from_name" type="hidden" value="Conspiraparty"/>
+<input name="redirect" type="hidden" value="https://conspiraparty.com/thanks.html"/>
+<input aria-hidden="true" autocomplete="off" class="skip" name="botcheck" style="display:none" tabindex="-1" type="checkbox"/>
+<input name="source_page" type="hidden" value=""/>
+<input name="bonus" type="hidden" value="Top Secret Party Invitation and Agent ID Badge"/>
+<label class="skip" for="em-mini-theory">Email</label>
+<input autocomplete="email" id="em-mini-theory" name="email" placeholder="you@email.com" required type="email"/>
+<button class="btn" type="submit">Get the free mini kit</button>
+<span aria-live="polite" class="notice" role="status"></span>
+</form>
 </div>
 <p class="center" style="margin-top:28px">
 <a class="btn big" href="https://ko-fi.com/s/0c00270052" rel="noopener sponsored" target="_blank">Buy now – instant download</a><a class="kofi-etsy" href="https://www.etsy.com/listing/4604436132/conspiracy-powerpoint-night-party-kit" rel="noopener sponsored" target="_blank">Also on Etsy</a>

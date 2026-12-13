@@ -41,7 +41,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&amp;display=swap">
 <style>
 .home-lead,.home-signup{background:#fff !important;background-image:none !important;color:#111 !important;padding:28px 0}
-.home-lead h1,.home-lead p,.home-signup h2,.home-signup p,.home-signup label,.home-more a,.home-kofi a{
+.home-lead h1,.home-lead p,.home-signup h2,.home-signup p,.home-signup label,.home-more a,.home-kofi a,.home-reassure{
   font-family:Poppins,Inter,system-ui,sans-serif !important;
   color:#111 !important;
   font-weight:800 !important;
@@ -50,6 +50,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 }
 .home-lead h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:10px 0 12px}
 .home-lead .pitch{font-size:1.2rem;line-height:1.35;margin:0 0 16px;max-width:36rem}
+.home-reassure{color:#111 !important;font-weight:800;font-size:1rem;margin:12px 0 0}
 .home-rule{display:block;height:4px;width:100%;background:#C8102E;border:0;margin:0 0 16px}
 .home-lead-row{display:grid;grid-template-columns:minmax(220px,420px) 1fr;gap:28px;align-items:center}
 .home-lead img{width:100%;height:auto;display:block;background:#fff;border:2px solid #111}
@@ -60,20 +61,14 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 .home-email input{color:#111;background:#fff;border:2px solid #111;font-family:Poppins,Inter,system-ui,sans-serif;font-weight:700;font-size:1rem;padding:14px 16px;min-width:260px}
 .home-email input::placeholder{color:#333;font-weight:700;opacity:1}
 .home-signup h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0 8px}
+.home-signup .notice{color:#111}
+.home-signup .notice:empty{display:none}
 @media(max-width:700px){.home-lead-row{grid-template-columns:1fr}}
 </style>
 
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <div class="promo"><a href="https://www.etsy.com/shop/HappyPlaceInkandArt?ref=site">Holiday sale on Etsy: up to 25% off through Dec 22</a></div>
-<section class="holiday-banner" id="holiday-banner" aria-label="Black Friday briefing">
-<div class="wrap">
-<div>
-<p><strong>A joke briefing.</strong> Declassified Black Friday is live. These files are fake. Nothing here is a new discount.</p>
-</div>
-<p class="buy-paths"><a class="btn" href="black-friday.html">Open the briefing</a></p>
-</div>
-</section>
 <header class="top"><div class="bar"><a class="logo" href="index.html"><img alt="Conspiraparty.com – Top Secret Party Kit" height="70" src="assets/img/logo.png" width="220"/></a>
 <button aria-controls="nav" aria-expanded="false" class="menu-btn">Menu</button></div>
 <nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li><a href="#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="christmas-gifts-for-conspiracy-theorists.html">Christmas Gifts</a></li><li><a href="office-christmas-party.html">Office Christmas</a></li><li><a href="white-elephant.html">White Elephant</a></li><li><a href="funny-christmas-party-games.html">Christmas Games</a></li><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav></header>
@@ -88,6 +83,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <h1>Conspiraparty Party Kit</h1>
 <p class="pitch">Printable conspiracy party games, invites and evidence. $12.99.</p>
 <p><a class="btn" href="https://www.etsy.com/listing/4502272966?ref=site" rel="noopener sponsored" target="_blank">Get the kit on Etsy</a></p>
+<p class="home-reassure">Instant download · Print at home · 5.0 ★ on Etsy</p>
 <p class="home-kofi"><a href="https://ko-fi.com/s/e35cf6ce46" rel="noopener sponsored" target="_blank">Or buy on Ko-fi</a></p>
 <p class="home-more"><a href="party-kits.html">More kits</a></p>
 </div>
@@ -99,14 +95,21 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <div class="wrap">
 <div class="home-rule" aria-hidden="true"></div>
 <h2>Get the free mini kit</h2>
-<p>One email. A free mini kit. No account.</p>
-<!-- PROVIDER_ACTION_URL -->
-<form class="home-email" action="PROVIDER_ACTION_URL" method="post">
+<p>Get the free mini kit: an invitation and an agent badge from the $12.99 party kit. One email. No spam.</p>
+<form class="home-email" action="https://api.web3forms.com/submit" data-connected="true" data-signup method="POST">
+<input name="access_key" type="hidden" value="a2adf9e4-98f3-48cf-ab94-208e1705280b"/>
+<input name="subject" type="hidden" value="Conspiraparty mini kit signup"/>
+<input name="from_name" type="hidden" value="Conspiraparty"/>
+<input name="redirect" type="hidden" value="https://conspiraparty.com/thanks.html"/>
+<input aria-hidden="true" autocomplete="off" class="skip" name="botcheck" style="display:none" tabindex="-1" type="checkbox"/>
+<input name="source_page" type="hidden" value=""/>
+<input name="bonus" type="hidden" value="Top Secret Party Invitation and Agent ID Badge"/>
 <div>
 <label for="mini-email">Email</label>
 <input id="mini-email" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
 </div>
 <button class="btn" type="submit">Get the free mini kit</button>
+<span aria-live="polite" class="notice" role="status"></span>
 </form>
 </div>
 </section>
