@@ -836,3 +836,92 @@ section.bundle-promo{
   .bundle-promo-row{grid-template-columns:1fr}
   .bundle-promo-collage{max-width:320px}
 }
+
+
+/* ===== CON-84 site-wide contrast + warm dossier paper fixes (Dec 19, 2026) =====
+   Root cause: style.css still treats .paper/.cork bands as dark (light text, dark cards),
+   while this file turns those bands into warm dossier paper. Dark cards/boxes kept dark
+   text -> black boxes with invisible text. */
+
+/* 1. Warm dossier paper on every .paper / .cork band (beats style.css nth-of-type dark rules) */
+html body .paper:nth-of-type(n),
+html body .cork:nth-of-type(n),
+html body fieldset.paper{
+  background-color:#F3ECDD !important;
+  background-image:var(--bg-paper-image) !important;
+  background-size:var(--bg-tile-size) !important;
+  background-repeat:repeat !important;
+  color:#111 !important;
+}
+
+/* 2. Dark cards that sit on light bands become cream cards with dark bold text */
+html body .checklist>div{
+  background:#FFFDF8 !important;
+  color:#111 !important;
+  border:2px solid #111 !important;
+  border-left:6px solid #C8102E !important;
+}
+html body .checklist h3{color:#111 !important}
+html body .checklist ul,html body .checklist li{color:#111 !important}
+
+html body .kitlist li{background:#FFFDF8 !important;color:#111 !important;border:2px solid #111 !important}
+html body .kitlist li strong,html body .kitlist li .ic{color:#111 !important}
+html body .kitlist li small{color:#333 !important;opacity:1}
+
+html body .faq details,
+html body .plan-sheet .faq details{
+  background:#FFFDF8 !important;
+  color:#111 !important;
+  border:2px solid #111 !important;
+  border-left:6px solid #C8102E !important;
+  border-radius:8px !important;
+}
+html body .faq summary,html body .faq details p,html body .faq details li,
+html body .plan-sheet .faq summary,html body .plan-sheet .faq details p{color:#111 !important;font-weight:800}
+html body .faq details a,html body .plan-sheet .faq details a{color:#A00D25 !important;font-weight:800}
+
+html body article.entry{background:#FFFDF8 !important;color:#111 !important;border:2px solid #111 !important}
+html body article.entry h2,html body article.entry dd,html body article.entry p,html body article.entry li{color:#111 !important}
+html body article.entry dt{color:#A00D25 !important}
+
+html body label.fg-check,html body .fg-check{background:#FFFDF8 !important;color:#111 !important;border:2px solid #111 !important}
+html body .fg-check span,html body .fg-check *{color:#111 !important}
+html body ul.fg-notes li{color:#111 !important}
+
+/* 3. Light callout boxes with light text -> cream box, dark text */
+html body .family-safe-box,html body .spicy-box{
+  background:#FFFDF8 !important;
+  border:2px dashed #111 !important;
+  color:#111 !important;
+}
+html body .family-safe-box strong,html body .spicy-box strong{color:#111 !important}
+html body .family-safe-box a,html body .spicy-box a{color:#A00D25 !important;font-weight:800}
+
+/* 4. Pale captions on cream cards */
+html body figure.card figcaption,
+html body .paper figure.card figcaption,
+html body .cork figure.card figcaption{color:#111 !important;font-weight:700}
+
+/* 5. Cream notes / cards inside dark .black bands kept cream text by .black p rules */
+html body .sk-note,html body .sk-note *{color:#111 !important}
+html body .sk-tag,html body .black .sk-tag,html body .hero .sk-tag{color:#F3EEE6 !important;background:#111 !important}
+html body .sk-kind,html body .black .sk-kind{color:#fff !important}
+html body .sk-event,html body .sk-event p,html body .sk-event .when,
+html body .lw-card,html body .lw-card .meta,html body .lw-card .meta *,
+html body .short-card,html body .short-card .meta,html body .short-card .meta *,
+html body .mw-card .mw-meta,html body .mw-card .mw-meta a,
+html body .sk-form .hint,html body .rh-mission{color:#111 !important}
+html body .sk-event .claimed strong,html body .sk-event .surfaced strong{color:#C8102E !important}
+
+/* 6. Outline button with white label on a light panel */
+html body .v2-cream .btn.alt,html body .paper .btn.alt,html body .cork .btn.alt{color:#111 !important;border-color:#111 !important}
+html body .black .btn.alt,html body .redbg .btn.alt,html body header .btn.alt{color:#F3ECDD !important;border-color:#F3ECDD !important}
+
+/* 7. Formerly stark-white sections -> warm dossier paper */
+html body .plan-sheet,html body section.plan-sheet,html body .thanks-sale,html body .peek,html body .mini-signup{
+  background-color:#F3ECDD !important;
+  background-image:var(--bg-paper-image) !important;
+  background-size:var(--bg-tile-size) !important;
+  background-repeat:repeat !important;
+}
+
