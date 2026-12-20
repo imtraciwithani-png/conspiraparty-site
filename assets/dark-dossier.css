@@ -105,3 +105,31 @@ html body.theme-dark-dossier main .card p{
   color:#F8F5EE !important;
 }
 html body.theme-dark-dossier .peek-zoom .peek-x{color:#fff !important}
+
+/* Firefly rotating party banner (party-kits.html) */
+.v2-banner-rotator{position:relative;display:block;width:100%;background:#111;border-top:3px solid #C8102E;border-bottom:3px solid #C8102E;cursor:pointer;overflow:hidden;outline-offset:-4px}
+.v2-banner-rotator-stage{position:relative;width:100%;aspect-ratio:1344/768;background:#FBF9F0}
+.v2-banner-rotator .v2-banner-slide{position:absolute;inset:0;width:100% !important;height:100% !important;object-fit:cover !important;object-position:center !important;opacity:0;transition:opacity .9s ease-in-out;pointer-events:none;display:block;margin:0;border:0;padding:0;background:#FBF9F0}
+.v2-banner-rotator .v2-banner-slide.is-active{opacity:1}
+.v2-banner-dots{position:absolute;left:14px;bottom:12px;display:flex;gap:8px;padding:7px 10px;background:rgba(17,17,17,.78);border:1px solid rgba(217,211,197,.55);border-radius:999px;z-index:3}
+.v2-banner-dot{width:12px;height:12px;min-width:12px;min-height:12px;padding:0;border-radius:50%;border:2px solid #F8F5EE;background:transparent;cursor:pointer}
+.v2-banner-dot.is-active{background:#C8102E;border-color:#ff6b7a}
+.v2-banner-dot:focus-visible,.v2-banner-next:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.v2-banner-next{position:absolute;right:14px;bottom:12px;z-index:3;font-family:"Special Elite",ui-monospace,monospace;font-size:.9rem;letter-spacing:.04em;color:#F8F5EE;background:rgba(17,17,17,.82);border:1px solid #d9d3c5;border-radius:999px;padding:7px 14px;cursor:pointer;line-height:1.2}
+.v2-banner-next:hover{background:#C8102E;border-color:#C8102E;color:#fff}
+@media (max-width:600px){
+  .v2-banner-dots{left:8px;bottom:8px;gap:6px;padding:6px 8px}
+  .v2-banner-dot{width:10px;height:10px;min-width:10px;min-height:10px}
+  .v2-banner-next{right:8px;bottom:8px;font-size:.75rem;padding:6px 10px}
+}
+@media (prefers-reduced-motion:reduce){
+  .v2-banner-rotator .v2-banner-slide{transition:none}
+}
+/* Seasonal kits kept for next year (party-kits.html) */
+html body.theme-dark-dossier .v2-seasonal{margin:26px 0 6px;border:2px dashed #d9d3c5;padding:12px 16px;background:#1a1a1a;color:#F8F5EE}
+html body.theme-dark-dossier .v2-seasonal>summary{cursor:pointer;font-weight:800;color:#F8F5EE !important;font-size:1.05rem;padding:6px 0}
+html body.theme-dark-dossier .v2-seasonal .lead{color:#F8F5EE !important}
+html body.theme-dark-dossier .v2-seasonal .v2-tiles{margin-top:12px}
+
+/* NYE / Valentine seasonal line stays visible on phones */
+@media(max-width:800px){ html body.theme-dark-dossier .v2-hero .dd-hero-xmas.dd-hero-season{display:block} }
