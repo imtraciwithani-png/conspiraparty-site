@@ -1,0 +1,107 @@
+/* Classic Dark Dossier (Option A, approved by Traci Dec 19, 2026).
+   Scoped to body.theme-dark-dossier (index.html + party-kits.html only). */
+html body.theme-dark-dossier{
+  background-color:#111 !important;
+  background-image:url(art/bg/cipher3-tile-dark.svg) !important;
+  background-size:480px 480px !important;
+  background-repeat:repeat !important;
+  color:#F8F5EE !important;
+}
+html body.theme-dark-dossier main > section,
+html body.theme-dark-dossier .home-signup,
+html body.theme-dark-dossier .peek,
+html body.theme-dark-dossier section.cork:nth-of-type(n),
+html body.theme-dark-dossier section.paper:nth-of-type(n),
+html body.theme-dark-dossier .v2-cream,
+html body.theme-dark-dossier section.black,
+html body.theme-dark-dossier footer{
+  background-color:#111 !important;
+  background-image:url(art/bg/cipher3-tile-dark.svg) !important;
+  background-size:480px 480px !important;
+  background-repeat:repeat !important;
+  color:#F8F5EE !important;
+}
+html body.theme-dark-dossier main > section.v2-hero{
+  background-color:#24180f !important;
+  background-image:none !important;
+}
+html body.theme-dark-dossier main section h1,
+html body.theme-dark-dossier main section h2,
+html body.theme-dark-dossier main section h3,
+html body.theme-dark-dossier main section p,
+html body.theme-dark-dossier main section li,
+html body.theme-dark-dossier main section label,
+html body.theme-dark-dossier main section figcaption,
+html body.theme-dark-dossier main section cite,
+html body.theme-dark-dossier main section summary,
+html body.theme-dark-dossier main section .lead,
+html body.theme-dark-dossier footer p,
+html body.theme-dark-dossier footer li,
+html body.theme-dark-dossier footer a{
+  color:#F8F5EE !important;
+}
+html body.theme-dark-dossier main section .r,
+html body.theme-dark-dossier main section .v2-kicker{color:#ff4d5e !important}
+html body.theme-dark-dossier main section a:not(.btn){color:#ff6b7a !important}
+html body.theme-dark-dossier .v2-hero .v2-hero-copy a:not(.btn){color:#fff !important;text-decoration:underline;text-underline-offset:3px}
+html body.theme-dark-dossier .v2-hero .dd-hero-links{margin:10px 0 0;font-size:.95rem}
+html body.theme-dark-dossier .v2-hero .dd-hero-links a{margin-right:16px;font-weight:800}
+html body.theme-dark-dossier .v2-hero .dd-hero-xmas{margin:8px 0 0;font-size:.9rem}
+@media(max-width:800px){
+  html body.theme-dark-dossier .v2-hero .dd-hero-links{margin:4px 0 0;font-size:.72rem}
+  html body.theme-dark-dossier .v2-hero .dd-hero-xmas{display:none}
+}
+
+/* Dark cards */
+html body.theme-dark-dossier .folder,
+html body.theme-dark-dossier .kitlist li,
+html body.theme-dark-dossier .v2-tile,
+html body.theme-dark-dossier .v2-door,
+html body.theme-dark-dossier .card,
+html body.theme-dark-dossier blockquote,
+html body.theme-dark-dossier .checklist>div,
+html body.theme-dark-dossier .faq details,
+html body.theme-dark-dossier .bundle-promo{
+  background:#1a1a1a !important;
+  background-image:none !important;
+  border:2px solid #d9d3c5 !important;
+  color:#F8F5EE !important;
+}
+html body.theme-dark-dossier .folder *,
+html body.theme-dark-dossier .kitlist li *,
+html body.theme-dark-dossier .v2-tile *,
+html body.theme-dark-dossier .v2-door *,
+html body.theme-dark-dossier .card *,
+html body.theme-dark-dossier blockquote *,
+html body.theme-dark-dossier .checklist>div *,
+html body.theme-dark-dossier .faq details *,
+html body.theme-dark-dossier .bundle-promo h2,
+html body.theme-dark-dossier .bundle-promo p{
+  color:#F8F5EE !important;
+}
+html body.theme-dark-dossier .kitlist li small{color:#d9d3c5 !important}
+html body.theme-dark-dossier .folder a:not(.btn),
+html body.theme-dark-dossier .card a:not(.btn),
+html body.theme-dark-dossier .v2-tile a:not(.btn),
+html body.theme-dark-dossier .faq details a:not(.btn){color:#ff6b7a !important}
+html body.theme-dark-dossier .folder .r,
+html body.theme-dark-dossier .card .r{color:#ff4d5e !important}
+html body.theme-dark-dossier .btn{color:#fff !important}
+html body.theme-dark-dossier .peek img{border:2px solid #d9d3c5 !important}
+html body.theme-dark-dossier .home-email input{color:#111 !important;background:#fff !important;border:2px solid #d9d3c5 !important}
+html body.theme-dark-dossier .home-signup .notice{color:#F8F5EE !important}
+html body.theme-dark-dossier .v2-hero .dd-hero-title{font-family:Anton,Impact,sans-serif;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.92;margin:0 0 12px;text-transform:uppercase;color:#F5EFE0 !important}
+@media(max-width:800px){html body.theme-dark-dossier .v2-hero .dd-hero-title{font-size:clamp(1.45rem,6.2vw,1.9rem);line-height:.9;margin:0 0 3px}}
+html body.theme-dark-dossier main .black .quotes blockquote p,
+html body.theme-dark-dossier main .black .quotes blockquote cite,
+html body.theme-dark-dossier main .black blockquote p,
+html body.theme-dark-dossier main .black blockquote cite,
+html body.theme-dark-dossier main .black .card h3,
+html body.theme-dark-dossier main .black .card p,
+html body.theme-dark-dossier main .cork .card h3,
+html body.theme-dark-dossier main .cork .card p,
+html body.theme-dark-dossier main .card h3,
+html body.theme-dark-dossier main .card p{
+  color:#F8F5EE !important;
+}
+html body.theme-dark-dossier .peek-zoom .peek-x{color:#fff !important}
