@@ -2,7 +2,7 @@
    Scoped to body.theme-dark-dossier (index.html + party-kits.html only). */
 html body.theme-dark-dossier{
   background-color:#111 !important;
-  background-image:url(art/bg/cipher3-tile-dark.svg) !important;
+  background-image:linear-gradient(rgba(17,17,17,.95),rgba(17,17,17,.95)),url(art/bg/cipher3-tile-dark.svg) !important;
   background-size:480px 480px !important;
   background-repeat:repeat !important;
   color:#F8F5EE !important;
@@ -16,7 +16,7 @@ html body.theme-dark-dossier .v2-cream,
 html body.theme-dark-dossier section.black,
 html body.theme-dark-dossier footer{
   background-color:#111 !important;
-  background-image:url(art/bg/cipher3-tile-dark.svg) !important;
+  background-image:linear-gradient(rgba(17,17,17,.95),rgba(17,17,17,.95)),url(art/bg/cipher3-tile-dark.svg) !important;
   background-size:480px 480px !important;
   background-repeat:repeat !important;
   color:#F8F5EE !important;
@@ -133,3 +133,29 @@ html body.theme-dark-dossier .v2-seasonal .v2-tiles{margin-top:12px}
 
 /* NYE / Valentine seasonal line stays visible on phones */
 @media(max-width:800px){ html body.theme-dark-dossier .v2-hero .dd-hero-xmas.dd-hero-season{display:block} }
+
+/* Dec 20, 2026: subtle cipher (about 5% of the tile shows through the dark veil). */
+
+/* "Host a party in 3 steps": lighter charcoal cards, visible border, red top bar, bold red number badges. */
+html body.theme-dark-dossier .steps li{
+  background:#262830 !important;
+  background-image:none !important;
+  border:1px solid rgba(248,245,238,0.22) !important;
+  border-top:4px solid #C8102E !important;
+  box-shadow:0 10px 26px rgba(0,0,0,.45) !important;
+  color:#F8F5EE !important;
+}
+html body.theme-dark-dossier .steps li strong{color:#F8F5EE !important}
+html body.theme-dark-dossier .steps li span{color:#e6e0d4 !important}
+html body.theme-dark-dossier .steps b{
+  background:#C8102E !important;
+  color:#fff !important;
+  font-weight:800 !important;
+  border:2px solid #F8F5EE !important;
+  box-shadow:0 0 0 3px rgba(200,16,46,.35) !important;
+}
+
+/* Homepage sticker strip: 8 tiles, edge to edge on desktop, clean wraps on tablet/mobile. */
+html body.theme-dark-dossier .kitgal{grid-template-columns:repeat(8,minmax(0,1fr)) !important}
+@media (max-width:1000px){html body.theme-dark-dossier .kitgal{grid-template-columns:repeat(4,minmax(0,1fr)) !important}}
+@media (max-width:560px){html body.theme-dark-dossier .kitgal{grid-template-columns:repeat(2,minmax(0,1fr)) !important}}
