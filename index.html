@@ -100,11 +100,23 @@ html body.theme-dark-dossier .v2-hero .dd-hero-links{font-size:.95rem}
 </style>
 <link rel="stylesheet" href="assets/dark-dossier.css?v=dd3">
 <link rel="stylesheet" href="/assets/funnel-fixes.css?v=20261227">
+<style>
+/* NYE sprint promo strip (Dec 28-31, 2026 MT, auto-expires) */
+.nye-promo{background:#111111;color:#F3ECDD;border-bottom:4px solid #C8102E;font-family:Poppins,Inter,system-ui,sans-serif;font-weight:700;font-size:.98rem;line-height:1.4}
+.nye-promo[hidden]{display:none !important}
+.nye-promo .wrap{max-width:1040px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center;text-align:center}
+.nye-promo,.nye-promo span{color:#F3ECDD}
+.nye-promo a{color:#F3ECDD !important;-webkit-text-fill-color:#F3ECDD;text-decoration:underline;text-underline-offset:3px}
+.nye-promo a.nye-promo-cta{color:#111111 !important;-webkit-text-fill-color:#111111;background:#F3ECDD;border-bottom:3px solid #C8102E;text-decoration:none;padding:6px 12px;border-radius:3px;display:inline-flex;align-items:center;min-height:40px}
+</style>
+<style>.nye-season-dup[hidden]{display:none !important}</style>
 </head>
 <body class="theme-dark-dossier"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="bar"><a class="logo" href="/"><img alt="Conspiraparty.com – Top Secret Party Kit" height="70" src="assets/img/logo.png" width="220"/></a>
 <button aria-controls="nav" aria-expanded="false" class="menu-btn">Menu</button></div>
 <nav class="main" id="nav" aria-label="Main"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li><a href="#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav></header>
+<div class="nye-promo" id="nye-promo" hidden><div class="wrap"><span>Ringing in 2027? Free prediction cards: <a href="free-new-year-prediction-cards.html">grab them here</a>. Want the whole night?</span><a class="nye-promo-cta" href="https://ko-fi.com/s/40c34c047d?ref=site" rel="noopener sponsored" target="_blank">NYE Conspiracy Party Kit &middot; $6.99</a></div></div>
+
 <main id="main">
 
 <section class="v2-hero" id="kit">
@@ -121,7 +133,7 @@ html body.theme-dark-dossier .v2-hero .dd-hero-links{font-size:.95rem}
 <p><a class="btn" href="https://www.etsy.com/listing/4502272966?ref=site" rel="noopener sponsored" target="_blank">Get the kit on Etsy</a></p>
 <p class="v2-code">Party kit $12.99.</p>
 <p class="dd-hero-links"><a href="https://ko-fi.com/s/e35cf6ce46" rel="noopener sponsored" target="_blank">Or buy on Ko-fi</a><a href="party-kits.html">More kits</a></p>
-<p class="dd-hero-xmas dd-hero-season">Ringing in 2027? <a href="https://ko-fi.com/s/40c34c047d?ref=site" rel="noopener sponsored" target="_blank">New Year's Eve Conspiracy Party Kit, $6.99</a> &middot; Planning Galentine's? <a href="valentines-conspiracy-party.html">Valentine's Conspiracy Party</a></p>
+<p class="dd-hero-xmas dd-hero-season"><span class="nye-season-dup" id="nye-season-dup">Ringing in 2027? <a href="https://ko-fi.com/s/40c34c047d?ref=site" rel="noopener sponsored" target="_blank">New Year's Eve Conspiracy Party Kit, $6.99</a> &middot; </span>Planning Galentine's? <a href="valentines-conspiracy-party.html">Valentine's Conspiracy Party</a></p>
 </div>
 </section>
 
@@ -238,4 +250,11 @@ html body.theme-dark-dossier .v2-hero .dd-hero-links{font-size:.95rem}
 <script defer="" src="assets/etsy-pending-urls.js"></script>
 <script defer="" src="assets/printify-tees.js"></script><script defer src="assets/share.js"></script><script defer src="/assets/funnel-tracking.js?v=20261227"></script>
 <script data-goatcounter="https://conspiraparty.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+/* Show the NYE promo strip only Dec 28-31, 2026 in Mountain Time; hidden otherwise (and if JS is off). ?nye-preview=1 forces it on for review. */
+(function(){var bar=document.getElementById("nye-promo");if(!bar)return;try{
+var p={};new Intl.DateTimeFormat("en-US",{timeZone:"America/Denver",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+var day=p.year+"-"+p.month+"-"+p.day;var preview=/[?&]nye-preview=1/.test(location.search);
+if(preview||(day>="2026-12-28"&&day<="2026-12-31")){bar.hidden=false;var dup=document.getElementById("nye-season-dup");if(dup)dup.hidden=true;}}catch(e){}})();
+</script>
 </body></html>
