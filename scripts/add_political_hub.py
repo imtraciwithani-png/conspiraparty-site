@@ -5,7 +5,7 @@ import re
 
 ROOT = Path('/workspace/cp-beginner')
 
-DISCLAIMER = '''<p class="disclosure political-disclaimer" id="political-disclaimer" style="background:#fff3c4;color:#111;padding:12px 14px;border-left:5px solid var(--red);margin:18px 0"><strong>Full disclosure:</strong> Political rabbit holes below are for entertainment, like Weird News. We roast the spin on <em>all</em> sides. Theories are labeled <strong>what believers say</strong>. Documented history is labeled <strong>what&apos;s documented</strong>. We do not invent factual claims about real people. Question everything, especially us.</p>'''
+DISCLAIMER = '''<p class="disclosure political-disclaimer" id="political-disclaimer" style="background:#F3ECDD;color:#111;padding:12px 14px;border-left:5px solid var(--red);margin:18px 0"><strong>Full disclosure:</strong> Political rabbit holes below are for entertainment, like Weird News. We roast the spin on <em>all</em> sides. Theories are labeled <strong>what believers say</strong>. Documented history is labeled <strong>what&apos;s documented</strong>. We do not invent factual claims about real people. Question everything, especially us.</p>'''
 
 # ---------- start-here ----------
 def patch_start_here():

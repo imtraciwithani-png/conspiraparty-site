@@ -5,7 +5,7 @@ html body.theme-dark-dossier{
   background-image:linear-gradient(rgba(17,17,17,.95),rgba(17,17,17,.95)),url(art/bg/cipher3-tile-dark.svg) !important;
   background-size:480px 480px !important;
   background-repeat:repeat !important;
-  color:#F8F5EE !important;
+  color:#F8F8EE !important;
 }
 html body.theme-dark-dossier main > section,
 html body.theme-dark-dossier .home-signup,
@@ -19,7 +19,7 @@ html body.theme-dark-dossier footer{
   background-image:linear-gradient(rgba(17,17,17,.95),rgba(17,17,17,.95)),url(art/bg/cipher3-tile-dark.svg) !important;
   background-size:480px 480px !important;
   background-repeat:repeat !important;
-  color:#F8F5EE !important;
+  color:#F8F8EE !important;
 }
 html body.theme-dark-dossier main > section.v2-hero{
   background-color:#24180f !important;
@@ -38,11 +38,11 @@ html body.theme-dark-dossier main section .lead,
 html body.theme-dark-dossier footer p,
 html body.theme-dark-dossier footer li,
 html body.theme-dark-dossier footer a{
-  color:#F8F5EE !important;
+  color:#F8F8EE !important;
 }
 html body.theme-dark-dossier main section .r,
-html body.theme-dark-dossier main section .v2-kicker{color:#ff4d5e !important}
-html body.theme-dark-dossier main section a:not(.btn){color:#ff6b7a !important}
+html body.theme-dark-dossier main section .v2-kicker{color:#FF5A68 !important}
+html body.theme-dark-dossier main section a:not(.btn){color:#FF5A68 !important}
 html body.theme-dark-dossier .v2-hero .v2-hero-copy a:not(.btn){color:#fff !important;text-decoration:underline;text-underline-offset:3px}
 html body.theme-dark-dossier .v2-hero .dd-hero-links{margin:10px 0 0;font-size:.95rem}
 html body.theme-dark-dossier .v2-hero .dd-hero-links a{margin-right:16px;font-weight:800}
@@ -65,7 +65,7 @@ html body.theme-dark-dossier .bundle-promo{
   background:#1a1a1a !important;
   background-image:none !important;
   border:2px solid #d9d3c5 !important;
-  color:#F8F5EE !important;
+  color:#F8F8EE !important;
 }
 html body.theme-dark-dossier .folder *,
 html body.theme-dark-dossier .kitlist li *,
@@ -77,19 +77,19 @@ html body.theme-dark-dossier .checklist>div *,
 html body.theme-dark-dossier .faq details *,
 html body.theme-dark-dossier .bundle-promo h2,
 html body.theme-dark-dossier .bundle-promo p{
-  color:#F8F5EE !important;
+  color:#F8F8EE !important;
 }
 html body.theme-dark-dossier .kitlist li small{color:#d9d3c5 !important}
 html body.theme-dark-dossier .folder a:not(.btn),
 html body.theme-dark-dossier .card a:not(.btn),
 html body.theme-dark-dossier .v2-tile a:not(.btn),
-html body.theme-dark-dossier .faq details a:not(.btn){color:#ff6b7a !important}
+html body.theme-dark-dossier .faq details a:not(.btn){color:#FF5A68 !important}
 html body.theme-dark-dossier .folder .r,
-html body.theme-dark-dossier .card .r{color:#ff4d5e !important}
+html body.theme-dark-dossier .card .r{color:#FF5A68 !important}
 html body.theme-dark-dossier .btn{color:#fff !important}
 html body.theme-dark-dossier .peek img{border:2px solid #d9d3c5 !important}
 html body.theme-dark-dossier .home-email input{color:#111 !important;background:#fff !important;border:2px solid #d9d3c5 !important}
-html body.theme-dark-dossier .home-signup .notice{color:#F8F5EE !important}
+html body.theme-dark-dossier .home-signup .notice{color:#F8F8EE !important}
 html body.theme-dark-dossier .v2-hero .dd-hero-title{font-family:Anton,Impact,sans-serif;font-size:clamp(2.6rem,6vw,4.6rem);line-height:.92;margin:0 0 12px;text-transform:uppercase;color:#F5EFE0 !important}
 @media(max-width:800px){html body.theme-dark-dossier .v2-hero .dd-hero-title{font-size:clamp(1.45rem,6.2vw,1.9rem);line-height:.9;margin:0 0 3px}}
 html body.theme-dark-dossier main .black .quotes blockquote p,
@@ -102,7 +102,7 @@ html body.theme-dark-dossier main .cork .card h3,
 html body.theme-dark-dossier main .cork .card p,
 html body.theme-dark-dossier main .card h3,
 html body.theme-dark-dossier main .card p{
-  color:#F8F5EE !important;
+  color:#F8F8EE !important;
 }
 html body.theme-dark-dossier .peek-zoom .peek-x{color:#fff !important}
 
@@ -112,10 +112,10 @@ html body.theme-dark-dossier .peek-zoom .peek-x{color:#fff !important}
 .v2-banner-rotator .v2-banner-slide{position:absolute;inset:0;width:100% !important;height:100% !important;object-fit:cover !important;object-position:center !important;opacity:0;transition:opacity .9s ease-in-out;pointer-events:none;display:block;margin:0;border:0;padding:0;background:#FBF9F0}
 .v2-banner-rotator .v2-banner-slide.is-active{opacity:1}
 .v2-banner-dots{position:absolute;left:14px;bottom:12px;display:flex;gap:8px;padding:7px 10px;background:rgba(17,17,17,.78);border:1px solid rgba(217,211,197,.55);border-radius:999px;z-index:3}
-.v2-banner-dot{width:12px;height:12px;min-width:12px;min-height:12px;padding:0;border-radius:50%;border:2px solid #F8F5EE;background:transparent;cursor:pointer}
-.v2-banner-dot.is-active{background:#C8102E;border-color:#ff6b7a}
+.v2-banner-dot{width:12px;height:12px;min-width:12px;min-height:12px;padding:0;border-radius:50%;border:2px solid #F8F8EE;background:transparent;cursor:pointer}
+.v2-banner-dot.is-active{background:#C8102E;border-color:#FF5A68}
 .v2-banner-dot:focus-visible,.v2-banner-next:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.v2-banner-next{position:absolute;right:14px;bottom:12px;z-index:3;font-family:"Special Elite",ui-monospace,monospace;font-size:.9rem;letter-spacing:.04em;color:#F8F5EE;background:rgba(17,17,17,.82);border:1px solid #d9d3c5;border-radius:999px;padding:7px 14px;cursor:pointer;line-height:1.2}
+.v2-banner-next{position:absolute;right:14px;bottom:12px;z-index:3;font-family:"Special Elite",ui-monospace,monospace;font-size:.9rem;letter-spacing:.04em;color:#F8F8EE;background:rgba(17,17,17,.82);border:1px solid #d9d3c5;border-radius:999px;padding:7px 14px;cursor:pointer;line-height:1.2}
 .v2-banner-next:hover{background:#C8102E;border-color:#C8102E;color:#fff}
 @media (max-width:600px){
   .v2-banner-dots{left:8px;bottom:8px;gap:6px;padding:6px 8px}
@@ -126,9 +126,9 @@ html body.theme-dark-dossier .peek-zoom .peek-x{color:#fff !important}
   .v2-banner-rotator .v2-banner-slide{transition:none}
 }
 /* Seasonal kits kept for next year (party-kits.html) */
-html body.theme-dark-dossier .v2-seasonal{margin:26px 0 6px;border:2px dashed #d9d3c5;padding:12px 16px;background:#1a1a1a;color:#F8F5EE}
-html body.theme-dark-dossier .v2-seasonal>summary{cursor:pointer;font-weight:800;color:#F8F5EE !important;font-size:1.05rem;padding:6px 0}
-html body.theme-dark-dossier .v2-seasonal .lead{color:#F8F5EE !important}
+html body.theme-dark-dossier .v2-seasonal{margin:26px 0 6px;border:2px dashed #d9d3c5;padding:12px 16px;background:#1a1a1a;color:#F8F8EE}
+html body.theme-dark-dossier .v2-seasonal>summary{cursor:pointer;font-weight:800;color:#F8F8EE !important;font-size:1.05rem;padding:6px 0}
+html body.theme-dark-dossier .v2-seasonal .lead{color:#F8F8EE !important}
 html body.theme-dark-dossier .v2-seasonal .v2-tiles{margin-top:12px}
 
 /* NYE / Valentine seasonal line stays visible on phones */
@@ -143,15 +143,15 @@ html body.theme-dark-dossier .steps li{
   border:1px solid rgba(248,245,238,0.22) !important;
   border-top:4px solid #C8102E !important;
   box-shadow:0 10px 26px rgba(0,0,0,.45) !important;
-  color:#F8F5EE !important;
+  color:#F8F8EE !important;
 }
-html body.theme-dark-dossier .steps li strong{color:#F8F5EE !important}
+html body.theme-dark-dossier .steps li strong{color:#F8F8EE !important}
 html body.theme-dark-dossier .steps li span{color:#e6e0d4 !important}
 html body.theme-dark-dossier .steps b{
   background:#C8102E !important;
   color:#fff !important;
   font-weight:800 !important;
-  border:2px solid #F8F5EE !important;
+  border:2px solid #F8F8EE !important;
   box-shadow:0 0 0 3px rgba(200,16,46,.35) !important;
 }
 

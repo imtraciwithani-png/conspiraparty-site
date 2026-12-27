@@ -18,7 +18,7 @@ LOGO_FALLBACK = ROOT / "assets" / "img" / "logo-concept-c.png"
 pdfmetrics.registerFont(TTFont("Anton", str(FONT_DIR / "Anton-Regular.ttf")))
 pdfmetrics.registerFont(TTFont("SpecialElite", str(FONT_DIR / "SpecialElite-Regular.ttf")))
 PAPER, PAPER2 = HexColor("#f4f0e8"), HexColor("#ebe4d4")
-INK, RED, MUTED = HexColor("#0b0b0b"), HexColor("#e11d26"), HexColor("#6e6a63")
+INK, RED, MUTED = HexColor("#0b0b0b"), HexColor("#C8102E"), HexColor("#6e6a63")
 W, H = letter
 MARGIN = 0.5 * inch
 ANTON = str(FONT_DIR / "Anton-Regular.ttf")
@@ -329,8 +329,8 @@ def build_wallpapers():
     outdir = ROOT/"assets"/"wallpapers"
     outdir.mkdir(parents=True, exist_ok=True)
     specs = [
-        ("november-2026.png", "NOVEMBER", "2026", "WATCH THE SKIES", "#1a1a2e", "#e11d26", "#f4f0e8"),
-        ("december-2026.png", "DECEMBER", "2026", "SANTA IS WATCHING", "#0b1a0f", "#e11d26", "#f4f0e8"),
+        ("november-2026.png", "NOVEMBER", "2026", "WATCH THE SKIES", "#1a1a2e", "#C8102E", "#f4f0e8"),
+        ("december-2026.png", "DECEMBER", "2026", "SANTA IS WATCHING", "#0b1a0f", "#C8102E", "#f4f0e8"),
     ]
     paths=[]
     for name, month, year, tagline, bg, accent, fg in specs:
@@ -380,20 +380,20 @@ def make_previews(pdf_path: Path, stem: str, title_lines: list[str]):
     og.paste(card, (40, (630-card.height)//2))
     d = ImageDraw.Draw(og)
     anton = ImageFont.truetype(ANTON, 56); elite = ImageFont.truetype(ELITE, 24)
-    d.rectangle([580,80,1160,550], outline="#e11d26", width=4)
+    d.rectangle([580,80,1160,550], outline="#C8102E", width=4)
     yy=140
     for ln in title_lines:
-        d.text((610, yy), ln, fill="#0b0b0b" if yy==140 else "#e11d26", font=anton)
+        d.text((610, yy), ln, fill="#0b0b0b" if yy==140 else "#C8102E", font=anton)
         yy += 70
     d.text((610, yy+20), "Free printable · conspiraparty.com", fill="#6e6a63", font=elite)
     og_path = ROOT/"assets"/"og"/f"free-{stem}.jpg"; og.save(og_path, "JPEG", quality=88, optimize=True)
     # pin
     pin = Image.new("RGB", (800,1200), "#0b0b0b")
     d = ImageDraw.Draw(pin)
-    d.rectangle([40,40,760,1160], outline="#e11d26", width=6)
+    d.rectangle([40,40,760,1160], outline="#C8102E", width=6)
     d.rectangle([56,56,744,1144], fill="#f4f0e8")
     anton_lg = ImageFont.truetype(ANTON, 52)
-    d.text((100, 100), "FREE", fill="#e11d26", font=ImageFont.truetype(ANTON, 40))
+    d.text((100, 100), "FREE", fill="#C8102E", font=ImageFont.truetype(ANTON, 40))
     yy=170
     for ln in title_lines:
         d.text((100, yy), ln, fill="#0b0b0b", font=anton_lg); yy+=60
@@ -420,7 +420,7 @@ def make_wallpaper_preview():
     og.paste(n2, (80,65)); og.paste(d2, (400,65))
     dr=ImageDraw.Draw(og)
     dr.text((720,200), "MONTHLY", fill="#f4f0e8", font=ImageFont.truetype(ANTON, 56))
-    dr.text((720,270), "WALLPAPERS", fill="#e11d26", font=ImageFont.truetype(ANTON, 56))
+    dr.text((720,270), "WALLPAPERS", fill="#C8102E", font=ImageFont.truetype(ANTON, 56))
     dr.text((720,360), "Nov + Dec 1080×1920", fill="#aaaaaa", font=ImageFont.truetype(ELITE, 24))
     og_path=ROOT/"assets"/"og"/"free-monthly-wallpapers.jpg"; og.save(og_path,"JPEG",quality=88)
     pin=og.resize((800,1200)); pin_path=ROOT/"assets"/"pins"/"free-monthly-wallpapers-pin.jpg"; pin.save(pin_path,"JPEG",quality=88)
@@ -432,16 +432,16 @@ def make_agent_id_preview():
     im = Image.new("RGB", (800, 1035), "#f4f0e8")
     d = ImageDraw.Draw(im)
     d.rectangle([80,120,720,900], outline="#0b0b0b", width=5)
-    d.rectangle([80,120,720,220], fill="#e11d26")
+    d.rectangle([80,120,720,220], fill="#C8102E")
     d.text((400,170), "AGENT ID", fill="#fff", font=ImageFont.truetype(ANTON, 48), anchor="mm")
     d.rectangle([150,260,350,460], outline="#0b0b0b", width=3)
     d.text((250,360), "PHOTO", fill="#6e6a63", font=ImageFont.truetype(ELITE, 22), anchor="mm")
     d.text((520,300), "NAME", fill="#6e6a63", font=ImageFont.truetype(ELITE, 18), anchor="mm")
     d.text((520,340), "AGENT COOL", fill="#0b0b0b", font=ImageFont.truetype(ANTON, 28), anchor="mm")
     d.text((520,420), "RANK", fill="#6e6a63", font=ImageFont.truetype(ELITE, 18), anchor="mm")
-    d.text((520,460), "FIELD AGENT", fill="#e11d26", font=ImageFont.truetype(ANTON, 24), anchor="mm")
-    d.rectangle([200,560,600,680], outline="#e11d26", width=4)
-    d.text((400,620), "TOP SECRET", fill="#e11d26", font=ImageFont.truetype(ANTON, 36), anchor="mm")
+    d.text((520,460), "FIELD AGENT", fill="#C8102E", font=ImageFont.truetype(ANTON, 24), anchor="mm")
+    d.rectangle([200,560,600,680], outline="#C8102E", width=4)
+    d.text((400,620), "TOP SECRET", fill="#C8102E", font=ImageFont.truetype(ANTON, 36), anchor="mm")
     d.text((400,780), "conspiraparty.com", fill="#6e6a63", font=ImageFont.truetype(ELITE, 22), anchor="mm")
     path = ROOT/"assets"/"img"/"free-agent-id-maker.jpg"
     im.save(path, "JPEG", quality=88, optimize=True)
@@ -449,7 +449,7 @@ def make_agent_id_preview():
     badge = im.copy(); badge.thumbnail((420,540)); og.paste(badge, (40,45))
     dr=ImageDraw.Draw(og)
     dr.text((520,180), "AGENT ID", fill="#0b0b0b", font=ImageFont.truetype(ANTON, 64))
-    dr.text((520,260), "CARD MAKER", fill="#e11d26", font=ImageFont.truetype(ANTON, 64))
+    dr.text((520,260), "CARD MAKER", fill="#C8102E", font=ImageFont.truetype(ANTON, 64))
     dr.text((520,360), "Type a name. Download a badge.", fill="#6e6a63", font=ImageFont.truetype(ELITE, 24))
     og_path=ROOT/"assets"/"og"/"free-agent-id-maker.jpg"; og.save(og_path,"JPEG",quality=88)
     pin_path=ROOT/"assets"/"pins"/"free-agent-id-maker-pin.jpg"

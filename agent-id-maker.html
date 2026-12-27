@@ -29,9 +29,9 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 .badge-studio{display:grid;gap:20px;grid-template-columns:1fr}
 @media(min-width:800px){.badge-studio{grid-template-columns:1fr 1fr}}
 .badge-form label{display:block;margin:10px 0 4px;font-family:SpecialElite,monospace}
-.badge-form input,.badge-form select{width:100%;max-width:360px;padding:10px;border:2px solid #0b0b0b;background:#fff;font-size:1rem}
-.badge-canvas-wrap{background:#ebe4d4;padding:16px;border:2px dashed #6e6a63;text-align:center}
-#badgeCanvas{max-width:100%;height:auto;background:#f4f0e8;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.badge-form input,.badge-form select{width:100%;max-width:360px;padding:10px;border:2px solid #111111;background:#fff;font-size:1rem}
+.badge-canvas-wrap{background:#F8F8EE;padding:16px;border:2px dashed #6e6a63;text-align:center}
+#badgeCanvas{max-width:100%;height:auto;background:#F3ECDD;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 .hint{font-size:.9rem;color:#6e6a63;margin-top:8px}
 </style>
 </head>
@@ -94,14 +94,14 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
   const logo=new Image(); logo.src='assets/img/logo-concept-c.png'; logo.onload=draw;
   function draw(){
     const w=canvas.width,h=canvas.height;
-    ctx.fillStyle='#f4f0e8'; ctx.fillRect(0,0,w,h);
-    ctx.strokeStyle='#0b0b0b'; ctx.lineWidth=6; ctx.strokeRect(16,16,w-32,h-32);
-    ctx.fillStyle='#e11d26'; ctx.fillRect(16,16,w-32,70);
+    ctx.fillStyle='#F3ECDD'; ctx.fillRect(0,0,w,h);
+    ctx.strokeStyle='#111111'; ctx.lineWidth=6; ctx.strokeRect(16,16,w-32,h-32);
+    ctx.fillStyle='#C8102E'; ctx.fillRect(16,16,w-32,70);
     ctx.fillStyle='#fff'; ctx.font='bold 36px Anton, Impact, sans-serif'; ctx.textAlign='center';
     ctx.fillText('AGENT ID', w/2, 62);
     // photo box
     const px=40,py=110,pw=140,ph=160;
-    ctx.strokeStyle='#0b0b0b'; ctx.lineWidth=3; ctx.strokeRect(px,py,pw,ph);
+    ctx.strokeStyle='#111111'; ctx.lineWidth=3; ctx.strokeRect(px,py,pw,ph);
     if(photo){
       const r=Math.max(pw/photo.width, ph/photo.height);
       const sw=pw/r, sh=ph/r, sx=(photo.width-sw)/2, sy=(photo.height-sh)/2;
@@ -115,13 +115,13 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
     const clear=document.getElementById('agentClearance').value;
     ctx.fillStyle='#6e6a63'; ctx.font='14px SpecialElite, monospace'; ctx.textAlign='left';
     ctx.fillText('NAME', 200, 140);
-    ctx.fillStyle='#0b0b0b'; ctx.font='bold 22px Anton, Impact, sans-serif';
+    ctx.fillStyle='#111111'; ctx.font='bold 22px Anton, Impact, sans-serif';
     wrapText(name, 200, 170, 160, 24);
     ctx.fillStyle='#6e6a63'; ctx.font='14px SpecialElite, monospace'; ctx.fillText('RANK', 200, 240);
-    ctx.fillStyle='#e11d26'; ctx.font='bold 18px Anton, Impact, sans-serif'; ctx.fillText(rank.toUpperCase(), 200, 268);
+    ctx.fillStyle='#C8102E'; ctx.font='bold 18px Anton, Impact, sans-serif'; ctx.fillText(rank.toUpperCase(), 200, 268);
     // clearance stamp
-    ctx.strokeStyle='#e11d26'; ctx.lineWidth=4; ctx.strokeRect(70, 320, w-140, 70);
-    ctx.fillStyle='#e11d26'; ctx.font='bold 28px Anton, Impact, sans-serif'; ctx.textAlign='center';
+    ctx.strokeStyle='#C8102E'; ctx.lineWidth=4; ctx.strokeRect(70, 320, w-140, 70);
+    ctx.fillStyle='#C8102E'; ctx.font='bold 28px Anton, Impact, sans-serif'; ctx.textAlign='center';
     ctx.fillText(clear, w/2, 365);
     ctx.fillStyle='#6e6a63'; ctx.font='14px SpecialElite, monospace';
     ctx.fillText('conspiraparty.com', w/2, 470);

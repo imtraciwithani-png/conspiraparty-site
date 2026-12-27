@@ -29,7 +29,7 @@ LOGO_PATH = ROOT / "assets" / "img" / "logo.png"
 SITE = "https://conspiraparty.com"
 TODAY = "2026-10-29"
 
-RED = HexColor("#e11d26")
+RED = HexColor("#C8102E")
 BG = HexColor("#0b0b0b")
 CREAM = HexColor("#f2efe8")
 DIM = HexColor("#b8b2a6")

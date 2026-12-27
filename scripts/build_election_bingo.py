@@ -27,7 +27,7 @@ pdfmetrics.registerFont(TTFont("SpecialElite", str(FONT_DIR / "SpecialElite-Regu
 PAPER = HexColor("#f4f0e8")
 PAPER2 = HexColor("#ebe4d4")
 INK = HexColor("#0b0b0b")
-RED = HexColor("#e11d26")
+RED = HexColor("#C8102E")
 MUTED = HexColor("#6e6a63")
 
 # Watch-party tropes only — roast the night, not candidates. Even-handed.
