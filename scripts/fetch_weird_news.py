@@ -43,7 +43,7 @@ FONT_PATH = ROOT / "assets" / "fonts" / "Anton-Regular.ttf"
 MAX_ITEMS = 24
 USER_AGENT = "ConspirapartyWeirdNews/1.0 (+https://conspiraparty.com; daily aggregator)"
 
-KIT_URL = "https://happyplaceinkandart.etsy.com/listing/4502272966"
+KIT_URL = "https://www.etsy.com/listing/4502272966"
 PPT_URL = "https://www.etsy.com/listing/4604436132/conspiracy-powerpoint-night-party-kit"
 WEB3_KEY = "a2adf9e4-98f3-48cf-ab94-208e1705280b"
 
@@ -832,7 +832,7 @@ def render_html(items: list[dict], generated_at: str) -> str:
     <a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
-  <nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li><a href="index.html#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="christmas-gifts-for-conspiracy-theorists.html">Christmas Gifts</a></li><li><a href="office-christmas-party.html">Office Christmas</a></li><li><a href="white-elephant.html">White Elephant</a></li><li><a href="funny-christmas-party-games.html">Christmas Games</a></li><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav>
+  <nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li><a href="index.html#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav>
 </header>
 
 <main id="main">

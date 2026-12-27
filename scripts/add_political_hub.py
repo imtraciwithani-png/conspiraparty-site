@@ -273,7 +273,7 @@ def patch_totw():
             r'<h2 style="margin-top:12px">.*?</h2>\s*<p>.*?</p>\s*<p><em>Related fun on this site:</em>.*?</p>',
             '''<h2 style="margin-top:12px">“The Deep State ate my homework” (both teams)</h2>
 <p><strong>Believers on the right say:</strong> a permanent intel/bureaucracy cabal blocks populist presidents. <strong>Believers on the left say:</strong> corporate dark money and captured regulators are the real shadow government. <strong>What&apos;s documented:</strong> huge agencies, classified programs, and billionaire donors on every side exist. The mystical all-knowing hydra is the party trick. Vote the bit — then read <a href="true-stories.html#prism">Snowden/PRISM</a> and <a href="true-stories.html#cointelpro">COINTELPRO</a>.</p>
-<p><em>Related:</em> <a href="glossary.html#deep-state">Deep State glossary</a> · <a href="start-here.html#deep-state-branch">Start Here branch</a> · <a href="weird-news.html">Weird News</a></p>''',
+<p><em>Related:</em> <a href="glossary.html#deep-state">Deep State glossary</a> · <a href="start-here.html#deepstate">Start Here branch</a> · <a href="weird-news.html">Weird News</a></p>''',
             t,
             count=1,
             flags=re.S
@@ -370,7 +370,7 @@ def patch_map():
 <div class="map-list">
 <article class="card"><h3>Washington, DC</h3><p class="why"><strong>Documented:</strong> Watergate, Capitol, agencies, lobbying. <strong>Believers say:</strong> every basement hides a different cabal depending on which cable news they hate.</p><a class="btn sm" href="true-stories.html#watergate">Watergate</a></article>
 <article class="card"><h3>Pentagon / intel corridor lore</h3><p class="why">Believers point at black budgets. Documented black budgets and classified programs exist — see Church Committee and Snowden-era reporting.</p><a class="btn sm" href="true-stories.html#prism">PRISM</a></article>
-<article class="card"><h3>Comet Ping Pong (Pizzagate site)</h3><p class="why">Real restaurant. Viral theory. Documented armed incident in 2016. We do not endorse investigating pizza with firearms.</p><a class="btn sm" href="start-here.html#pizzagate-branch">Start Here: Pizzagate</a></article>
+<article class="card"><h3>Comet Ping Pong (Pizzagate site)</h3><p class="why">Real restaurant. Viral theory. Documented armed incident in 2016. We do not endorse investigating pizza with firearms.</p><a class="btn sm" href="start-here.html#map">Start Here: Pizzagate</a></article>
 <article class="card"><h3>National Archives</h3><p class="why">Where JFK files, Church Committee trails, and FOIA dreams go to become PDFs.</p><a class="btn sm" href="https://www.archives.gov/" target="_blank" rel="noopener">archives.gov</a></article>
 </div>
 </div></section>
@@ -401,7 +401,7 @@ def patch_join():
 <li><strong>Level Archive:</strong> You open the National Archives before the meme page.</li>
 <li><strong>Level Both-Sides Roast:</strong> You dunk on every jersey. Preferred.</li>
 </ul>
-<p><a class="btn" href="start-here.html#political-map">See the political map</a> <a class="btn alt" href="weird-news.html">Weird News</a></p>
+<p><a class="btn" href="start-here.html#map">See the political map</a> <a class="btn alt" href="weird-news.html">Weird News</a></p>
 </div></section>
 '''
     if 'id="agency-wink"' not in t:

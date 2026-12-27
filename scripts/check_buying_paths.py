@@ -48,9 +48,9 @@ banned = (
 bonus = must_contain(
     "bonus-mission.html",
     "https://ko-fi.com/s/48c4007b56",
-    "https://happyplaceinkandart.etsy.com/listing/4600479706",
+    "https://www.etsy.com/listing/4600479706",
     "https://ko-fi.com/s/e35cf6ce46",
-    "https://happyplaceinkandart.etsy.com/listing/4502272966",
+    "https://www.etsy.com/listing/4502272966",
     "The download includes invitations",
     "Buy now – instant download",
     "Also on Etsy",
@@ -162,13 +162,13 @@ must_not("index.html", "LEAKED20", "ko-fi.com/widgets", "kofiwidget")
 must_contain(
     "funny-christmas-party-games.html",
     "https://ko-fi.com/s/c5f9f86f69",
-    "https://happyplaceinkandart.etsy.com/listing/4601155493",
+    "https://www.etsy.com/listing/4601155493",
     "Buy now – instant download",
 )
 must_contain(
     "alien-gender-reveal-party-ideas.html",
     "https://ko-fi.com/s/af602f09e4",
-    "https://happyplaceinkandart.etsy.com/listing/4601156509",
+    "https://www.etsy.com/listing/4601156509",
     "Buy now – instant download",
 )
 must_contain(
