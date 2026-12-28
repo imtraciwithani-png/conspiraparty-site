@@ -109,6 +109,27 @@ html body.theme-dark-dossier .v2-hero .dd-hero-links{font-size:.95rem}
 .nye-promo a.nye-promo-cta{color:#111111 !important;-webkit-text-fill-color:#111111;background:#F3ECDD;border-bottom:3px solid #C8102E;text-decoration:none;padding:6px 12px;border-radius:3px;display:inline-flex;align-items:center;min-height:40px}
 </style>
 <style>.nye-season-dup[hidden]{display:none !important}</style>
+<style>
+/* Temporary NYE hero callout (Dec 28-31, 2026 MT, auto-expires Jan 1, 2027 MT; ?nye-preview=1 forces it on) */
+.nye-hero-callout{background:#F3ECDD;border-bottom:4px solid #C8102E;text-align:center;padding:12px 16px}
+.nye-hero-callout[hidden]{display:none !important}
+html body.theme-dark-dossier .nye-hero-callout a.nye-hero-callout-link{display:inline-block;font-family:Anton,Impact,sans-serif;font-size:clamp(1.35rem,3vw,2.1rem);line-height:1.1;letter-spacing:.02em;text-transform:uppercase;color:#111111 !important;-webkit-text-fill-color:#111111;text-decoration:none}
+.nye-hero-callout a.nye-hero-callout-link .nye-hero-price{color:#C8102E !important;-webkit-text-fill-color:#C8102E}
+.nye-hero-callout a.nye-hero-callout-link:hover,.nye-hero-callout a.nye-hero-callout-link:focus-visible{text-decoration:underline;text-decoration-color:#C8102E;text-underline-offset:4px}
+/* Real Etsy reviews proof strip, directly below the hero */
+html body.theme-dark-dossier main > section#etsy-proof-strip{background:#F3ECDD !important;background-image:none !important;color:#111111 !important;padding:26px 0 30px;border-bottom:4px solid #C8102E}
+.etsy-proof-strip .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+html body.theme-dark-dossier main section#etsy-proof-strip .eps-label{font-family:"Special Elite",ui-monospace,monospace;font-size:.95rem;letter-spacing:.08em;text-transform:uppercase;color:#C8102E !important;margin:0 0 4px;text-align:center;font-weight:700}
+html body.theme-dark-dossier main section#etsy-proof-strip h2.eps-title{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.05;text-transform:uppercase;color:#111111 !important;margin:0 0 16px;text-align:center;letter-spacing:.02em}
+.eps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+html body.theme-dark-dossier main section#etsy-proof-strip .eps-card{background:#F8F8EE !important;background-image:none !important;border:2px solid #111111 !important;border-top:5px solid #C8102E !important;padding:14px 16px;margin:0;display:flex;flex-direction:column;gap:8px}
+html body.theme-dark-dossier main section#etsy-proof-strip .eps-card .eps-stars{color:#C8102E !important;font-size:1.15rem;letter-spacing:.08em;margin:0;line-height:1}
+html body.theme-dark-dossier main section#etsy-proof-strip .eps-card .eps-quote{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:1.02rem;line-height:1.4;color:#111111 !important;margin:0}
+html body.theme-dark-dossier main section#etsy-proof-strip .eps-card .eps-who{font-family:"Special Elite",ui-monospace,monospace;font-size:.9rem;color:#111111 !important;margin:auto 0 0}
+html body.theme-dark-dossier main section#etsy-proof-strip .eps-more{text-align:center;margin:16px 0 0}
+html body.theme-dark-dossier main section#etsy-proof-strip .eps-more a{font-family:Inter,system-ui,sans-serif;font-weight:800;color:#111111 !important;text-decoration:underline;text-decoration-color:#C8102E;text-decoration-thickness:2px;text-underline-offset:3px}
+@media(max-width:800px){.eps-grid{grid-template-columns:1fr}.nye-hero-callout{padding:10px 12px}}
+</style>
 </head>
 <body class="theme-dark-dossier"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="bar"><a class="logo" href="/"><img alt="Conspiraparty.com – Top Secret Party Kit" height="70" src="assets/img/logo.png" width="220"/></a>
@@ -118,6 +139,7 @@ html body.theme-dark-dossier .v2-hero .dd-hero-links{font-size:.95rem}
 
 <main id="main">
 
+<div class="nye-hero-callout" id="nye-hero-callout" hidden><a class="nye-hero-callout-link" href="https://www.etsy.com/listing/4502272966?ref=site" rel="noopener sponsored" target="_blank">Hosting New Year's Eve? Print the whole party in 10 minutes <span class="nye-hero-price">&mdash; $12.99</span></a></div>
 <section class="v2-hero" id="kit">
 <picture class="v2-hero-frame">
 <source media="(max-width: 800px)" srcset="assets/art/hero/hero-cork-a-mobile-1080x1350.webp" type="image/webp">
@@ -135,6 +157,32 @@ html body.theme-dark-dossier .v2-hero .dd-hero-links{font-size:.95rem}
 <p class="dd-hero-xmas dd-hero-season"><span class="nye-season-dup" id="nye-season-dup">Ringing in 2027? <a href="https://ko-fi.com/s/40c34c047d?ref=site" rel="noopener sponsored" target="_blank">New Year's Eve Conspiracy Party Kit, $6.99</a> &middot; </span>Planning Galentine's? <a href="valentines-conspiracy-party.html">Valentine's Conspiracy Party</a></p>
 </div>
 </section>
+
+<section class="etsy-proof-strip" id="etsy-proof-strip" aria-labelledby="eps-title">
+<div class="wrap">
+<p class="eps-label">Verified Etsy reviews &middot; Conspiracy Theory Party Kit</p>
+<h2 class="eps-title" id="eps-title"><span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 on Etsy &middot; 3 reviews</h2>
+<div class="eps-grid">
+<blockquote class="eps-card">
+<p class="eps-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+<p class="eps-quote">&ldquo;Super cool packet! We're having a conspiracy party and it had everything we needed! There is also other downloads on the website.&rdquo;</p>
+<p class="eps-who">Erica &middot; Etsy review &middot; Jun 3, 2026</p>
+</blockquote>
+<blockquote class="eps-card">
+<p class="eps-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+<p class="eps-quote">&ldquo;Easy to print and distribute&rdquo;</p>
+<p class="eps-who">Madhu &middot; Etsy review &middot; Oct 26, 2026</p>
+</blockquote>
+<blockquote class="eps-card">
+<p class="eps-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+<p class="eps-quote">&ldquo;Super friendly and loved my package.&rdquo;</p>
+<p class="eps-who">Lilibeth &middot; Etsy review &middot; Oct 4, 2026</p>
+</blockquote>
+</div>
+<p class="eps-more"><a href="https://www.etsy.com/listing/4502272966?ref=site" rel="noopener sponsored" target="_blank">Read the reviews and get the $12.99 kit on Etsy &rarr;</a></p>
+</div>
+</section>
+
 
 <section class="home-signup" id="signup" aria-label="Email signup">
 <div class="wrap">
@@ -254,6 +302,6 @@ html body.theme-dark-dossier .v2-hero .dd-hero-links{font-size:.95rem}
 (function(){var bar=document.getElementById("nye-promo");if(!bar)return;try{
 var p={};new Intl.DateTimeFormat("en-US",{timeZone:"America/Denver",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
 var day=p.year+"-"+p.month+"-"+p.day;var preview=/[?&]nye-preview=1/.test(location.search);
-if(preview||(day>="2026-12-28"&&day<="2026-12-31")){bar.hidden=false;var dup=document.getElementById("nye-season-dup");if(dup)dup.hidden=true;}}catch(e){}})();
+if(preview||(day>="2026-12-28"&&day<="2026-12-31")){var hc=document.getElementById("nye-hero-callout");if(hc)hc.hidden=false;bar.hidden=false;var dup=document.getElementById("nye-season-dup");if(dup)dup.hidden=true;}}catch(e){}})();
 </script>
 </body></html>
