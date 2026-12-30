@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '741103192736588');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Meme Maker: Make a Conspiracy Meme | Conspiraparty</title>
+<meta content="Free conspiracy meme maker. Pick a Top Secret template, add top and bottom text, download a PNG and share it. Nothing is uploaded." name="description"/>
+<link href="https://conspiraparty.com/meme-maker.html" rel="canonical"/>
+<meta content="Meme Maker: Make a Conspiracy Meme | Conspiraparty" property="og:title"/>
+<meta content="https://conspiraparty.com/meme-maker.html" property="og:url"/>
+<meta content="website" property="og:type"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<link href="assets/img/favicon-64.png" rel="icon" type="image/png"/>
+<link href="assets/style.css?v=xshow1" rel="stylesheet"/>
+<link href="assets/redesign.css?v=memewall1" rel="stylesheet"/>
+<link href="assets/share.css" rel="stylesheet"/>
+<style>
+.mm-studio{display:grid;gap:24px;grid-template-columns:1fr}
+@media(min-width:900px){.mm-studio{grid-template-columns:340px 1fr;align-items:start}}
+.mm-templates{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mm-templates button{padding:0;border:3px solid #111;background:#F8F8EE;cursor:pointer;box-shadow:3px 3px 0 #111}
+.mm-templates button[aria-pressed=true]{border-color:#C8102E;box-shadow:3px 3px 0 #C8102E}
+.mm-templates canvas{display:block;width:100%;height:auto}
+.mm-templates span{display:block;font-family:'Special Elite',monospace;font-size:.72rem;padding:4px 2px;color:#111;font-weight:700}
+.mm-controls label{display:block;margin:14px 0 4px;font-family:'Special Elite',monospace;font-weight:700}
+.mm-controls input[type=text]{width:100%;padding:10px;border:2px solid #111;background:#fff;font-size:1rem;box-sizing:border-box}
+.mm-controls input[type=range]{width:100%}
+.mm-preview{background:#111;padding:16px;border:3px solid #111;box-shadow:8px 8px 0 #C8102E;text-align:center}
+#memeCanvas{width:100%;max-width:640px;height:auto;display:block;margin:0 auto;background:#000}
+.mm-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;justify-content:center}
+.mm-note{font-family:'Special Elite',monospace;margin-top:10px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<div class="bar">
+<a class="logo" href="index.html"><img alt="Conspiraparty.com – Top Secret Party Kit" height="70" src="assets/img/logo.png" width="220"/></a>
+<button aria-controls="nav" aria-expanded="false" class="menu-btn">Menu</button>
+</div>
+<nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li class="nav-memes"><a href="memes.html">Memes <span class="nav-new">NEW</span></a></li><li><a href="index.html#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Dump</a></li><li><a href="meme-maker.html">Meme Maker</a></li><li><a href="meme-maker.html" aria-current="page">Meme Maker</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap center">
+<span class="stamp" style="display:inline-block;color:#fff;border-color:rgba(255,255,255,.55);background:rgba(215,25,31,.2)">Make it</span>
+<h1>MEME <span class="r">MAKER</span></h1>
+<p class="sub">Pick a template, add your top and bottom text, download a PNG. It all happens in your browser.</p>
+<p><a class="btn sm" href="memes.html#meme-dump">Back to the Meme Wall</a></p>
+</div></section>
+<section class="cork"><div class="wrap"><div class="folder">
+<div class="mm-studio">
+<div class="mm-controls">
+<p style="margin:0 0 8px;font-family:Anton,Impact,sans-serif;font-size:1.4rem">1. Pick a template</p>
+<div class="mm-templates" id="mmTemplates" role="group" aria-label="Meme templates"></div>
+<label for="mmTop">2. Top text</label>
+<input id="mmTop" type="text" maxlength="80" value="WHEN THE GROUP CHAT"/>
+<label for="mmBottom">3. Bottom text</label>
+<input id="mmBottom" type="text" maxlength="80" value="FINALLY CONNECTS THE DOTS"/>
+<label for="mmSize">Text size</label>
+<input id="mmSize" type="range" min="36" max="110" value="72"/>
+<div class="mm-actions" style="justify-content:flex-start">
+<button class="btn" id="mmDownload" type="button">Download PNG</button>
+</div>
+<p class="mm-note">Nothing you type is uploaded.</p>
+</div>
+<div>
+<div class="mm-preview"><canvas id="memeCanvas" width="1080" height="1080" aria-label="Meme preview"></canvas></div>
+<div class="mm-actions">
+<div class="share-box" id="mmShare" data-share-url="https://conspiraparty.com/meme-maker.html?ref=share" data-share-text="I made this with the Conspiraparty Meme Maker">
+<button class="btn sm share-native" data-share type="button">Share this</button>
+<div class="share-links" hidden>
+<a class="btn sm" id="mmShareX" href="https://x.com/intent/post?text=I%20made%20this%20with%20the%20Conspiraparty%20Meme%20Maker&amp;url=https%3A%2F%2Fconspiraparty.com%2Fmeme-maker.html%3Fref%3Dshare" rel="noopener noreferrer" target="_blank">X</a>
+<a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fconspiraparty.com%2Fmeme-maker.html%3Fref%3Dshare" rel="noopener noreferrer" target="_blank">Facebook</a>
+<a class="btn sm" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fconspiraparty.com%2Fmeme-maker.html%3Fref%3Dshare&amp;description=I%20made%20this%20with%20the%20Conspiraparty%20Meme%20Maker" rel="noopener noreferrer" target="_blank">Pinterest</a>
+<button class="btn sm share-copy" data-copy type="button">Copy link</button>
+</div></div>
+<button class="btn sm" id="mmShareImage" type="button">Share image</button>
+</div>
+<p class="center mm-note" id="mmStatus" aria-live="polite"></p>
+</div>
+</div>
+</div></div></section>
+</main>
+<footer>
+<div class="wrap">
+<nav aria-label="Footer">
+<ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="case-files.html">Case Files</a></li><li><a aria-current="page" href="memes.html">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="gift-shop.html">Gift Shop</a></li><li><a href="leak-it.html">Share</a></li><li><a href="weird-news.html">Weird News</a></li><li><a href="bingo.html">2026 Bingo</a></li><li><a href="blog/index.html">Rabbit Holes Blog</a></li><li><a href="free-printables.html">Free Printables</a></li><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="start-here.html">Start Here</a></li><li><a href="quiz.html">Which Conspiracy Are You?</a></li><li><a href="quiz-cryptid.html">Which Cryptid Are You?</a></li><li><a href="quiz-theorist.html">Theorist Quiz</a></li><li><a href="theory-generator.html">Theory Generator</a></li><li><a href="supply-drop.html">Supply Drop</a></li><li><a href="field-guides.html">Field Guides</a></li><li><a href="shorts.html">Videos</a></li><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="santa-secret-agent-name.html">Santa Name</a></li><li><a href="powerpoint-night-topic-generator.html">PPT Topics</a></li><li><a href="affiliates.html">Become an Affiliate</a></li></ul>
+</nav>
+<p class="disclosure">As an Amazon Associate, Conspiraparty earns from qualifying purchases. Some links on this site are affiliate links, which means we may earn a small commission at no extra cost to you.</p>
+<p class="x-follow site-support"><a class="btn sm x-follow-btn" href="https://x.com/conspiraparty" target="_blank" rel="noopener">Follow the Agency on X</a><a class="btn sm kofi-btn" href="https://ko-fi.com/conspiraparty" target="_blank" rel="noopener">Buy the Agency a coffee</a></p>
+<p class="art-disclosure">Illustrations made with AI assistance (Recraft) and edited by Traci.</p><p class="v2-socials"><a href="https://x.com/conspiraparty" rel="noopener" target="_blank">X @conspiraparty</a> · <a href="https://www.tiktok.com/@conspiraparty" rel="noopener" target="_blank">TikTok @conspiraparty</a> · <a href="https://www.pinterest.com/tanderson7712/" rel="noopener" target="_blank">Pinterest</a> · <a href="https://ko-fi.com/conspiraparty" rel="noopener" target="_blank">Ko-fi</a></p><p class="shop-contact" style="display:inline-block;background:#F3ECDD;color:#111;font-weight:700;font-size:1rem;line-height:1.4;padding:8px 12px;margin:0 0 14px">Contact: <a href="mailto:traciandersonart@gmail.com" style="color:#111;font-weight:700;text-decoration:underline">traciandersonart@gmail.com</a></p><p>All conspiracies on this site are for entertainment. Question everything, especially us. © 2026 Conspiraparty.com</p>
+<p class="bot-invite" style="display:block;margin:16px 0 0;padding:0;font-family:Inter,system-ui,sans-serif;font-size:.78rem;line-height:1.6;font-weight:400;letter-spacing:normal;text-transform:none;color:#F3ECDD;white-space:normal;overflow-wrap:normal;text-wrap:pretty;">I run my whole business with bots. Yes, really. Want your own? <a href="https://grok.com/refer/bot?code=9T28KA2QJRRZ" rel="sponsored noopener" target="_blank" style="color:#F3ECDD;text-decoration:underline;text-underline-offset:2px;white-space:nowrap;">Here's my invite link</a> 👉 😉 <small style="font-family:Inter,system-ui,sans-serif;font-size:.68rem;line-height:1.6;color:#b8b1a3!important;white-space:nowrap;">(my referral link)</small></p></div>
+</footer>
+<script defer src="assets/site.js"></script>
+<script defer src="assets/share.js"></script>
+<script data-goatcounter="https://conspiraparty.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){
+  var canvas=document.getElementById('memeCanvas');
+  var ctx=canvas.getContext('2d');
+  var S=1080;
+  var current=0;
+
+  function rnd(seed){var s=seed||1;return function(){s=(s*16807)%2147483647;return (s-1)/2147483646;};}
+  function grain(c,color,n,seed){
+    var r=rnd(seed);
+    c.save();
+    for(var i=0;i<n;i++){c.globalAlpha=0.04+r()*0.08;c.fillStyle=color;c.fillRect(r()*S,r()*S,2,2);}
+    c.restore();
+  }
+  function stamp(c,text,x,y,rot,color,size){
+    c.save();c.translate(x,y);c.rotate(rot);
+    c.font=size+'px Anton, Impact, sans-serif';c.textAlign='center';c.textBaseline='middle';
+    var w=c.measureText(text).width+40;
+    c.globalAlpha=0.9;c.strokeStyle=color;c.lineWidth=8;c.strokeRect(-w/2,-size*0.75,w,size*1.5);
+    c.lineWidth=3;c.strokeRect(-w/2+10,-size*0.75+10,w-20,size*1.5-20);
+    c.fillStyle=color;c.fillText(text,0,4);
+    c.restore();
+  }
+  function eye(c,x,y,s,color){
+    c.save();c.translate(x,y);c.strokeStyle=color;c.lineWidth=8*s;c.lineJoin='round';
+    c.beginPath();c.moveTo(0,-90*s);c.lineTo(100*s,70*s);c.lineTo(-100*s,70*s);c.closePath();c.stroke();
+    c.beginPath();c.ellipse(0,18*s,52*s,26*s,0,0,Math.PI*2);c.stroke();
+    c.fillStyle=color;c.beginPath();c.arc(0,18*s,14*s,0,Math.PI*2);c.fill();
+    c.restore();
+  }
+  function saucer(c,x,y,s,color){
+    c.save();c.translate(x,y);c.strokeStyle=color;c.lineWidth=8*s;
+    c.beginPath();c.ellipse(0,0,190*s,42*s,0,0,Math.PI*2);c.stroke();
+    c.beginPath();c.arc(0,-6*s,80*s,Math.PI,0);c.stroke();
+    for(var i=-2;i<=2;i++){c.beginPath();c.arc(i*62*s,8*s,9*s,0,Math.PI*2);c.stroke();}
+    c.restore();
+  }
+  function strings(c,color){
+    var pts=[[140,260],[520,200],[900,300],[300,560],[760,520],[180,820],[600,860],[940,780],[480,420]];
+    c.save();c.strokeStyle=color;c.lineWidth=5;c.globalAlpha=0.85;
+    var links=[[0,1],[1,2],[0,3],[3,4],[4,2],[3,5],[5,6],[6,7],[4,7],[1,8],[8,3],[8,4]];
+    links.forEach(function(l){c.beginPath();c.moveTo(pts[l[0]][0],pts[l[0]][1]);c.lineTo(pts[l[1]][0],pts[l[1]][1]);c.stroke();});
+    pts.forEach(function(p){c.fillStyle=color;c.beginPath();c.arc(p[0],p[1],12,0,Math.PI*2);c.fill();});
+    c.restore();
+  }
+
+  var templates=[
+    {name:'Red String Board', draw:function(c){
+      c.fillStyle='#6b4a2e';c.fillRect(0,0,S,S);
+      grain(c,'#2a1a0e',6000,3);
+      c.strokeStyle='#3e2917';c.lineWidth=26;c.strokeRect(13,13,S-26,S-26);
+      strings(c,'#C8102E');
+      c.fillStyle='rgba(243,236,221,.92)';
+      [[120,230,200,150],[470,170,220,150],[820,270,190,140],[250,540,210,150],[720,500,200,150]];
+      [[120,230],[470,170],[830,260],[250,520],[730,490]].forEach(function(p,i){
+        c.save();c.translate(p[0],p[1]);c.rotate((i%2?1:-1)*0.06);
+        c.fillStyle='#F3ECDD';c.fillRect(0,0,190,140);
+        c.fillStyle='#111';c.fillRect(18,18,154,80);
+        c.restore();
+      });
+    }},
+    {name:'Top Secret File', draw:function(c){
+      c.fillStyle='#F3ECDD';c.fillRect(0,0,S,S);
+      grain(c,'#5a4628',5000,5);
+      c.strokeStyle='#111';c.lineWidth=10;c.strokeRect(40,40,S-80,S-80);
+      c.fillStyle='#111';c.fillRect(40,40,S-80,120);
+      c.fillStyle='#F8F8EE';c.font='64px Anton, Impact, sans-serif';c.textAlign='center';c.fillText('CASE FILE',S/2,122);
+      stamp(c,'TOP SECRET',S/2,S/2+40,-0.18,'#C8102E',120);
+      c.fillStyle='#111';
+      [[120,760,300],[450,760,180],[660,760,280],[120,830,220],[370,830,340],[740,830,200]].forEach(function(b){c.fillRect(b[0],b[1],b[2],42);});
+      c.font='28px "Special Elite", monospace';c.textAlign='left';c.fillStyle='#F3ECDD';c.fillText('REDACTED',140,790);
+    }},
+    {name:'UFO Night', draw:function(c){
+      var g=c.createLinearGradient(0,0,0,S);g.addColorStop(0,'#05060d');g.addColorStop(1,'#1b2440');
+      c.fillStyle=g;c.fillRect(0,0,S,S);
+      var r=rnd(9);
+      c.fillStyle='#F8F8EE';
+      for(var i=0;i<140;i++){c.globalAlpha=0.4+r()*0.6;c.beginPath();c.arc(r()*S,r()*S*0.7,1+r()*2.5,0,Math.PI*2);c.fill();}
+      c.globalAlpha=1;
+      c.fillStyle='#F3ECDD';c.beginPath();c.arc(860,190,70,0,Math.PI*2);c.fill();
+      c.fillStyle='#1b2440';c.beginPath();c.arc(890,170,62,0,Math.PI*2);c.fill();
+      saucer(c,S/2,470,1.3,'#F8F8EE');
+      c.fillStyle='rgba(243,236,221,.18)';
+      c.beginPath();c.moveTo(470,520);c.lineTo(610,520);c.lineTo(800,900);c.lineTo(280,900);c.closePath();c.fill();
+      c.fillStyle='#0b0d14';
+      c.beginPath();c.moveTo(0,900);c.lineTo(180,820);c.lineTo(340,900);c.lineTo(560,800);c.lineTo(760,900);c.lineTo(920,830);c.lineTo(1080,900);c.lineTo(1080,1080);c.lineTo(0,1080);c.closePath();c.fill();
+    }},
+    {name:'Classified Stamp', draw:function(c){
+      c.fillStyle='#111';c.fillRect(0,0,S,S);
+      grain(c,'#ffffff',4000,11);
+      c.strokeStyle='#C8102E';c.lineWidth=14;c.strokeRect(36,36,S-72,S-72);
+      c.strokeStyle='#8E0B1F';c.lineWidth=4;c.strokeRect(60,60,S-120,S-120);
+      stamp(c,'CLASSIFIED',S/2,540,0.0,'#C8102E',150);
+      c.fillStyle='#F3ECDD';c.font='30px "Special Elite", monospace';c.textAlign='center';
+      c.fillText('CONSPIRAPARTY FIELD OFFICE',S/2,880);
+    }},
+    {name:'Corkboard Note', draw:function(c){
+      c.fillStyle='#b98a55';c.fillRect(0,0,S,S);
+      var r=rnd(21);
+      for(var i=0;i<7000;i++){c.fillStyle=r()>0.5?'rgba(80,50,20,.18)':'rgba(255,230,190,.16)';c.fillRect(r()*S,r()*S,3,2);}
+      c.save();c.translate(S/2,S/2+20);c.rotate(-0.03);
+      c.fillStyle='rgba(0,0,0,.25)';c.fillRect(-380+16,-400+20,760,800);
+      c.fillStyle='#F8F8EE';c.fillRect(-380,-400,760,800);
+      c.restore();
+      c.fillStyle='rgba(232,214,150,.9)';
+      c.save();c.translate(S/2,150);c.rotate(-0.05);c.fillRect(-110,-30,220,60);c.restore();
+      c.fillStyle='#C8102E';c.beginPath();c.arc(S/2,190,22,0,Math.PI*2);c.fill();
+    }},
+    {name:'Radar Screen', draw:function(c){
+      c.fillStyle='#03140a';c.fillRect(0,0,S,S);
+      c.strokeStyle='#1f8f4a';c.lineWidth=4;
+      for(var i=1;i<=5;i++){c.beginPath();c.arc(S/2,S/2,i*95,0,Math.PI*2);c.stroke();}
+      c.beginPath();c.moveTo(S/2,40);c.lineTo(S/2,S-40);c.moveTo(40,S/2);c.lineTo(S-40,S/2);c.stroke();
+      c.save();c.translate(S/2,S/2);c.rotate(-0.7);
+      var g=c.createLinearGradient(0,0,480,0);g.addColorStop(0,'rgba(60,220,120,.55)');g.addColorStop(1,'rgba(60,220,120,0)');
+      c.fillStyle=g;c.beginPath();c.moveTo(0,0);c.arc(0,0,480,-0.5,0);c.closePath();c.fill();
+      c.restore();
+      c.fillStyle='#7CFF9E';
+      [[700,380],[360,700],[780,720]].forEach(function(p){c.beginPath();c.arc(p[0],p[1],12,0,Math.PI*2);c.fill();});
+    }},
+    {name:'Newspaper Front', draw:function(c){
+      c.fillStyle='#F8F8EE';c.fillRect(0,0,S,S);
+      grain(c,'#333',5000,4);
+      c.fillStyle='#111';c.textAlign='center';
+      c.font='92px Anton, Impact, sans-serif';c.fillText('THE DAILY COVER-UP',S/2,150);
+      c.fillRect(70,175,S-140,6);c.fillRect(70,190,S-140,2);
+      c.font='26px "Special Elite", monospace';c.fillText('VOL. 17   ·   ALL THE NEWS THEY DIDN\'T PRINT   ·   PRICE: YOUR SANITY',S/2,228);
+      c.strokeStyle='#111';c.lineWidth=3;
+      c.strokeRect(80,640,420,300);
+      saucer(c,290,790,0.8,'#111');
+      for(var col=0;col<2;col++){
+        for(var y=660;y<930;y+=26){c.fillStyle='#333';c.fillRect(540+col*240,y,210-(y%52),8);}
+      }
+    }},
+    {name:'Eye of the Briefing', draw:function(c){
+      c.fillStyle='#F3ECDD';c.fillRect(0,0,S,S);
+      grain(c,'#5a4628',4000,8);
+      c.strokeStyle='#111';c.lineWidth=8;
+      c.beginPath();c.arc(S/2,S/2,430,0,Math.PI*2);c.stroke();
+      c.lineWidth=3;c.beginPath();c.arc(S/2,S/2,400,0,Math.PI*2);c.stroke();
+      eye(c,S/2,S/2+20,2.4,'#111');
+      c.fillStyle='#C8102E';c.font='40px Anton, Impact, sans-serif';c.textAlign='center';
+      c.fillText('EYES ONLY',S/2,880);
+    }},
+    {name:'Evidence Bag', draw:function(c){
+      c.fillStyle='#d9d3c4';c.fillRect(0,0,S,S);
+      grain(c,'#555',4000,13);
+      c.fillStyle='#C8102E';c.fillRect(0,0,S,150);
+      c.fillStyle='#fff';c.font='70px Anton, Impact, sans-serif';c.textAlign='center';c.fillText('EVIDENCE',S/2,105);
+      c.strokeStyle='#111';c.lineWidth=6;c.strokeRect(70,210,S-140,780);
+      c.fillStyle='#111';c.font='30px "Special Elite", monospace';c.textAlign='left';
+      c.fillText('CASE NO. CP-0017',100,260);
+      c.fillText('ITEM: ONE (1) SUSPICIOUS MEME',100,950);
+      c.fillStyle='#8E0B1F';c.fillRect(0,150,S,18);
+    }},
+    {name:'Midnight Broadcast', draw:function(c){
+      c.fillStyle='#111';c.fillRect(0,0,S,S);
+      for(var y=0;y<S;y+=6){c.fillStyle='rgba(255,255,255,.05)';c.fillRect(0,y,S,2);}
+      var r=rnd(31);
+      for(var i=0;i<2500;i++){c.fillStyle='rgba(255,255,255,'+(r()*0.25)+')';c.fillRect(r()*S,r()*S,3,3);}
+      c.strokeStyle='#F3ECDD';c.lineWidth=10;c.strokeRect(50,50,S-100,S-100);
+      c.fillStyle='#C8102E';c.fillRect(80,80,260,70);
+      c.fillStyle='#fff';c.font='44px Anton, Impact, sans-serif';c.textAlign='left';c.fillText('ON AIR',110,132);
+      c.fillStyle='#F3ECDD';c.font='30px "Special Elite", monospace';c.textAlign='right';c.fillText('CH 17',S-90,128);
+    }}
+  ];
+
+  function wrapLines(c,text,maxW){
+    var words=text.split(/\s+/).filter(Boolean);
+    var lines=[],line='';
+    words.forEach(function(w){
+      var t=line?line+' '+w:w;
+      if(c.measureText(t).width>maxW && line){lines.push(line);line=w;}
+      else line=t;
+    });
+    if(line) lines.push(line);
+    return lines;
+  }
+  function memeText(c,text,y,fromTop,size){
+    text=(text||'').toUpperCase();
+    if(!text) return;
+    c.font=size+'px Anton, Impact, sans-serif';
+    var lines=wrapLines(c,text,S-120);
+    var lh=size*1.05;
+    c.textAlign='center';c.lineJoin='round';
+    c.lineWidth=Math.max(6,size/9);c.strokeStyle='#000';c.fillStyle='#fff';
+    lines.forEach(function(ln,i){
+      var yy=fromTop ? y + i*lh : y - (lines.length-1-i)*lh;
+      c.strokeText(ln,S/2,yy);c.fillText(ln,S/2,yy);
+    });
+  }
+  function draw(){
+    ctx.clearRect(0,0,S,S);
+    templates[current].draw(ctx);
+    var size=+document.getElementById('mmSize').value;
+    ctx.textBaseline='top';
+    memeText(ctx,document.getElementById('mmTop').value,50,true,size);
+    ctx.textBaseline='bottom';
+    memeText(ctx,document.getElementById('mmBottom').value,S-50,false,size);
+    ctx.textBaseline='alphabetic';
+    ctx.font='24px "Special Elite", monospace';ctx.textAlign='right';
+    ctx.fillStyle='rgba(255,255,255,.85)';ctx.strokeStyle='rgba(0,0,0,.6)';ctx.lineWidth=4;
+    ctx.strokeText('conspiraparty.com',S-40,S-18);ctx.fillText('conspiraparty.com',S-40,S-18);
+  }
+
+  var holder=document.getElementById('mmTemplates');
+  templates.forEach(function(t,i){
+    var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed',i===0?'true':'false');
+    var cv=document.createElement('canvas');cv.width=180;cv.height=180;
+    var label=document.createElement('span');label.textContent=t.name;
+    b.appendChild(cv);b.appendChild(label);holder.appendChild(b);
+    b.addEventListener('click',function(){
+      current=i;
+      [].forEach.call(holder.children,function(ch,j){ch.setAttribute('aria-pressed',j===i?'true':'false');});
+      draw();
+    });
+    // thumbnail
+    var tc=cv.getContext('2d');
+    tc.save();tc.scale(180/S,180/S);t.draw(tc);tc.restore();
+  });
+
+  ['mmTop','mmBottom','mmSize'].forEach(function(id){document.getElementById(id).addEventListener('input',draw);});
+  document.getElementById('mmDownload').addEventListener('click',function(){
+    draw();
+    var a=document.createElement('a');a.download='conspiraparty-meme.png';a.href=canvas.toDataURL('image/png');a.click();
+  });
+  document.getElementById('mmShareImage').addEventListener('click',function(){
+    draw();
+    var status=document.getElementById('mmStatus');
+    canvas.toBlob(function(blob){
+      var file=new File([blob],'conspiraparty-meme.png',{type:'image/png'});
+      if(navigator.canShare && navigator.canShare({files:[file]})){
+        navigator.share({files:[file],title:'My Conspiraparty meme',text:'Made with the Conspiraparty Meme Maker',url:'https://conspiraparty.com/meme-maker.html?ref=share'}).catch(function(){});
+      } else {
+        var a=document.createElement('a');a.download='conspiraparty-meme.png';a.href=URL.createObjectURL(blob);a.click();
+        status.textContent='Image downloaded. Attach it to your post to share it.';
+      }
+    },'image/png');
+  });
+  if(document.fonts && document.fonts.load){
+    Promise.all([document.fonts.load('72px Anton'),document.fonts.load('24px "Special Elite"')]).then(function(){
+      draw();
+      [].forEach.call(holder.children,function(b,i){var cv=b.querySelector('canvas');var tc=cv.getContext('2d');tc.clearRect(0,0,180,180);tc.save();tc.scale(180/S,180/S);templates[i].draw(tc);tc.restore();});
+    });
+  }
+  draw();
+})();
+</script>
+</body>
+</html>

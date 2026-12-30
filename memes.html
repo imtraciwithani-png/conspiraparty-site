@@ -3,6 +3,7 @@
 
 <html lang="en">
 <head>
+<meta name="referrer" content="no-referrer">
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -42,7 +43,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <link href="assets/img/favicon-64.png" rel="icon" type="image/png"/>
 <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link as="font" crossorigin="" href="assets/fonts/SpecialElite-Regular.ttf" rel="preload" type="font/ttf"/>
-<link href="assets/style.css?v=xshow1" rel="stylesheet"/><link href="assets/redesign.css?v=memeshare1" rel="stylesheet"><link href="assets/share.css" rel="stylesheet"/>
+<link href="assets/style.css?v=xshow1" rel="stylesheet"/><link href="assets/redesign.css?v=memewall1" rel="stylesheet"><link href="assets/share.css" rel="stylesheet"/>
 <style>
 /* Meme dump layout */
 .meme-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
@@ -82,6 +83,64 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 .x-wall h2 .r{color:#C8102E}
 .x-jump{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 18px}
 </style>
+
+<style id="meme-wall-share-css">
+.x-meme-item{scroll-margin-top:110px;padding:8px}
+.x-meme-item:target{outline:4px solid #C8102E;outline-offset:3px}
+.x-meme-fallback{display:block;min-height:0;padding:0;text-align:left;background:#F8F8EE;text-decoration:none}
+.x-meme-imgwrap{display:block;position:relative;background:#111;line-height:0}
+.x-meme-imgwrap img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;background:#111}
+.x-meme-video{position:absolute;left:10px;bottom:10px;background:#C8102E;color:#fff;font-family:Anton,Impact,sans-serif;letter-spacing:.05em;padding:4px 8px;font-size:.85rem;line-height:1}
+.x-meme-text{margin:10px 8px 4px;font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:.98rem;line-height:1.4;color:#111!important}
+.x-meme-by{margin:6px 8px 8px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-family:'Special Elite',monospace;font-weight:700;color:#111!important}
+.x-meme-by a{color:#8E0B1F!important;text-decoration:underline;text-underline-offset:3px}
+.x-meme-permalink{font-family:Inter,sans-serif;text-decoration:none!important;border:2px solid #111;padding:0 7px;color:#111!important}
+.x-meme-embed:empty{display:none}
+.x-meme-item.x-loaded .x-meme-fallback{display:none}
+.x-meme-item .meme-share{margin:8px 4px 4px}
+.meme-share-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;background:#111;color:#F3ECDD;border:3px solid #C8102E;box-shadow:6px 6px 0 #C8102E;padding:14px 18px;margin:0 auto 22px;max-width:860px}
+.meme-share-bar strong{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.04em;font-size:1.35rem;color:#F3ECDD}
+.meme-share-bar .share-box{width:auto;margin:0}
+.meme-maker-cta{text-align:center;margin:18px 0 0}
+.meme-maker-cta .btn{font-size:1.05rem}
+</style>
+<style id="meme-dump-css">
+.dump{background:#F3ECDD;padding:36px 0 46px;color:#111}
+.dump-kicker{font-family:'Special Elite',monospace;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-align:center;margin:0 0 6px;color:#8E0B1F!important}
+.dump h2{text-align:center;margin:0 0 8px}
+.dump h2 .r{color:#C8102E}
+.dump-dek{max-width:760px;margin:0 auto 18px;text-align:center;font-weight:600;line-height:1.5}
+.dump-tools{max-width:980px;margin:0 auto 18px;text-align:center}
+#dumpSearch{width:min(640px,100%);padding:12px 14px;border:3px solid #111;background:#fff;font:inherit;font-size:1rem;box-sizing:border-box}
+.dump-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0 0}
+.dump-chips button{font-family:Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;background:#111;color:#fff;border:2px solid #111;padding:7px 12px;cursor:pointer}
+.dump-chips button[aria-pressed=true],.dump-chips button:hover{background:#C8102E;border-color:#C8102E}
+.dump-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;margin:14px 0 6px}
+.dump-seed{font-family:'Special Elite',monospace;font-size:.9rem}
+.dump-count{font-family:'Special Elite',monospace;margin:8px 0 0}
+#dumpShareArrangement{justify-content:center;margin-top:6px}
+.dump-grid{column-count:2;column-gap:14px}
+@media(min-width:760px){.dump-grid{column-count:3}}
+@media(min-width:1080px){.dump-grid{column-count:4}}
+.dump-card{break-inside:avoid;display:inline-block;width:100%;margin:0 0 14px;background:#F8F8EE;border:3px solid #111;box-shadow:5px 5px 0 #111;position:relative;cursor:pointer;scroll-margin-top:110px}
+.dump-card:target{outline:4px solid #C8102E}
+.dump-type{position:absolute;top:8px;left:8px;z-index:2;background:#C8102E;color:#fff;font-family:Anton,Impact,sans-serif;font-size:.75rem;letter-spacing:.06em;padding:3px 7px}
+.dump-media img,.dump-media video{display:block;width:100%;height:auto;background:#111}
+.dump-cap{margin:8px 10px 2px;font-weight:700;font-size:.92rem;line-height:1.35;color:#111!important}
+.dump-by{margin:0 10px 10px;font-family:'Special Elite',monospace;font-size:.85rem}
+.dump-by a{color:#8E0B1F!important}
+.dump-empty{text-align:center;font-weight:700}
+.dump-credit{text-align:center;font-family:'Special Elite',monospace;margin-top:16px}
+.dump-lightbox{position:fixed;inset:0;background:rgba(17,17,17,.86);z-index:80;display:flex;align-items:center;justify-content:center;padding:16px}
+.dump-lightbox[hidden]{display:none!important}
+.lb-panel{background:#F8F8EE;border:3px solid #111;box-shadow:8px 8px 0 #C8102E;max-width:760px;width:100%;max-height:92vh;overflow:auto;padding:18px;position:relative;color:#111}
+.lb-close{position:absolute;top:6px;right:8px;background:#C8102E;color:#fff;border:2px solid #111;font-size:1.6rem;line-height:1;width:40px;height:40px;cursor:pointer}
+.lb-media img,.lb-media video{display:block;max-width:100%;max-height:68vh;margin:0 auto;background:#111}
+.lb-cap{font-weight:800;margin:12px 0 4px}
+.lb-by a{color:#8E0B1F!important;font-family:'Special Elite',monospace}
+.dump .dump-cap,.dump-lightbox .lb-cap{color:#111!important}
+.dump .dump-by,.dump .dump-by a,.dump-lightbox .lb-by,.dump-lightbox .lb-by a{color:#8E0B1F!important}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -90,7 +149,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <a class="logo" href="index.html"><img alt="Conspiraparty.com – Top Secret Party Kit" height="70" src="assets/img/logo.png" width="220"/></a>
 <button aria-controls="nav" aria-expanded="false" class="menu-btn">Menu</button>
 </div>
-<nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li><a href="index.html#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html" aria-current="page">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav>
+<nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li class="nav-memes"><a href="memes.html" aria-current="page">Memes <span class="nav-new">NEW</span></a></li><li><a href="index.html#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html" aria-current="page">Meme Dump</a></li><li><a href="meme-maker.html">Meme Maker</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav>
 </header>
 <main id="main">
 <section class="hero">
@@ -98,8 +157,75 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <div class="center">
 <span class="stamp" style="display:inline-block;color:#fff;border-color:rgba(255,255,255,.55);background:rgba(215,25,31,.2)">Leaked</span>
 <h1>CONSPIRACY <span class="r">MEMES</span></h1>
-<p class="sub">New engraving memes you can download, plus a maker that never uploads your text.</p><div class="share-box page-share" data-share-image="https://conspiraparty.com/assets/art/spot/meme-bigfoot-caught-card-800.webp" data-share-text="CONSPIRACY MEMES — via conspiraparty.com" data-share-url="https://conspiraparty.com/memes.html"><button class="btn sm share-native" data-share type="button">Share this</button><div class="share-links" hidden><a class="btn sm" href="https://x.com/intent/post?text=CONSPIRACY%20MEMES%20%E2%80%94%20via%20conspiraparty.com&amp;url=https%3A%2F%2Fconspiraparty.com%2Fmemes.html" rel="noopener noreferrer" target="_blank">X</a><a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fconspiraparty.com%2Fmemes.html" rel="noopener noreferrer" target="_blank">Facebook</a><a class="btn sm" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fconspiraparty.com%2Fmemes.html&amp;description=CONSPIRACY%20MEMES%20%E2%80%94%20via%20conspiraparty.com&amp;media=https%3A%2F%2Fconspiraparty.com%2Fassets%2Fart%2Fspot%2Fmeme-bigfoot-caught-card-800.webp" rel="noopener noreferrer" target="_blank">Pinterest</a><button class="btn sm share-copy" data-copy type="button">Copy link</button></div></div>
+<p class="sub">Every meme. No order. Real memes from X, shuffled fresh every visit, plus engraving memes you can download.</p><p class="center"><a class="btn" href="#meme-dump">Jump to the dump</a> <a class="btn sm" href="meme-maker.html">Make your own meme</a></p><div class="share-box page-share" data-share-image="https://conspiraparty.com/assets/art/spot/meme-bigfoot-caught-card-800.webp" data-share-text="CONSPIRACY MEMES — via conspiraparty.com" data-share-url="https://conspiraparty.com/memes.html"><button class="btn sm share-native" data-share type="button">Share this</button><div class="share-links" hidden><a class="btn sm" href="https://x.com/intent/post?text=CONSPIRACY%20MEMES%20%E2%80%94%20via%20conspiraparty.com&amp;url=https%3A%2F%2Fconspiraparty.com%2Fmemes.html" rel="noopener noreferrer" target="_blank">X</a><a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fconspiraparty.com%2Fmemes.html" rel="noopener noreferrer" target="_blank">Facebook</a><a class="btn sm" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fconspiraparty.com%2Fmemes.html&amp;description=CONSPIRACY%20MEMES%20%E2%80%94%20via%20conspiraparty.com&amp;media=https%3A%2F%2Fconspiraparty.com%2Fassets%2Fart%2Fspot%2Fmeme-bigfoot-caught-card-800.webp" rel="noopener noreferrer" target="_blank">Pinterest</a><button class="btn sm share-copy" data-copy type="button">Copy link</button></div></div>
 </div>
+<section class="dump" id="meme-dump"><div class="wrap">
+<p class="dump-kicker">The Meme Dump · shuffled every visit</p>
+<h2>EVERY MEME. <span class="r">NO ORDER.</span></h2>
+<p class="dump-dek">Real meme images, GIFs and clips from X, shuffled fresh every time you visit. Filter by topic or type, search the words in each meme, then share the exact arrangement you landed on.</p>
+<div class="dump-tools">
+<label class="skip" for="dumpSearch">Search memes</label>
+<input id="dumpSearch" type="search" placeholder="Search a word, a handle, or text in a meme…" autocomplete="off">
+<div class="dump-chips" role="group" aria-label="Filter by topic">
+<button type="button" data-topic="all" aria-pressed="true">All topics</button>
+<button type="button" data-topic="q" aria-pressed="false">Q and anons</button>
+<button type="button" data-topic="conspiracy" aria-pressed="false">Conspiracy</button>
+<button type="button" data-topic="ufos" aria-pressed="false">UFOs</button>
+<button type="button" data-topic="cryptids" aria-pressed="false">Cryptids</button>
+<button type="button" data-topic="weird" aria-pressed="false">Weird</button>
+</div>
+<div class="dump-chips" role="group" aria-label="Filter by type">
+<button type="button" data-type="all" aria-pressed="true">All types</button>
+<button type="button" data-type="meme" aria-pressed="false">Meme</button>
+<button type="button" data-type="gif" aria-pressed="false">GIF</button>
+<button type="button" data-type="clip" aria-pressed="false">Clip</button>
+</div>
+<div class="dump-actions">
+<button class="btn sm" id="dumpShuffle" type="button">Shuffle again</button>
+<button class="btn sm" id="dumpCopyArrangement" type="button">Share this arrangement</button>
+<a class="btn sm" href="meme-maker.html">Make your own meme</a>
+<span class="dump-seed">seed <code id="dumpSeed">—</code></span>
+</div>
+<div class="share-box" id="dumpShareArrangement" data-share-url="https://conspiraparty.com/memes.html?ref=share" data-share-text="My arrangement of the Conspiraparty Meme Dump">
+<button class="btn sm share-native" data-share type="button">Share this</button>
+<div class="share-links" hidden>
+<a class="btn sm" href="https://x.com/intent/post?text=My%20arrangement%20of%20the%20Conspiraparty%20Meme%20Dump&amp;url=https%3A%2F%2Fconspiraparty.com%2Fmemes.html%3Fref%3Dshare" rel="noopener noreferrer" target="_blank">X</a>
+<a class="btn sm" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fconspiraparty.com%2Fmemes.html%3Fref%3Dshare" rel="noopener noreferrer" target="_blank">Facebook</a>
+<a class="btn sm" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fconspiraparty.com%2Fmemes.html%3Fref%3Dshare&amp;description=My%20arrangement%20of%20the%20Conspiraparty%20Meme%20Dump" rel="noopener noreferrer" target="_blank">Pinterest</a>
+<button class="btn sm share-copy" data-copy type="button">Copy link</button>
+</div></div>
+<p class="dump-count" id="dumpCount">42 in the dump</p>
+</div>
+<div class="dump-grid" id="dumpGrid">
+<article class="dump-card" id="m-2137644316910641633"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HapwLWsWQAAmYV0.jpg?name=small" alt="Panicans vs Anons: Why we bombing Cuba / Military op" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Panicans vs Anons: Why we bombing Cuba / Military op</p><p class="dump-by"><a href="https://x.com/truestormyjoe/status/2137644316910641633" target="_blank" rel="noopener">@truestormyjoe on X</a></p></article>
+<article class="dump-card" id="m-2130930204747149755"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HZKN4-Ja4AAmwzX.jpg?name=small" alt="Charlie Brown and Snoopy open a Christmas present labeled Trump Accounts" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Charlie Brown and Snoopy open a Christmas present labeled Trump Accounts</p><p class="dump-by"><a href="https://x.com/7thDean/status/2130930204747149755" target="_blank" rel="noopener">@7thDean on X</a></p></article>
+<article class="dump-card" id="m-2010133593717387767"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/G-Vrt6XbsAA6Y-k.png?name=small" alt="Hold the line meme with an umbrella" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Hold the line meme with an umbrella</p><p class="dump-by"><a href="https://x.com/7thDean/status/2010133593717387767" target="_blank" rel="noopener">@7thDean on X</a></p></article>
+<article class="dump-card" id="m-2062065173079216420"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HJ3kiOcbkAAyEI0.jpg?name=small" alt="Trump 007 meme" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Trump 007 meme</p><p class="dump-by"><a href="https://x.com/7thDean/status/2062065173079216420" target="_blank" rel="noopener">@7thDean on X</a></p></article>
+<article class="dump-card" id="m-2061596837610766815"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HJxAqijaMAAPSwP.jpg?name=small" alt="Locked in meme" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Locked in meme</p><p class="dump-by"><a href="https://x.com/7thDean/status/2061596837610766815" target="_blank" rel="noopener">@7thDean on X</a></p></article>
+<article class="dump-card" id="m-2049695246951293066"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HHH69d4W8AAJ7xS.jpg?name=small" alt="Trump hitting Q phrases and Q memes. Probably a coincidence" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Trump hitting Q phrases and Q memes. Probably a coincidence</p><p class="dump-by"><a href="https://x.com/truestormyjoe/status/2049695246951293066" target="_blank" rel="noopener">@truestormyjoe on X</a></p></article>
+<article class="dump-card" id="m-2127646647178207232"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HYbpQo_aYAAJeTx.png?name=small" alt="Nothing can stop what is coming: violin in a lightning storm" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Nothing can stop what is coming: violin in a lightning storm</p><p class="dump-by"><a href="https://x.com/7thDean/status/2127646647178207232" target="_blank" rel="noopener">@7thDean on X</a></p></article>
+<article class="dump-card" id="m-1965794832905031814"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/G0fn-uZXMAAp-fc.jpg?name=small" alt="The best is yet to come. Nothing can stop what is coming. Trust the plan" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">The best is yet to come. Nothing can stop what is coming. Trust the plan</p><p class="dump-by"><a href="https://x.com/Florenpatriotaq/status/1965794832905031814" target="_blank" rel="noopener">@Florenpatriotaq on X</a></p></article>
+<article class="dump-card" id="m-2134680648522633683"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HZ_ovKRWkAAa28A.jpg?name=small" alt="I see Q people" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">I see Q people</p><p class="dump-by"><a href="https://x.com/Sl33p3rR34p3r/status/2134680648522633683" target="_blank" rel="noopener">@Sl33p3rR34p3r on X</a></p></article>
+<article class="dump-card" id="m-2076673300831604982"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HNHNiwNb0AA6IXh.png?name=small" alt="Patriots in control meme with helicopters" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Patriots in control meme with helicopters</p><p class="dump-by"><a href="https://x.com/7thDean/status/2076673300831604982" target="_blank" rel="noopener">@7thDean on X</a></p></article>
+<article class="dump-card" id="m-2106130279249363016"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HTp6U7FawAAX5UQ.jpg?name=small" alt="GOAT: Greatest of All Time" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">GOAT: Greatest of All Time</p><p class="dump-by"><a href="https://x.com/juliecasey199/status/2106130279249363016" target="_blank" rel="noopener">@juliecasey199 on X</a></p></article>
+<article class="dump-card" id="m-2075657692673359890"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HM40OY2aAAAq0Xa.png?name=small" alt="Hold the line soldier meme" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Hold the line soldier meme</p><p class="dump-by"><a href="https://x.com/7thDean/status/2075657692673359890" target="_blank" rel="noopener">@7thDean on X</a></p></article>
+<article class="dump-card" id="m-2137951551662485798"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HauHh7JW8AAxsUX.jpg?name=small" alt="Patriots in control" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Patriots in control</p><p class="dump-by"><a href="https://x.com/Angie1776q/status/2137951551662485798" target="_blank" rel="noopener">@Angie1776q on X</a></p></article>
+<article class="dump-card" id="m-2137646085770477693"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HapxxxkWcAAnpQr.jpg?name=small" alt="Q operation style, WWG1WGA" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Q operation style, WWG1WGA</p><p class="dump-by"><a href="https://x.com/DutchForce17/status/2137646085770477693" target="_blank" rel="noopener">@DutchForce17 on X</a></p></article>
+<article class="dump-card" id="m-2066238628343541840"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HKzAw4NbIAA9T25.jpg?name=small" alt="A request of Mothman with any meme. Super salad" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">A request of Mothman with any meme. Super salad</p><p class="dump-by"><a href="https://x.com/coughdrops/status/2066238628343541840" target="_blank" rel="noopener">@coughdrops on X</a></p></article>
+<article class="dump-card" id="m-1957586525736108199"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/Gyq-kkaW0AYBZtO.jpg?name=small" alt="Silly red string meme" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Silly red string meme</p><p class="dump-by"><a href="https://x.com/BearsFunky/status/1957586525736108199" target="_blank" rel="noopener">@BearsFunky on X</a></p></article>
+<article class="dump-card" id="m-1924854138841551352"><span class="dump-type">GIF</span><div class="dump-media"><img src="https://pbs.twimg.com/tweet_video_thumb/GrZ0opbXAAAdgXv.jpg" alt="Birds Aren&#x27;t Real bird drones chart" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Birds Aren&#x27;t Real bird drones chart</p><p class="dump-by"><a href="https://x.com/birdsarentreal/status/1924854138841551352" target="_blank" rel="noopener">@birdsarentreal on X</a></p></article>
+<article class="dump-card" id="m-1800150331462185131"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/GPtrLyZWsAAdcV9.jpg?name=small" alt="Bird drones of North America field guide" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Bird drones of North America field guide</p><p class="dump-by"><a href="https://x.com/swagt0shi/status/1800150331462185131" target="_blank" rel="noopener">@swagt0shi on X</a></p></article>
+<article class="dump-card" id="m-2080461223326310650"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HN9IYDXWMAELF2T.jpg?name=small" alt="Portal bigfoot meme" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Portal bigfoot meme</p><p class="dump-by"><a href="https://x.com/BestCryptids/status/2080461223326310650" target="_blank" rel="noopener">@BestCryptids on X</a></p></article>
+<article class="dump-card" id="m-1801034707335106687"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/GP6PhSbacAAj-bD.jpg?name=small" alt="Dating as a conspiracy theorist be like" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Dating as a conspiracy theorist be like</p><p class="dump-by"><a href="https://x.com/birdsarentreal/status/1801034707335106687" target="_blank" rel="noopener">@birdsarentreal on X</a></p></article>
+<article class="dump-card" id="m-1638982583169208321"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/Fr7V-VNaEAAS4gx.jpg?name=small" alt="Ancient Aliens meme" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Ancient Aliens meme</p><p class="dump-by"><a href="https://x.com/SavageDipoto/status/1638982583169208321" target="_blank" rel="noopener">@SavageDipoto on X</a></p></article>
+<article class="dump-card" id="m-2131910732296159242"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HZYRgrUaoAAKvh5.jpg?name=small" alt="The most popular conspiracy meme is about Pepe" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">The most popular conspiracy meme is about Pepe</p><p class="dump-by"><a href="https://x.com/NickHintonn/status/2131910732296159242" target="_blank" rel="noopener">@NickHintonn on X</a></p></article>
+<article class="dump-card" id="m-2033581334052941826"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HDi7cl0W0AMTR6i.jpg?name=small" alt="Bird drones and the surveillance state" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Bird drones and the surveillance state</p><p class="dump-by"><a href="https://x.com/birdsarentreal/status/2033581334052941826" target="_blank" rel="noopener">@birdsarentreal on X</a></p></article>
+<article class="dump-card" id="m-2121259105121714180"><span class="dump-type">Meme</span><div class="dump-media"><img src="https://pbs.twimg.com/media/HXA56hGWAAEdDAy.jpg?name=small" alt="Wut me saw. Is suit. Yup, is suit. Bigfoot" loading="lazy" referrerpolicy="no-referrer"></div><p class="dump-cap">Wut me saw. Is suit. Yup, is suit. Bigfoot</p><p class="dump-by"><a href="https://x.com/sasysquatchgirl/status/2121259105121714180" target="_blank" rel="noopener">@sasysquatchgirl on X</a></p></article>
+</div>
+<p class="dump-empty" id="dumpEmpty" hidden>Nothing matches that. Try another word or clear a filter.</p>
+<p class="center" id="dumpMoreWrap"><button class="btn" id="dumpMore" type="button">Load 12 more</button></p>
+<p class="dump-credit">Every meme links to the original post on X, with credit to the person who posted it.</p>
+</div></section>
 <section class="v2-cream" id="meme-lab" style="margin-top:18px"><div class="wrap">
 <h2>Meme Lab</h2>
 <div class="meme-lab">
@@ -270,34 +396,17 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 </p>
 </div>
 </section>
-<section class="x-wall x-wall-cream" id="q-anons-meme-wall"><div class="wrap">
-<h2>Q &amp; ANONS <span class="r">MEME WALL</span></h2>
-<p class="x-intro">Popcorn ready? Here are some of the most-liked Q and anon memes making the rounds on X, from "I see Q people" to "Hold the line." Pull up a chair, anon.</p>
-<p class="x-credit">Every meme is shown straight from X, with credit and a link to the original poster.</p>
-<div class="x-meme-grid" data-x-grid>
-<div class="x-meme-item" data-url="https://x.com/truestormyjoe/status/2137644316910641633"><a class="x-meme-fallback" href="https://x.com/truestormyjoe/status/2137644316910641633" target="_blank" rel="noopener">View this post by @truestormyjoe on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2130930204747149755"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2130930204747149755" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2112040737974165794"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2112040737974165794" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2010133593717387767"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2010133593717387767" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2062065173079216420"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2062065173079216420" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2022520181944389886"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2022520181944389886" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2061596837610766815"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2061596837610766815" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/truestormyjoe/status/2049695246951293066"><a class="x-meme-fallback" href="https://x.com/truestormyjoe/status/2049695246951293066" target="_blank" rel="noopener">View this post by @truestormyjoe on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2127646647178207232"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2127646647178207232" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2071629581749219824"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2071629581749219824" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Florenpatriotaq/status/1965794832905031814"><a class="x-meme-fallback" href="https://x.com/Florenpatriotaq/status/1965794832905031814" target="_blank" rel="noopener">View this post by @Florenpatriotaq on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Sl33p3rR34p3r/status/2134680648522633683"><a class="x-meme-fallback" href="https://x.com/Sl33p3rR34p3r/status/2134680648522633683" target="_blank" rel="noopener">View this post by @Sl33p3rR34p3r on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2069126411898785828"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2069126411898785828" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/DoornPetravan/status/2022013367905611955"><a class="x-meme-fallback" href="https://x.com/DoornPetravan/status/2022013367905611955" target="_blank" rel="noopener">View this post by @DoornPetravan on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/TheRipCord/status/2069417456049758441"><a class="x-meme-fallback" href="https://x.com/TheRipCord/status/2069417456049758441" target="_blank" rel="noopener">View this post by @TheRipCord on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2076673300831604982"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2076673300831604982" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/juliecasey199/status/2106130279249363016"><a class="x-meme-fallback" href="https://x.com/juliecasey199/status/2106130279249363016" target="_blank" rel="noopener">View this post by @juliecasey199 on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2075657692673359890"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2075657692673359890" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/7thDean/status/2079639715138150654"><a class="x-meme-fallback" href="https://x.com/7thDean/status/2079639715138150654" target="_blank" rel="noopener">View this post by @7thDean on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/PaulGoldEagle/status/2030837273760256276"><a class="x-meme-fallback" href="https://x.com/PaulGoldEagle/status/2030837273760256276" target="_blank" rel="noopener">View this post by @PaulGoldEagle on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Angie1776q/status/2137951551662485798"><a class="x-meme-fallback" href="https://x.com/Angie1776q/status/2137951551662485798" target="_blank" rel="noopener">View this post by @Angie1776q on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/DutchForce17/status/2137646085770477693"><a class="x-meme-fallback" href="https://x.com/DutchForce17/status/2137646085770477693" target="_blank" rel="noopener">View this post by @DutchForce17 on X</a></div>
+
+<div class="dump-lightbox" id="dumpLightbox" hidden role="dialog" aria-modal="true" aria-label="Meme">
+<div class="lb-panel">
+<button class="lb-close" type="button" aria-label="Close">×</button>
+<div class="lb-media"></div>
+<p class="lb-cap"></p>
+<p class="lb-by"></p>
+<div class="lb-share"></div>
 </div>
+</div>
+
 <div class="whos-q-promo" style="display:flex;flex-wrap:wrap;align-items:center;gap:20px;background:#F3ECDD;color:#111;border:2px solid #111;border-top:6px solid #C8102E;border-radius:8px;padding:22px;margin:24px auto;max-width:860px;text-align:left;box-sizing:border-box">
 <div style="flex:1 1 260px;min-width:0">
 <p style="font-family:'Special Elite',monospace;color:#111!important;font-weight:700;margin:0 0 8px;text-shadow:none">New printable party game</p>
@@ -306,39 +415,6 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 </div>
 <div style="flex:0 1 auto"><a href="/whos-q-party-game.html" style="display:inline-block;background:#C8102E;color:#fff!important;font-family:Inter,system-ui,sans-serif;font-size:1.05rem;font-weight:800;padding:14px 20px;border-radius:6px;text-decoration:none!important;text-shadow:none">See Who's Q? · $9.99</a></div>
 </div>
-<p class="x-submit">Got a better one? <a href="meme-wall.html">Submit it</a></p>
-</div></section>
-<section class="x-wall x-wall-paper" id="trending-x-memes"><div class="wrap">
-<h2>TRENDING ON X: <span class="r">WEIRD &amp; CONSPIRACY MEMES</span></h2>
-<p class="x-intro">Mothman, Bigfoot, birds that may or may not be drones, and the guy with the red string board. The weird side of X, collected for your scrolling pleasure.</p>
-<p class="x-credit">Shown with X's official embed, so every meme keeps its original author credit and link.</p>
-<div class="x-meme-grid" data-x-grid>
-<div class="x-meme-item" data-url="https://x.com/coughdrops/status/2066238628343541840"><a class="x-meme-fallback" href="https://x.com/coughdrops/status/2066238628343541840" target="_blank" rel="noopener">View this post by @coughdrops on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/BearsFunky/status/1957586525736108199"><a class="x-meme-fallback" href="https://x.com/BearsFunky/status/1957586525736108199" target="_blank" rel="noopener">View this post by @BearsFunky on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/birdsarentreal/status/1924854138841551352"><a class="x-meme-fallback" href="https://x.com/birdsarentreal/status/1924854138841551352" target="_blank" rel="noopener">View this post by @birdsarentreal on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/swagt0shi/status/1800150331462185131"><a class="x-meme-fallback" href="https://x.com/swagt0shi/status/1800150331462185131" target="_blank" rel="noopener">View this post by @swagt0shi on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/BestCryptids/status/2080461223326310650"><a class="x-meme-fallback" href="https://x.com/BestCryptids/status/2080461223326310650" target="_blank" rel="noopener">View this post by @BestCryptids on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/birdsarentreal/status/1801034707335106687"><a class="x-meme-fallback" href="https://x.com/birdsarentreal/status/1801034707335106687" target="_blank" rel="noopener">View this post by @birdsarentreal on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/SavageDipoto/status/1638982583169208321"><a class="x-meme-fallback" href="https://x.com/SavageDipoto/status/1638982583169208321" target="_blank" rel="noopener">View this post by @SavageDipoto on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/NickHintonn/status/2131910732296159242"><a class="x-meme-fallback" href="https://x.com/NickHintonn/status/2131910732296159242" target="_blank" rel="noopener">View this post by @NickHintonn on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/birdsarentreal/status/2033581334052941826"><a class="x-meme-fallback" href="https://x.com/birdsarentreal/status/2033581334052941826" target="_blank" rel="noopener">View this post by @birdsarentreal on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/sasysquatchgirl/status/2121259105121714180"><a class="x-meme-fallback" href="https://x.com/sasysquatchgirl/status/2121259105121714180" target="_blank" rel="noopener">View this post by @sasysquatchgirl on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/ParanormalLink_/status/2134804381279432977"><a class="x-meme-fallback" href="https://x.com/ParanormalLink_/status/2134804381279432977" target="_blank" rel="noopener">View this post by @ParanormalLink_ on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/delachimes/status/2098703401370477027"><a class="x-meme-fallback" href="https://x.com/delachimes/status/2098703401370477027" target="_blank" rel="noopener">View this post by @delachimes on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/ZPEdisclosure/status/2034412669386522899"><a class="x-meme-fallback" href="https://x.com/ZPEdisclosure/status/2034412669386522899" target="_blank" rel="noopener">View this post by @ZPEdisclosure on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/thisischristina/status/1915184060780994737"><a class="x-meme-fallback" href="https://x.com/thisischristina/status/1915184060780994737" target="_blank" rel="noopener">View this post by @thisischristina on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Bugimus/status/2057792573637283855"><a class="x-meme-fallback" href="https://x.com/Bugimus/status/2057792573637283855" target="_blank" rel="noopener">View this post by @Bugimus on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Bugimus/status/2032459558095045076"><a class="x-meme-fallback" href="https://x.com/Bugimus/status/2032459558095045076" target="_blank" rel="noopener">View this post by @Bugimus on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Bugimus/status/2073046714345492763"><a class="x-meme-fallback" href="https://x.com/Bugimus/status/2073046714345492763" target="_blank" rel="noopener">View this post by @Bugimus on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Bugimus/status/2070498995294855180"><a class="x-meme-fallback" href="https://x.com/Bugimus/status/2070498995294855180" target="_blank" rel="noopener">View this post by @Bugimus on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Bugimus/status/2052715277927018719"><a class="x-meme-fallback" href="https://x.com/Bugimus/status/2052715277927018719" target="_blank" rel="noopener">View this post by @Bugimus on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Bugimus/status/2060363368054333724"><a class="x-meme-fallback" href="https://x.com/Bugimus/status/2060363368054333724" target="_blank" rel="noopener">View this post by @Bugimus on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Bugimus/status/2062894993656975651"><a class="x-meme-fallback" href="https://x.com/Bugimus/status/2062894993656975651" target="_blank" rel="noopener">View this post by @Bugimus on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/FlatEarthMemes/status/1049347107038134273"><a class="x-meme-fallback" href="https://x.com/FlatEarthMemes/status/1049347107038134273" target="_blank" rel="noopener">View this post by @FlatEarthMemes on X</a></div>
-<div class="x-meme-item" data-url="https://x.com/Bugimus/status/2136529363697066156"><a class="x-meme-fallback" href="https://x.com/Bugimus/status/2136529363697066156" target="_blank" rel="noopener">View this post by @Bugimus on X</a></div>
-</div>
-<p class="x-submit">Got a better one? <a href="meme-wall.html">Submit it</a></p>
-</div></section>
 <section class="black">
 <div class="wrap center">
 <h2>More free drops</h2>
@@ -389,53 +465,6 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 
 <script defer="" src="assets/site.js"></script><script defer src="assets/share.js"></script>
 <script data-goatcounter="https://conspiraparty.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script id="x-meme-wall-js">
-(function(){
-  var items=[].slice.call(document.querySelectorAll('.x-meme-item[data-url]'));
-  if(!items.length) return;
-  var widgetsRequested=false, queue=[], timer=null;
-  function flush(){
-    if(!(window.twttr && window.twttr.widgets && window.twttr.widgets.createTweet)) return;
-    if(timer){ clearInterval(timer); timer=null; }
-    var batch=queue.splice(0, queue.length);
-    batch.forEach(function(it){
-      var id=(it.getAttribute('data-url').match(/status\/(\d+)/)||[])[1];
-      if(!id) return;
-      window.twttr.widgets.createTweet(id, it, {theme:'light', dnt:true, conversation:'none', align:'center'}).then(function(el){
-        if(el){ var fb=it.querySelector('.x-meme-fallback'); if(fb && it.querySelector('iframe')) fb.remove(); }
-        else { it.classList.add('x-meme-unavailable'); }
-      }).catch(function(){});
-    });
-  }
-  function requestWidgets(){
-    if(!widgetsRequested){
-      widgetsRequested=true;
-      var s=document.createElement('script');
-      s.src='https://platform.twitter.com/widgets.js';
-      s.async=true; s.charset='utf-8';
-      document.body.appendChild(s);
-      timer=setInterval(flush, 200);
-      setTimeout(function(){ if(timer){ clearInterval(timer); timer=null; } }, 30000);
-    }
-    flush();
-  }
-  function activate(it){
-    if(it.getAttribute('data-x-queued')) return;
-    it.setAttribute('data-x-queued','1');
-    queue.push(it);
-    requestWidgets();
-  }
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){ activate(e.target); io.unobserve(e.target); }
-      });
-    }, {rootMargin:'600px 0px'});
-    items.forEach(function(it){ io.observe(it); });
-  } else {
-    items.forEach(activate);
-  }
-})();
-</script>
+<script defer src="assets/meme-dump.js"></script>
 </body>
 </html>
