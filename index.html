@@ -140,6 +140,8 @@ html body.theme-dark-dossier main section#etsy-proof-strip .eps-more a{font-fami
 <main id="main">
 
 <div class="nye-hero-callout" id="nye-hero-callout" hidden><a class="nye-hero-callout-link" href="https://www.etsy.com/listing/4502272966?ref=site" rel="noopener sponsored" target="_blank">Hosting New Year's Eve? Print the whole party in 10 minutes <span class="nye-hero-price">&mdash; $12.99</span></a></div>
+<!-- Temporary January hero callout (Jan 1-31, 2027 MT, auto-expires Feb 1, 2027 MT; shown by the date script below) -->
+<div class="nye-hero-callout" id="jan-hero-callout" hidden><a class="nye-hero-callout-link" href="https://ko-fi.com/s/9e01724bfc?ref=site" rel="noopener sponsored" target="_blank">January's cure: a PowerPoint Night. 3 ready-made decks <span class="nye-hero-price">&mdash; $9.99</span></a></div>
 <section class="v2-hero" id="kit">
 <picture class="v2-hero-frame">
 <source media="(max-width: 800px)" srcset="assets/art/hero/hero-cork-a-mobile-1080x1350.webp" type="image/webp">
@@ -302,6 +304,8 @@ html body.theme-dark-dossier main section#etsy-proof-strip .eps-more a{font-fami
 (function(){var bar=document.getElementById("nye-promo");if(!bar)return;try{
 var p={};new Intl.DateTimeFormat("en-US",{timeZone:"America/Denver",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
 var day=p.year+"-"+p.month+"-"+p.day;var preview=/[?&]nye-preview=1/.test(location.search);
-if(preview||(day>="2026-12-28"&&day<="2026-12-31")){var hc=document.getElementById("nye-hero-callout");if(hc)hc.hidden=false;bar.hidden=false;var dup=document.getElementById("nye-season-dup");if(dup)dup.hidden=true;}}catch(e){}})();
+if(preview||(day>="2026-12-28"&&day<="2026-12-31")){var hc=document.getElementById("nye-hero-callout");if(hc)hc.hidden=false;bar.hidden=false;var dup=document.getElementById("nye-season-dup");if(dup)dup.hidden=true;}
+/* January PowerPoint Night 3-Pack hero callout: show Jan 1-31, 2027 MT only. */
+var jc=document.getElementById("jan-hero-callout");if(jc&&day>="2027-01-01"&&day<="2027-01-31")jc.hidden=false;}catch(e){}})();
 </script>
 </body></html>
