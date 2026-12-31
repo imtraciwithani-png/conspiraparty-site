@@ -43,8 +43,8 @@ FONT_PATH = ROOT / "assets" / "fonts" / "Anton-Regular.ttf"
 MAX_ITEMS = 24
 USER_AGENT = "ConspirapartyWeirdNews/1.0 (+https://conspiraparty.com; daily aggregator)"
 
-KIT_URL = "https://www.etsy.com/listing/4502272966"
-PPT_URL = "https://www.etsy.com/listing/4604436132/conspiracy-powerpoint-night-party-kit"
+KIT_URL = "https://www.etsy.com/listing/4652267519"
+PPT_URL = "https://www.etsy.com/listing/4652268191"
 WEB3_KEY = "a2adf9e4-98f3-48cf-ab94-208e1705280b"
 
 FEEDS = [

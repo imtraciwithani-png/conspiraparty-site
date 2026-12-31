@@ -1,7 +1,7 @@
 /* =============================================================================
    ETSY LISTING URLS — single edit spot for new-etsy-items packs
    Used by index.html Shop the Kits (data-etsy-pending) when packs are pending.
-   Thanksgiving cards: https://www.etsy.com/listing/4605936572/conspiracy-thanksgiving-table-cards
+   Thanksgiving cards: https://www.etsy.com/listing/4652283498
    Road trip packs removed from site (listings deactivated on Etsy).
    ============================================================================= */
 window.ETSY_PENDING_URLS = {};

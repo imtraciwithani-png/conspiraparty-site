@@ -151,11 +151,11 @@ quiz_js = r'''
 <script>
 (function(){
   var R = {
-    foil: {t:'The Tin Foil Couture Agent', d:'You dress for the job you want: antenna included. Every party needs a lookout.', u:'https://ko-fi.com/s/e35cf6ce46', e:'https://www.etsy.com/listing/4502272966', p:'Conspiraparty Party Kit', i:'assets/img/party-kit-hero.webp'},
+    foil: {t:'The Tin Foil Couture Agent', d:'You dress for the job you want: antenna included. Every party needs a lookout.', u:'https://ko-fi.com/s/e35cf6ce46', e:'https://www.etsy.com/listing/4652267519', p:'Conspiraparty Party Kit', i:'assets/img/party-kit-hero.webp'},
     alien: {t:'The Friendly Abductee', d:'You waved at the lights. They waved back. Probably. You keep snacks for the mothership.', u:'https://ko-fi.com/s/af602f09e4', e:'https://www.etsy.com/listing/4601156509', p:'The Truth Is Out There alien kit', i:'assets/img/alien-kit.jpg'},
-    leak: {t:'The Cheerful Leaker', d:'Secrets last about 12 seconds around you. Group chats fear your screenshots.', u:'https://ko-fi.com/s/48c4007b56', e:'https://www.etsy.com/listing/4600479706', p:'Who Leaked the Files? party game', i:'assets/img/wltf-01-kit-cover.webp'},
-    bigfoot: {t:'The Trail-Cam Romantic', d:'You believe in blurry things and clean hiking boots. Forests whisper; you take notes.', u:'https://www.etsy.com/listing/4605278398', p:'Junior Cryptid Scout Birthday kit', i:'assets/img/cryptid-scout-kit.webp'},
-    slide: {t:'The PowerPoint Prophet', d:'Your theories come with transitions. Red string optional. Laser pointer mandatory.', u:'https://ko-fi.com/s/0c00270052', e:'https://www.etsy.com/listing/4604436132/conspiracy-powerpoint-night-party-kit', p:'Conspiracy PowerPoint Night kit', i:'assets/img/ppt-night-hero.jpg'},
+    leak: {t:'The Cheerful Leaker', d:'Secrets last about 12 seconds around you. Group chats fear your screenshots.', u:'https://ko-fi.com/s/48c4007b56', e:'https://www.etsy.com/listing/4652264278', p:'Who Leaked the Files? party game', i:'assets/img/wltf-01-kit-cover.webp'},
+    bigfoot: {t:'The Trail-Cam Romantic', d:'You believe in blurry things and clean hiking boots. Forests whisper; you take notes.', u:'https://www.etsy.com/listing/4652279236', p:'Junior Cryptid Scout Birthday kit', i:'assets/img/cryptid-scout-kit.webp'},
+    slide: {t:'The PowerPoint Prophet', d:'Your theories come with transitions. Red string optional. Laser pointer mandatory.', u:'https://ko-fi.com/s/0c00270052', e:'https://www.etsy.com/listing/4652268191', p:'Conspiracy PowerPoint Night kit', i:'assets/img/ppt-night-hero.jpg'},
     tour: {t:'The Fake-Band Merch Dealer', d:'You collect tees from bands that never existed. The tour was totally real.', u:'shirts.html', p:'Totally Real Tour shirts', i:'assets/img/tour-merch/chemtrail-cowboys.webp'}
   };
   var f=document.getElementById('quiz'), box=document.getElementById('result');
@@ -509,13 +509,13 @@ pin_list = ''.join(
 )
 
 PACKS = [
-  ('West Field Guide Pack', 'https://www.etsy.com/listing/4605965482', '$4.99'),
-  ('Southwest Field Guide Pack', 'https://www.etsy.com/listing/4605947387', '$4.99'),
-  ('Midwest Field Guide Pack', 'https://www.etsy.com/listing/4605967044', '$4.99'),
-  ('South Field Guide Pack', 'https://www.etsy.com/listing/4605948633', '$4.99'),
-  ('Northeast Field Guide Pack', 'https://www.etsy.com/listing/4605968178', '$4.99'),
-  ('Northern Frontier Pack', 'https://www.etsy.com/listing/4605951249', '$4.99'),
-  ('50 States Field Guides', 'https://www.etsy.com/listing/4605950457', '$12.99'),
+  ('West Field Guide Pack', 'https://www.etsy.com/listing/4652283168', '$4.99'),
+  ('Southwest Field Guide Pack', 'https://www.etsy.com/listing/4652287741', '$4.99'),
+  ('Midwest Field Guide Pack', 'https://www.etsy.com/listing/4652282192', '$4.99'),
+  ('South Field Guide Pack', 'https://www.etsy.com/listing/4652287175', '$4.99'),
+  ('Northeast Field Guide Pack', 'https://www.etsy.com/listing/4652281398', '$4.99'),
+  ('Northern Frontier Pack', 'https://www.etsy.com/listing/4652280710', '$4.99'),
+  ('50 States Field Guides', 'https://www.etsy.com/listing/4652280338', '$12.99'),
 ]
 pack_cards = ''.join(
   f'<article class="card"><h3>{esc(n)}</h3><p class="price">{esc(price)}</p><a class="btn sm" href="{esc(u)}" target="_blank" rel="noopener sponsored">Get on Etsy</a></article>'
@@ -598,7 +598,7 @@ join_body = f'''
 <a class="btn alt" href="conspiraparty-ppt-night.html">PowerPoint Night</a>
 <a class="btn alt" href="bonus-mission.html">Who Leaked the Files?</a>
 </div>
-<p class="buy-note">PowerPoint Night is $9.99 and includes the invitation. <a href="https://www.etsy.com/listing/4612273604/conspiracy-powerpoint-night-invitation" target="_blank" rel="noopener sponsored">Invite only is $3.99</a>. Who Leaked the Files? is $7.99.</p>
+<p class="buy-note">PowerPoint Night is $9.99 and includes the invitation. <a href="https://www.etsy.com/listing/4652263584" target="_blank" rel="noopener sponsored">Invite only is $3.99</a>. Who Leaked the Files? is $7.99.</p>
 </div></section>
 '''
 # join page already has signup in template; skip duplicate by using empty signup override — simplest: custom page write

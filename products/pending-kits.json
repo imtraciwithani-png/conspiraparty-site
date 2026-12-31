@@ -6,8 +6,8 @@
       "title": "Conspiracy Thanksgiving Table Cards",
       "price": "$6.99",
       "status": "live",
-      "etsy_listing_id": "4605936572",
-      "url": "https://www.etsy.com/listing/4605936572/conspiracy-thanksgiving-table-cards",
+      "etsy_listing_id": "4652283498",
+      "url": "https://www.etsy.com/listing/4652283498",
       "image": "assets/img/thanksgiving-table-cards-kit.webp",
       "blurb": "24 conversation cards, 12 place cards and Turkey Truth Bingo. Family-safe / Kid-Friendly.",
       "rank_hint": "seasonal_thanksgiving_family",
@@ -18,8 +18,8 @@
       "title": "Classified Christmas Bingo & White Elephant",
       "price": "$9.99",
       "status": "live",
-      "etsy_listing_id": "4605277558",
-      "url": "https://www.etsy.com/listing/4605277558",
+      "etsy_listing_id": "4652283904",
+      "url": "https://www.etsy.com/listing/4652283904",
       "image": "assets/img/christmas-bingo-kit.webp",
       "blurb": "30 unique bingo cards, a gift-swap game and steal cards for holiday parties.",
       "rank_hint": "seasonal_holiday"
@@ -29,8 +29,8 @@
       "title": "Junior Cryptid Scout Birthday",
       "price": "$11.99",
       "status": "live",
-      "etsy_listing_id": "4605278398",
-      "url": "https://www.etsy.com/listing/4605278398",
+      "etsy_listing_id": "4652279236",
+      "url": "https://www.etsy.com/listing/4652279236",
       "image": "assets/img/cryptid-scout-kit.webp",
       "blurb": "Kid-friendly scavenger hunt, badges, certificates and a banner for ages 5–12.",
       "rank_hint": "evergreen_kids"
@@ -40,8 +40,8 @@
       "title": "Classified Christmas Cards & Gift Tags",
       "price": "$6.99",
       "status": "live",
-      "etsy_listing_id": "4605259817",
-      "url": "https://www.etsy.com/listing/4605259817",
+      "etsy_listing_id": "4652284324",
+      "url": "https://www.etsy.com/listing/4652284324",
       "image": "assets/img/christmas-cards-kit.webp",
       "blurb": "6 funny printable holiday cards and 24 punny gift tags.",
       "rank_hint": "seasonal_impulse"
@@ -54,37 +54,37 @@
       "why": "holiday_seasonal"
     },
     {
-      "id": "4605277558",
+      "id": "4652283904",
       "title": "Classified Christmas Bingo & White Elephant",
       "why": "holiday_seasonal"
     },
     {
-      "id": "4605259817",
+      "id": "4652284324",
       "title": "Classified Christmas Cards & Gift Tags",
       "why": "seasonal_impulse"
     },
     {
-      "id": "4605244677",
+      "id": "4652269989",
       "title": "Classified Office Party",
       "why": "office_party_season"
     },
     {
-      "id": "4502272966",
+      "id": "4652267519",
       "title": "Conspiraparty Party Kit",
       "why": "flagship"
     },
     {
-      "id": "4605278398",
+      "id": "4652279236",
       "title": "Junior Cryptid Scout Birthday",
       "why": "evergreen_kids"
     },
     {
-      "id": "4604436132",
+      "id": "4652268191",
       "title": "Conspiracy PowerPoint Night",
       "why": "party_game_night"
     },
     {
-      "id": "4600479706",
+      "id": "4652264278",
       "title": "Who Leaked the Files?",
       "why": "mystery_party"
     },

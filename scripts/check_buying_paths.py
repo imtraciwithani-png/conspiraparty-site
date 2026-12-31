@@ -48,9 +48,9 @@ banned = (
 bonus = must_contain(
     "bonus-mission.html",
     "https://ko-fi.com/s/48c4007b56",
-    "https://www.etsy.com/listing/4600479706",
+    "https://www.etsy.com/listing/4652264278",
     "https://ko-fi.com/s/e35cf6ce46",
-    "https://www.etsy.com/listing/4502272966",
+    "https://www.etsy.com/listing/4652267519",
     "The download includes invitations",
     "Buy now – instant download",
     "Also on Etsy",
@@ -61,9 +61,9 @@ must_not("bonus-mission.html", *banned, text=bonus)
 
 ppt = must_contain(
     "conspiraparty-ppt-night.html",
-    "https://www.etsy.com/listing/4612273604/conspiracy-powerpoint-night-invitation",
+    "https://www.etsy.com/listing/4652263584",
     "https://ko-fi.com/s/0c00270052",
-    "https://www.etsy.com/listing/4604436132/conspiracy-powerpoint-night-party-kit",
+    "https://www.etsy.com/listing/4652268191",
     "The full kit is $9.99 and includes the 5×7 invitation",
     "Invite only is $3.99",
     ">Invite only · $3.99</a>",
@@ -90,7 +90,7 @@ index = must_contain(
 must_contain(
     "free-printables.html",
     'id="paid-kits"',
-    "4612273604",
+    "4652263584",
     "index.html#shop",
     "Invite only, $3.99",
     "PowerPoint Night full kit, $9.99",
@@ -100,13 +100,13 @@ must_contain(
 must_not("free-printables.html", *banned)
 must_contain(
     "free-top-secret-party-invitation.html",
-    "4612273604",
+    "4652263584",
     "index.html#shop",
     ">Invite only · $3.99</a>",
     "The full kit is $9.99",
 )
 must_not("free-top-secret-party-invitation.html", *banned)
-must_contain("join-the-agency.html", 'id="paid-kits"', "4612273604", "index.html#shop", "Invite only is $3.99", "$9.99", "$7.99")
+must_contain("join-the-agency.html", 'id="paid-kits"', "4652263584", "index.html#shop", "Invite only is $3.99", "$9.99", "$7.99")
 must_not("join-the-agency.html", *banned)
 must_contain("shop.html", "$9.99", "$3.99", "$7.99", "$12.99", "ko-fi.com/conspiraparty")
 must_not("shop.html", *banned)
@@ -121,7 +121,7 @@ must_contain("field-guides/roswell.html", 'id="paid-kits"', "../index.html#shop"
 must_contain("assets/style.css", ".buy-paths", ".sticky-cta:focus-visible", "min-height:44px")
 must_contain("assets/style.css", "a.kofi-etsy")
 must_contain("scripts/build_field_guides.py", "GUIDE_PAID", "ko-fi.com/conspiraparty")
-must_contain("scripts/build_beginner_hub.py", 'id="paid-kits"', "4612273604")
+must_contain("scripts/build_beginner_hub.py", 'id="paid-kits"', "4652263584")
 must_contain("products/pending-kits.json", "buying_path_evidence", "4612273604")
 
 # Local links on the pages we touched should resolve.

@@ -12,6 +12,7 @@
     '1d46d2f55d':'deck-celebrity-clones',
     '40c34c047d':'nye-kit',
     '4502272966':'flagship-kit',
+    '4652267519':'flagship-kit',
     'e35cf6ce46':'flagship-kit',
     '0c00270052':'powerpoint-party-kit'
   };
