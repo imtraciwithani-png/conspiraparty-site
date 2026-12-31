@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="130" viewBox="0 0 180 130" fill="none"><defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><circle cx="3" cy="3" r="1.6" fill="#8E0B1F"/></pattern></defs>
+<path d="M65 76 42 123h91L116 75z" fill="url(#dots)" opacity=".8"/>
+<path d="M53 60c3-43 72-48 77-2z" fill="#F3ECDD" stroke="#111" stroke-width="4"/>
+<ellipse cx="78" cy="44" rx="9" ry="12" fill="#F8F8EE" stroke="#111" stroke-width="3"/>
+<ellipse cx="103" cy="42" rx="10" ry="13" fill="#F8F8EE" stroke="#111" stroke-width="3"/>
+<circle cx="81" cy="47" r="3.5" fill="#111"/><circle cx="100" cy="43" r="3.5" fill="#111"/>
+<path d="M9 69c2-17 49-23 85-20 47 1 79 9 78 21-3 18-52 27-91 24C39 92 8 82 9 69z" fill="#C8102E" stroke="#111" stroke-width="4"/>
+<path d="M40 78c33 9 83 9 115-7" stroke="#8E0B1F" stroke-width="7" stroke-dasharray="2 5"/>
+<g fill="#F3ECDD" stroke="#111" stroke-width="2"><circle cx="39" cy="69" r="5"/><circle cx="73" cy="73" r="5"/><circle cx="108" cy="72" r="5"/><circle cx="142" cy="67" r="5"/></g></svg>
