@@ -122,7 +122,7 @@ must_contain("assets/style.css", ".buy-paths", ".sticky-cta:focus-visible", "min
 must_contain("assets/style.css", "a.kofi-etsy")
 must_contain("scripts/build_field_guides.py", "GUIDE_PAID", "ko-fi.com/conspiraparty")
 must_contain("scripts/build_beginner_hub.py", 'id="paid-kits"', "4652263584")
-must_contain("products/pending-kits.json", "buying_path_evidence", "4612273604")
+must_contain("products/pending-kits.json", "buying_path_evidence", "4652263584")
 
 # Local links on the pages we touched should resolve.
 pages = [
@@ -162,13 +162,13 @@ must_not("index.html", "LEAKED20", "ko-fi.com/widgets", "kofiwidget")
 must_contain(
     "funny-christmas-party-games.html",
     "https://ko-fi.com/s/c5f9f86f69",
-    "https://www.etsy.com/listing/4601155493",
+    "https://www.etsy.com/listing/4652304498",
     "Buy now – instant download",
 )
 must_contain(
     "alien-gender-reveal-party-ideas.html",
     "https://ko-fi.com/s/af602f09e4",
-    "https://www.etsy.com/listing/4601156509",
+    "https://www.etsy.com/listing/4652309303",
     "Buy now – instant download",
 )
 must_contain(

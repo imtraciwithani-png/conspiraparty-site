@@ -49,7 +49,7 @@
   ],
   "live_kits_on_homepage_ranked": [
     {
-      "id": "4601155493",
+      "id": "4652304498",
       "title": "Santa Is Watching",
       "why": "holiday_seasonal"
     },
@@ -89,19 +89,20 @@
       "why": "mystery_party"
     },
     {
-      "id": "4601156509",
+      "id": "4652309303",
       "title": "The Truth Is Out There",
       "why": "alien_gender_reveal"
     }
   ],
   "buying_path_evidence": {
     "checked": "2026-11-09",
+    "migration_note": "The November 8, 2026 verification covered the original Happy Place Ink listings. On December 30, 2026, the IDs and URLs below were replaced with the corresponding Conspiraparty shop listings. Prices and quantities are those recorded in November; the original record remains in Git history.",
     "live_checkout": "Verified read-only in the shop owner's signed-in Etsy Shop Manager on Nov 8 2026 about 8:27 PM MT. All four listings Active with quantity above 0.",
     "verified_listings": [
-      {"id": "4600479706", "title": "Who Leaked the Files mystery party game", "price": "$7.99", "qty": 999, "url": "https://www.etsy.com/listing/4600479706"},
-      {"id": "4604436132", "title": "Conspiracy PowerPoint Night Party Kit", "price": "$9.99", "qty": 999, "url": "https://www.etsy.com/listing/4604436132/conspiracy-powerpoint-night-party-kit"},
-      {"id": "4612273604", "title": "Conspiracy PowerPoint Night Invitation", "price": "$3.99", "qty": 999, "url": "https://www.etsy.com/listing/4612273604/conspiracy-powerpoint-night-invitation"},
-      {"id": "4502272966", "title": "Conspiracy Theory Party Kit", "price": "$12.99", "qty": 285, "url": "https://www.etsy.com/listing/4502272966"}
+      {"id": "4652264278", "title": "Who Leaked the Files mystery party game", "price": "$7.99", "qty": 999, "url": "https://www.etsy.com/listing/4652264278"},
+      {"id": "4652268191", "title": "Conspiracy PowerPoint Night Party Kit", "price": "$9.99", "qty": 999, "url": "https://www.etsy.com/listing/4652268191"},
+      {"id": "4652263584", "title": "Conspiracy PowerPoint Night Invitation", "price": "$3.99", "qty": 999, "url": "https://www.etsy.com/listing/4652263584"},
+      {"id": "4652267519", "title": "Conspiracy Theory Party Kit", "price": "$12.99", "qty": 285, "url": "https://www.etsy.com/listing/4652267519"}
     ],
     "missing": [],
     "shop_route": "Public https://conspiraparty.com/shop.html returned HTTP 404. No internal href pointed at shop.html. The shop is index.html#shop. shop.html is a pointer only.",

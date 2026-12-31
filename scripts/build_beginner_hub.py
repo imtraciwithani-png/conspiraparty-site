@@ -152,7 +152,7 @@ quiz_js = r'''
 (function(){
   var R = {
     foil: {t:'The Tin Foil Couture Agent', d:'You dress for the job you want: antenna included. Every party needs a lookout.', u:'https://ko-fi.com/s/e35cf6ce46', e:'https://www.etsy.com/listing/4652267519', p:'Conspiraparty Party Kit', i:'assets/img/party-kit-hero.webp'},
-    alien: {t:'The Friendly Abductee', d:'You waved at the lights. They waved back. Probably. You keep snacks for the mothership.', u:'https://ko-fi.com/s/af602f09e4', e:'https://www.etsy.com/listing/4601156509', p:'The Truth Is Out There alien kit', i:'assets/img/alien-kit.jpg'},
+    alien: {t:'The Friendly Abductee', d:'You waved at the lights. They waved back. Probably. You keep snacks for the mothership.', u:'https://ko-fi.com/s/af602f09e4', e:'https://www.etsy.com/listing/4652309303', p:'The Truth Is Out There alien kit', i:'assets/img/alien-kit.jpg'},
     leak: {t:'The Cheerful Leaker', d:'Secrets last about 12 seconds around you. Group chats fear your screenshots.', u:'https://ko-fi.com/s/48c4007b56', e:'https://www.etsy.com/listing/4652264278', p:'Who Leaked the Files? party game', i:'assets/img/wltf-01-kit-cover.webp'},
     bigfoot: {t:'The Trail-Cam Romantic', d:'You believe in blurry things and clean hiking boots. Forests whisper; you take notes.', u:'https://www.etsy.com/listing/4652279236', p:'Junior Cryptid Scout Birthday kit', i:'assets/img/cryptid-scout-kit.webp'},
     slide: {t:'The PowerPoint Prophet', d:'Your theories come with transitions. Red string optional. Laser pointer mandatory.', u:'https://ko-fi.com/s/0c00270052', e:'https://www.etsy.com/listing/4652268191', p:'Conspiracy PowerPoint Night kit', i:'assets/img/ppt-night-hero.jpg'},
