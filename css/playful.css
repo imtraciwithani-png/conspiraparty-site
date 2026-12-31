@@ -804,3 +804,8 @@ html body.cp-playful-extra main#main .plx img.plx-mini-arrow{width:58px!importan
 }
 
 html body.cp-playful-extra main#main .plx-container{display:flow-root;padding-bottom:12px}
+
+/* Keep rotated TikTok thumbnails from widening the mobile homepage. */
+@media(max-width:800px){
+ html body.cp-home main section#tiktoks-feature{overflow-x:clip}
+}
