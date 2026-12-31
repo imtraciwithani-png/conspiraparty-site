@@ -1,20 +1,20 @@
-html body main section.cp-funnel-section{background:#F3ECDD !important;background-image:none !important;padding:28px 0 !important;border-top:4px solid #C8102E;border-bottom:4px solid #C8102E}
-html body main .cp-funnel-card{box-sizing:border-box;max-width:1040px;margin:0 auto;padding:24px;background:#F3ECDD !important;background-image:none !important;color:#111 !important;border:2px solid #111;border-top:5px solid #C8102E;text-align:left;font-family:Inter,system-ui,sans-serif;font-weight:700}
+html body main section.cp-funnel-section{background:#FEF6EC !important;background-image:none !important;padding:28px 0 !important;border-top:4px solid #E66455;border-bottom:4px solid #E66455}
+html body main .cp-funnel-card{box-sizing:border-box;max-width:1040px;margin:0 auto;padding:24px;background:#FFFFFF !important;background-image:none !important;color:#1A1A1A !important;border:2px solid #1A1A1A;border-top:5px solid #E66455;text-align:left;font-family:Poppins, sans-serif;font-weight:700}
 html body main .cp-funnel-card.cp-nye-card{margin:22px 0}
 html body main .cp-funnel-card,
 html body main .cp-funnel-card *,
-html body main .cp-funnel-card a{color:#111 !important;font-family:Inter,system-ui,sans-serif;font-weight:700;text-shadow:none !important;letter-spacing:normal}
+html body main .cp-funnel-card a{color:#1A1A1A !important;font-family:Poppins, sans-serif;font-weight:700;text-shadow:none !important;letter-spacing:normal}
 html body main .cp-funnel-card h2{font-size:clamp(1.35rem,3vw,1.9rem) !important;line-height:1.2;margin:0 0 10px;font-weight:800;text-transform:none}
 html body main .cp-funnel-card p{font-size:1rem !important;line-height:1.5;margin:0 0 16px}
 html body main .cp-funnel-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
 html body main .cp-funnel-card a.cp-funnel-link,
-html body main .qfn-callout a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:10px 16px;margin:0;background:#fff !important;color:#111 !important;border:2px solid #111 !important;border-radius:3px;font-family:Inter,system-ui,sans-serif;font-size:15px !important;font-weight:700 !important;line-height:1.3;text-align:center;text-decoration:none !important;white-space:normal;box-shadow:none}
-html body main .cp-funnel-card a.cp-funnel-link.cp-primary{background:#F3ECDD !important;border-bottom:4px solid #C8102E !important}
-html body main .cp-funnel-card a:hover{background:#fff !important;text-decoration:underline !important}
-html body main .cp-funnel-card a:focus-visible{outline:3px solid #C8102E;outline-offset:3px}
+html body main .qfn-callout a{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:10px 16px;margin:0;background:#FFFFFF !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important;border-radius:3px;font-family:Poppins, sans-serif;font-size:15px !important;font-weight:700 !important;line-height:1.3;text-align:center;text-decoration:none !important;white-space:normal;box-shadow:none}
+html body main .cp-funnel-card a.cp-funnel-link.cp-primary{background:#FEF6EC !important;border-bottom:4px solid #E66455 !important}
+html body main .cp-funnel-card a:hover{background:#FFFFFF !important;text-decoration:underline !important}
+html body main .cp-funnel-card a:focus-visible{outline:3px solid #E66455;outline-offset:3px}
 html body main .qfn-callout a{margin:6px 0 4px}
-html body main #qfn-form .qfn-consent{box-sizing:border-box;flex:0 0 100%;width:100%;margin:0;color:#111 !important;font-family:Inter,system-ui,sans-serif;font-size:14px !important;font-weight:700 !important;line-height:1.45}
-html body main #qfn-form .qfn-consent a{color:#111 !important;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+html body main #qfn-form .qfn-consent{box-sizing:border-box;flex:0 0 100%;width:100%;margin:0;color:#1A1A1A !important;font-family:Poppins, sans-serif;font-size:14px !important;font-weight:700 !important;line-height:1.45}
+html body main #qfn-form .qfn-consent a{color:#1A1A1A !important;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 #shop,#paid-decks{scroll-margin-top:100px}
 
 @media(max-width:800px){
@@ -29,9 +29,9 @@ html body main #qfn-form .qfn-consent a{color:#111 !important;font-weight:700;te
  html body main section.black:first-of-type .qfn-light a:not(.btn){
    box-sizing:border-box;display:inline-flex !important;align-items:center;justify-content:center;
    min-height:44px;min-width:44px;max-width:100%;padding:9px 14px !important;
-   margin:4px 6px 4px 0;background:#F3ECDD !important;color:#111 !important;
-   border:2px solid #111 !important;border-radius:3px;
-   font-family:Inter,system-ui,sans-serif !important;
+   margin:4px 6px 4px 0;background:#FEF6EC !important;color:#1A1A1A !important;
+   border:2px solid #1A1A1A !important;border-radius:3px;
+   font-family:Poppins, sans-serif !important;
    font-size:15px !important;font-weight:700 !important;line-height:1.25 !important;
    text-align:center;text-decoration:none !important;white-space:normal;
  }
@@ -47,16 +47,16 @@ html body main #qfn-form .qfn-consent a{color:#111 !important;font-weight:700;te
 }
 .cp-sticky-funnel{display:none}
 @media(max-width:700px){
- html body .cp-sticky-funnel{display:flex;gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#F3ECDD;border-top:4px solid #C8102E;box-sizing:border-box}
+ html body .cp-sticky-funnel{display:flex;gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#FEF6EC;border-top:4px solid #E66455;box-sizing:border-box}
  html body .cp-sticky-funnel a,
  html body a.sticky-cta.cp-sticky{
    box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex:1 1 0;
-   min-height:48px;padding:8px 10px;background:#F3ECDD !important;color:#111 !important;
-   border:2px solid #111 !important;border-radius:3px;text-align:center;text-decoration:none;
-   font-family:Inter,system-ui,sans-serif;font-size:14px;font-weight:700;line-height:1.25;
+   min-height:48px;padding:8px 10px;background:#FEF6EC !important;color:#1A1A1A !important;
+   border:2px solid #1A1A1A !important;border-radius:3px;text-align:center;text-decoration:none;
+   font-family:Poppins, sans-serif;font-size:14px;font-weight:700;line-height:1.25;
    letter-spacing:normal;text-transform:none;white-space:normal
  }
- html body a.sticky-cta.cp-sticky{border-top:4px solid #C8102E !important}
+ html body a.sticky-cta.cp-sticky{border-top:4px solid #E66455 !important}
 }
 @media print{
  html body .cp-sticky-funnel,html body main .cp-nye-card{display:none !important}
@@ -66,8 +66,8 @@ html body main #qfn-form .qfn-consent a{color:#111 !important;font-weight:700;te
 html body main section .cp-funnel-card.cp-funnel-card,
 html body main section .cp-funnel-card.cp-funnel-card *,
 html body main section .cp-funnel-card.cp-funnel-card a.cp-funnel-link {
- color:#111 !important;
- -webkit-text-fill-color:#111 !important;
+ color:#1A1A1A !important;
+ -webkit-text-fill-color:#1A1A1A !important;
 }
 @media(max-width:800px){
  html body main section.v2-hero.v2-hero .v2-hero-copy a,
@@ -75,18 +75,18 @@ html body main section .cp-funnel-card.cp-funnel-card a.cp-funnel-link {
  html body main section.hero a:not(.share-links a),
  html body main section.black:first-of-type a.btn,
  html body main section.black:first-of-type .qfn-light a:not(.btn){
-   color:#111 !important;
-   -webkit-text-fill-color:#111 !important;
-   background:#F3ECDD !important;
+   color:#1A1A1A !important;
+   -webkit-text-fill-color:#1A1A1A !important;
+   background:#FEF6EC !important;
  }
 }
 
 @media(max-width:800px){
  html body main#main section#kit .v2-hero-copy a,
  html body main#main section#kit .v2-hero-copy a:not(.btn){
-   color:#111 !important;
-   -webkit-text-fill-color:#111 !important;
-   background:#F3ECDD !important;
+   color:#1A1A1A !important;
+   -webkit-text-fill-color:#1A1A1A !important;
+   background:#FEF6EC !important;
    text-decoration:none !important;
  }
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html id="hf-site" lang="en">
 <head>
 <!-- Meta Pixel Code -->
 <script>
@@ -37,62 +37,64 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 <meta name="twitter:title" content="Weird News | Conspiraparty">
 <meta name="twitter:description" content="Weird news. Skeptic takes. Updated automatically.">
 <meta name="twitter:image" content="https://conspiraparty.com/assets/og/index.jpg">
-<meta name="theme-color" content="#000000">
+<meta name="theme-color" content="#FEF6EC">
 <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/Anton-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=xshow1"><link rel="stylesheet" href="assets/redesign.css?v=memewall1">
+<link rel="stylesheet" href="assets/style.css?v=doodles-v2"><link rel="stylesheet" href="assets/redesign.css?v=doodles-v2">
 <style>
 .news-feed{display:flex;flex-direction:column;gap:16px;max-width:820px;margin:0 auto}
-.news-card{padding:18px 18px 16px!important;display:block!important}.news-card.is-filtered-out,.kit-cta.is-filtered-out{display:none!important}
-.news-card .news-title{font-family:var(--font-display);font-size:clamp(1.15rem,3.5vw,1.55rem);line-height:1.15;margin:0 0 8px;text-transform:uppercase;letter-spacing:.02em;font-weight:400}
+.news-card{padding:18px 18px 16px !important;display:block !important}.news-card.is-filtered-out,.kit-cta.is-filtered-out{display:none !important}
+.news-card .news-title{font-family:Poppins, sans-serif;font-size:clamp(1.15rem,3.5vw,1.55rem);line-height:1.15;margin:0 0 8px;text-transform:uppercase;letter-spacing:.02em;font-weight:400}
 .news-card .news-title a{color:inherit;text-decoration:none}
-.news-card .news-title a:hover{color:var(--red)}
-.news-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-size:.82rem;color:var(--text-dim)}
-.news-tag{font-family:var(--font-display);letter-spacing:.06em;text-transform:uppercase;background:var(--red);color:#fff;padding:3px 8px;font-size:.75rem}
+.news-card .news-title a:hover{color:#1A1A1A}
+.news-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-size:.82rem;color:#1A1A1A}
+.news-tag{font-family:Poppins, sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#E66455;color:#1A1A1A;padding:3px 8px;font-size:.75rem}
 .news-date{opacity:.85}
-.news-source{margin:0 0 12px;font-size:.9rem;color:var(--text-dim)!important}
-.news-liner{margin:0;padding-top:12px;border-top:1px dashed rgba(255,255,255,.15);font-size:1rem;line-height:1.45;color:#eee!important}
+.news-source{margin:0 0 12px;font-size:.9rem;color:#1A1A1A !important}
+.news-liner{margin:0;padding-top:12px;border-top:1px dashed rgba(26,26,26,0.28);font-size:1rem;line-height:1.45;color:#1A1A1A !important}
 .stamp.tiny{font-size:.7rem;padding:1px 8px;transform:rotate(-4deg);margin-right:8px;vertical-align:middle;display:inline-block}
 .filter-bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 22px}
-.filter-bar button{font:inherit;cursor:pointer;background:#111;color:#fff;border:1px solid rgba(255,255,255,.25);padding:8px 14px;font-family:var(--font-display);letter-spacing:.04em;text-transform:uppercase;border-radius:var(--radius-btn)}
-.filter-bar button[aria-pressed=true],.filter-bar button:hover{background:var(--red);border-color:var(--red)}
-.updated{opacity:.7;font-size:.85rem;margin-top:8px;color:var(--text-dim)}
-.disclaimer{max-width:720px;margin:22px auto 0;font-size:.85rem;opacity:.8;text-align:center;color:var(--text-dim)!important}
-.kit-cta{text-align:center;padding:22px 20px!important;border:1px solid var(--red)!important;background:#1a1012!important}
+.filter-bar button{font:inherit;cursor:pointer;background:#FEF6EC;color:#1A1A1A;border:1px solid rgba(26,26,26,0.28);padding:8px 14px;font-family:Poppins, sans-serif;letter-spacing:.04em;text-transform:uppercase;border-radius:var(--radius-btn)}
+.filter-bar button[aria-pressed=true],.filter-bar button:hover{background:#E66455;border-color:#E66455}
+.updated{opacity:.7;font-size:.85rem;margin-top:8px;color:#1A1A1A}
+.disclaimer{max-width:720px;margin:22px auto 0;font-size:.85rem;opacity:.8;text-align:center;color:#1A1A1A !important}
+.kit-cta{text-align:center;padding:22px 20px !important;border:1px solid #E66455 !important;background:#FEF6EC !important}
 .kit-cta h3{margin-top:8px}
 .kit-cta .btn{margin-top:12px;display:inline-flex;width:auto}
-.kit-cta p{color:#cfcfd4!important}
+.kit-cta p{color:#1A1A1A !important}
 .share-box{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .share-box .btn.sm{width:auto;margin-top:0;padding:6px 12px;font-size:.8rem}
 .share-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%}
-.share-links[hidden]{display:none!important}
+.share-links[hidden]{display:none !important}
 .share-links:not([hidden]){display:flex}
-.share-box .share-copy.copied{background:var(--red);border-color:var(--red)}
+.share-box .share-copy.copied{background:#E66455;border-color:#E66455}
 @media (max-width:720px){
-  .share-links{display:none!important}
+  .share-links{display:none !important}
   .news-card .share-native{display:inline-flex}
 }
 @media (min-width:721px){
   .news-card .share-native{display:none}
-  .share-links{display:flex!important}
-  .share-links[hidden]{display:flex!important}
+  .share-links{display:flex !important}
+  .share-links[hidden]{display:flex !important}
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Weird News","description":"Daily weird news — UFOs, cryptids, and odd headlines, with skeptic Conspiraparty takes.","url":"https://conspiraparty.com/weird-news.html","isPartOf":{"@type":"WebSite","name":"Conspiraparty","url":"https://conspiraparty.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://conspiraparty.com/"},{"@type":"ListItem","position":2,"name":"Weird News","item":"https://conspiraparty.com/weird-news.html"}]}</script>
+<link rel="stylesheet" href="/css/doodle.css?v=2">
 </head>
-<body>
+<body data-brand="doodles">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="bar">
-    <a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
+    <a class="logo" href="index.html"><img src="/assets/doodle/v2/wordmark.png" alt="Conspiraparty.com – Top Secret Party Kit" width="613" height="150"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
   <nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li class="nav-memes"><a href="memes.html">Memes <span class="nav-new">NEW</span></a></li><li class="nav-tiktoks"><a href="tiktoks.html">TikToks</a></li><li><a href="index.html#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Dump</a></li><li><a href="meme-maker.html">Meme Maker</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav>
 </header>
 
 <main id="main">
+<div class="hf-intro no-print" data-tone="1" aria-hidden="true"><div class="hf-intro-copy"><span class="hf-label">Larry the Lizard</span><span class="hf-intro-title">Larry insists he is perfectly normal.</span></div><div class="hf-intro-art"><span class="hf-spark">✦</span><img class="hf-art" src="/assets/doodle/v2/lizard.webp" alt="" aria-hidden="true" width="535" height="760" fetchpriority="high" decoding="async"></div></div>
+
   <section class="hero">
     <div class="wrap center">
       <span class="stamp">Leaked Daily</span>
@@ -521,7 +523,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 
   <section class="redbg">
     <div class="wrap signup">
-      <span class="stamp" style="color:#fff;border-color:#fff">Classified</span>
+      <span class="stamp" style="color:#1A1A1A;border-color:#1A1A1A">Classified</span>
       <h2>Join the Shadow Party Committee</h2>
       <p>Get a free Top Secret Agent ID Badge printable, plus new free files and party ideas. No spam, ever.</p>
       <form class="signup-form" data-signup data-connected="true" action="https://api.web3forms.com/submit" method="POST">
@@ -545,6 +547,8 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 
 <footer>
   <div class="wrap">
+<div class="hf-footer-cast no-print" aria-hidden="true"><img class="hf-art" src="/assets/doodle/v2/agent.webp" alt="" aria-hidden="true" width="553" height="760" loading="lazy" decoding="async"><img class="hf-art" src="/assets/doodle/v2/pigeon.webp" alt="" aria-hidden="true" width="588" height="760" loading="lazy" decoding="async"><span>Conspiraparty</span></div>
+
     <nav aria-label="Footer">
       <ul>
 <li><a href="index.html">Home</a></li>
@@ -562,7 +566,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
     <p class="disclosure">As an Amazon Associate, Conspiraparty earns from qualifying purchases. Some links on this site are affiliate links, which means we may earn a small commission at no extra cost to you.</p>
     <p class="x-follow"><a class="btn sm x-follow-btn" href="https://x.com/conspiraparty" target="_blank" rel="noopener">Follow the Agency on X</a></p>
     <p class="art-disclosure">Illustrations made with AI assistance (Recraft) and edited by Traci.</p><p class="v2-socials"><a href="https://x.com/conspiraparty" rel="noopener" target="_blank">X @conspiraparty</a> · <a href="https://www.tiktok.com/@conspiraparty" rel="noopener" target="_blank">TikTok @conspiraparty</a> · <a href="https://www.pinterest.com/tanderson7712/" rel="noopener" target="_blank">Pinterest</a> · <a href="https://ko-fi.com/conspiraparty" rel="noopener" target="_blank">Ko-fi</a></p><p>All conspiracies on this site are for entertainment. Question everything, especially us. © 2026 Conspiraparty.com</p>
-  <p class="bot-invite" style="display:block;margin:16px 0 0;padding:0;font-family:Inter,system-ui,sans-serif;font-size:.78rem;line-height:1.6;font-weight:400;letter-spacing:normal;text-transform:none;color:#F3ECDD;white-space:normal;overflow-wrap:normal;text-wrap:pretty;">I run my whole business with bots. Yes, really. Want your own? <a href="https://grok.com/refer/bot?code=9T28KA2QJRRZ" rel="sponsored noopener" target="_blank" style="color:#F3ECDD;text-decoration:underline;text-underline-offset:2px;white-space:nowrap;">Here's my invite link</a> 👉 😉 <small style="font-family:Inter,system-ui,sans-serif;font-size:.68rem;line-height:1.6;color:#b8b1a3!important;white-space:nowrap;">(my referral link)</small></p></div>
+  <p class="bot-invite" style="display:block;margin:16px 0 0;padding:0;font-family:Poppins, sans-serif;font-size:.78rem;line-height:1.6;font-weight:400;letter-spacing:normal;text-transform:none;color:#1A1A1A;white-space:normal;overflow-wrap:normal;text-wrap:pretty;">I run my whole business with bots. Yes, really. Want your own? <a href="https://grok.com/refer/bot?code=9T28KA2QJRRZ" rel="sponsored noopener" target="_blank" style="color:#1A1A1A;text-decoration:underline;text-underline-offset:2px;white-space:nowrap;">Here's my invite link</a> 👉 😉 <small style="font-family:Poppins, sans-serif;font-size:.68rem;line-height:1.6;color:#1A1A1A !important;white-space:nowrap;">(my referral link)</small></p></div>
 </footer>
 <a class="sticky-cta" href="https://www.etsy.com/listing/4652267519" target="_blank" rel="noopener sponsored">Get the Party Kit</a>
 <script src="assets/site.js" defer></script>

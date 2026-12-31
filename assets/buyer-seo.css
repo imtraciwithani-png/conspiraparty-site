@@ -1,58 +1,58 @@
 /* Buyer SEO: seasonal party pages */
 html body main section .bs-buys{box-sizing:border-box;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px auto 0;max-width:1040px;text-align:left}
 html body main section .bs-buys,html body main section .bs-buys *{box-sizing:border-box}
-html body main section .bs-buys .bs-buy{display:flex;flex-direction:column;margin:0;padding:16px 18px;background:#F3ECDD !important;background-image:none !important;border:2px solid #111111;border-top:6px solid #C8102E;border-radius:6px;box-shadow:none}
-html body main section .bs-buys .bs-secondary{background:#F8F8EE !important;border-top-color:#111111}
+html body main section .bs-buys .bs-buy{display:flex;flex-direction:column;margin:0;padding:16px 18px;background:#FEF6EC !important;background-image:none !important;border:2px solid #1A1A1A;border-top:6px solid #E66455;border-radius:6px;box-shadow:none}
+html body main section .bs-buys .bs-secondary{background:#FEF6EC !important;border-top-color:#1A1A1A}
 html body main section .bs-buys.bs-buys .bs-buy,
-html body main section .bs-buys.bs-buys .bs-buy *{color:#111111 !important;-webkit-text-fill-color:#111111 !important;font-family:Inter,system-ui,sans-serif !important;font-weight:700 !important;text-shadow:none !important;letter-spacing:normal;opacity:1}
+html body main section .bs-buys.bs-buys .bs-buy *{color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;font-family:Poppins, sans-serif !important;font-weight:700 !important;text-shadow:none !important;letter-spacing:normal;opacity:1}
 html body main section .bs-buys p{margin:0 0 8px;font-size:.95rem;line-height:1.4;text-align:left}
-html body main section .bs-buys.bs-buys .bs-price{font-family:"Special Elite",Courier,monospace !important;font-size:.9rem;color:#8E0B1F !important;-webkit-text-fill-color:#8E0B1F !important;text-transform:uppercase;margin-bottom:4px}
-html body main section .bs-buys.bs-buys .bs-name{font-family:Anton,Impact,sans-serif !important;font-weight:400 !important;font-size:1.65rem;line-height:1.08;text-transform:uppercase;letter-spacing:.01em;margin:0 0 6px}
+html body main section .bs-buys.bs-buys .bs-price{font-family:Poppins, sans-serif !important;font-size:.9rem;color:#167E87 !important;-webkit-text-fill-color:#167E87 !important;text-transform:uppercase;margin-bottom:4px}
+html body main section .bs-buys.bs-buys .bs-name{font-family:Poppins, sans-serif !important;font-weight:400 !important;font-size:1.65rem;line-height:1.08;text-transform:uppercase;letter-spacing:.01em;margin:0 0 6px}
 html body main section .bs-buys .bs-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:4px}
 html body main section#kit .bs-buys .bs-buy a,
 html body main section .bs-buys .bs-buy a,
 html body main#main section .bs-buys.bs-buys .bs-buy a{
  display:inline-flex !important;align-items:center;justify-content:center;min-height:44px;min-width:44px;max-width:100%;
- margin:0 !important;padding:8px 13px !important;background:#F8F8EE !important;color:#111111 !important;-webkit-text-fill-color:#111111 !important;
- border:2px solid #111111 !important;border-radius:3px;font-size:.95rem !important;line-height:1.2 !important;text-align:center !important;
+ margin:0 !important;padding:8px 13px !important;background:#FEF6EC !important;color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;
+ border:2px solid #1A1A1A !important;border-radius:3px;font-size:.95rem !important;line-height:1.2 !important;text-align:center !important;
  text-decoration:none !important;white-space:normal;text-transform:none;letter-spacing:normal}
 html body main section#kit .bs-buys .bs-buy a.bs-primary,
 html body main section .bs-buys .bs-buy a.bs-primary,
-html body main#main section .bs-buys.bs-buys .bs-buy a.bs-primary{background:#fff !important;border-color:#C8102E !important;border-width:3px !important;box-shadow:0 3px 0 #8E0B1F}
+html body main#main section .bs-buys.bs-buys .bs-buy a.bs-primary{background:#FFFFFF !important;border-color:#E66455 !important;border-width:3px !important;box-shadow:0 3px 0 #1A1A1A}
 html body main section .bs-buys .bs-buy a:hover{text-decoration:underline !important}
-html body main section .bs-buys .bs-buy a:focus-visible,html body main .bs-related a:focus-visible{outline:3px solid #C8102E;outline-offset:3px}
+html body main section .bs-buys .bs-buy a:focus-visible,html body main .bs-related a:focus-visible{outline:3px solid #E66455;outline-offset:3px}
 
 html body main section#kit .bs-kits-wrap{position:relative;z-index:2;width:100%}
-section.bs-top{background:#111111;padding:28px 0 30px}
-section.bs-top h1{color:#F8F8EE;margin:0 0 10px}
-section.bs-top>div>p{color:#F8F8EE;font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:1.1rem;line-height:1.45}
+section.bs-top{background:#FEF6EC;padding:28px 0 30px}
+section.bs-top h1{color:#1A1A1A;margin:0 0 10px}
+section.bs-top>div>p{color:#1A1A1A;font-family:Poppins, sans-serif;font-weight:700;font-size:1.1rem;line-height:1.45}
 
-html body main section.bs-related{background:#F3ECDD !important;background-image:none !important;color:#111111 !important;padding:32px 0;border-top:4px solid #C8102E}
-html body main section.bs-related,html body main section.bs-related *{color:#111111 !important;-webkit-text-fill-color:#111111 !important;text-shadow:none !important}
-html body main section.bs-related h2,html body main section.bs-related h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.12;margin:0 0 14px;text-align:left}
+html body main section.bs-related{background:#FEF6EC !important;background-image:none !important;color:#1A1A1A !important;padding:32px 0;border-top:4px solid #E66455}
+html body main section.bs-related,html body main section.bs-related *{color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;text-shadow:none !important}
+html body main section.bs-related h2,html body main section.bs-related h3{font-family:Poppins, sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.12;margin:0 0 14px;text-align:left}
 html body main section.bs-related h2{font-size:clamp(1.8rem,3.5vw,2.5rem)}
 html body main section.bs-related h3{font-size:1.4rem;margin-top:22px}
-html body main section.bs-related p,html body main section.bs-related li,html body main section.bs-related a{font-family:Inter,system-ui,sans-serif;font-weight:700;line-height:1.5}
+html body main section.bs-related p,html body main section.bs-related li,html body main section.bs-related a{font-family:Poppins, sans-serif;font-weight:700;line-height:1.5}
 html body main section.bs-related ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-html body main section.bs-related li{margin:0;background:#F8F8EE;border:2px solid #111111;border-radius:4px}
-html body main section.bs-related li a{display:flex;align-items:center;min-height:48px;padding:10px 14px;text-decoration:underline;text-decoration-color:#C8102E;text-underline-offset:3px;text-decoration-thickness:2px}
+html body main section.bs-related li{margin:0;background:#FEF6EC;border:2px solid #1A1A1A;border-radius:4px}
+html body main section.bs-related li a{display:flex;align-items:center;min-height:48px;padding:10px 14px;text-decoration:underline;text-decoration-color:#167E87;text-underline-offset:3px;text-decoration-thickness:2px}
 html body main section.bs-related p{margin:12px 0 0;text-align:left}
 html body main section.bs-related p a{text-decoration:underline;text-underline-offset:3px}
 
-.bs-blog{box-sizing:border-box;margin:28px 0;padding:18px 20px;background:#F3ECDD !important;border:2px solid #111111;border-top:6px solid #C8102E;border-radius:6px;text-align:left}
-html body .bs-blog,html body .bs-blog *{color:#111111 !important;-webkit-text-fill-color:#111111 !important;text-shadow:none !important;font-family:Inter,system-ui,sans-serif;font-weight:700}
-html body .bs-blog h2{font-family:Anton,Impact,sans-serif !important;font-weight:400;font-size:1.65rem;line-height:1.15;margin:0 0 10px}
+.bs-blog{box-sizing:border-box;margin:28px 0;padding:18px 20px;background:#FEF6EC !important;border:2px solid #1A1A1A;border-top:6px solid #E66455;border-radius:6px;text-align:left}
+html body .bs-blog,html body .bs-blog *{color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;text-shadow:none !important;font-family:Poppins, sans-serif;font-weight:700}
+html body .bs-blog h2{font-family:Poppins, sans-serif !important;font-weight:400;font-size:1.65rem;line-height:1.15;margin:0 0 10px}
 .bs-blog ul{margin:0;padding-left:1.25em}.bs-blog li{margin:0 0 8px;line-height:1.45}.bs-blog a{text-decoration:underline;text-underline-offset:3px}
 
-html body.bs-january.plan h1,html body.bs-january .plan-sheet h2,html body.bs-january .plan-sheet h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.08}
-html body.bs-january .plan-sheet{background:#F8F8EE !important;color:#111111 !important}
-html body.bs-january .plan-sheet:nth-of-type(odd){background:#F3ECDD !important}
-html body.bs-january main section.plan-sheet,html body.bs-january main section.plan-sheet *{color:#111111 !important;-webkit-text-fill-color:#111111 !important;text-shadow:none !important}
+html body.bs-january.plan h1,html body.bs-january .plan-sheet h2,html body.bs-january .plan-sheet h3{font-family:Poppins, sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.08}
+html body.bs-january .plan-sheet{background:#FFFFFF !important;color:#1A1A1A !important}
+html body.bs-january .plan-sheet:nth-of-type(odd){background:#FFFFFF !important}
+html body.bs-january main section.plan-sheet,html body.bs-january main section.plan-sheet *{color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;text-shadow:none !important}
 html body.bs-january .plan-sheet h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:0 0 14px}
 html body.bs-january .plan-sheet h3{font-size:1.5rem;margin:24px 0 8px}
-html body.bs-january .plan-sheet p,html body.bs-january .plan-sheet li,html body.bs-january .plan-sheet a,html body.bs-january .plan-sheet summary{font-family:Inter,system-ui,sans-serif;font-weight:700;line-height:1.55}
+html body.bs-january .plan-sheet p,html body.bs-january .plan-sheet li,html body.bs-january .plan-sheet a,html body.bs-january .plan-sheet summary{font-family:Poppins, sans-serif;font-weight:700;line-height:1.55}
 html body.bs-january .plan-sheet a{text-decoration:underline;text-underline-offset:3px}
-html body.bs-january .plan-sheet .faq details{background:#F8F8EE;padding:14px 16px;margin:0 0 12px}
+html body.bs-january .plan-sheet .faq details{background:#FFFFFF;padding:14px 16px;margin:0 0 12px}
 html body.bs-january .plan-sheet .faq p{margin:8px 0 0}
 
 @media(max-width:760px){
@@ -93,10 +93,10 @@ html body main section.bs-compact .stamp{margin-bottom:8px}
 html body.theme-dark-dossier main section.bs-related.bs-related,
 html body.theme-dark-dossier main section.bs-related.bs-related *,
 html body.theme-dark-dossier main section.bs-related.bs-related li a{
- color:#111111 !important;-webkit-text-fill-color:#111111 !important;
+ color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;
 }
 html body main article.folder .bs-blog a,
 html body main .folder .bs-blog.bs-blog li a,
-html body main .bs-blog.bs-blog a {color:#111111 !important;-webkit-text-fill-color:#111111 !important;font-weight:700 !important}
+html body main .bs-blog.bs-blog a {color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;font-weight:700 !important}
 
 html body main section.bs-related ul{margin-bottom:20px !important}

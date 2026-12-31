@@ -1014,7 +1014,7 @@ def main() -> int:
     }
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     DATA_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    HTML_PATH.write_text(render_html(items, payload["generated_at_display"]), encoding="utf-8")
+    HTML_PATH.write_text(__import__("apply_doodle_brand").transform_page("weird-news.html", render_html(items, payload["generated_at_display"])), encoding="utf-8")
     slugs = write_share_pages(items, story_slug)
     pruned = prune_share_pages(slugs)
     print(

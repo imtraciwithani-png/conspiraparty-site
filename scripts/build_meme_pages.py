@@ -233,7 +233,7 @@ def main():
         full_name = f"{slug}.jpg"
         wide_name = f"{slug}-1200x675.jpg"
         size = card_jpg(src, img_dir / full_name, img_dir / wide_name)
-        (out_dir / f"{slug}.html").write_text(page_html(slug, caption, full_name, wide_name, size))
+        (out_dir / f"{slug}.html").write_text(__import__("apply_doodle_brand").transform_page(f"m/{slug}.html", page_html(slug, caption, full_name, wide_name, size)))
         by_caption[caption] = slug
         print(slug, size)
     (ROOT / "assets" / "meme-presets.js").write_text(presets_js())

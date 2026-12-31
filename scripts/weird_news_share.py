@@ -150,6 +150,8 @@ def render_share_page(it: dict, slug: str) -> Path:
 </body>
 </html>
 """
+    from apply_doodle_brand import transform_page
+    page=transform_page(out.relative_to(ROOT).as_posix(),page)
     out.write_text(page, encoding="utf-8")
     return out
 
