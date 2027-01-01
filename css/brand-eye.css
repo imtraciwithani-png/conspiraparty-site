@@ -1,0 +1,18 @@
+/* New Conspiraparty doodle covers and illustrations */
+html body img.cp-cover-v3 {
+  object-fit: contain;
+  object-position: center;
+  max-width: 100%;
+}
+html body img.cp-new-doodle {
+  object-fit: contain;
+  background: transparent;
+}
+html body img.cp-brand-eye {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}

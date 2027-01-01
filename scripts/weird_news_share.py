@@ -16,7 +16,7 @@ except ImportError:  # pragma: no cover
 
 ROOT = Path(__file__).resolve().parents[1]
 SHARE_DIR = ROOT / "weird-news" / "s"
-SHARE_OG_DIR = ROOT / "assets" / "og" / "weird-news"
+SHARE_OG_DIR = ROOT / "img" / "brand" / "weird-news"
 SHARE_MAX_AGE_DAYS = 30
 LOGO_PATH = ROOT / "assets" / "img" / "logo.png"
 FONT_PATH = ROOT / "assets" / "fonts" / "Anton-Regular.ttf"
@@ -43,47 +43,19 @@ def render_share_og_image(it: dict, slug: str) -> Path | None:
     if Image is None:
         print("WARNING: Pillow missing; skip OG image", file=sys.stderr)
         return None
+    from brand_cards import render_card, choose
     SHARE_OG_DIR.mkdir(parents=True, exist_ok=True)
     out = SHARE_OG_DIR / f"{slug}.jpg"
-    W, H = 1200, 630
-    bg, red = (11, 11, 11), (225, 29, 38)
-    text_c, dim = (242, 239, 232), (184, 178, 166)
-    img = Image.new("RGB", (W, H), bg)
-    draw = ImageDraw.Draw(img)
-    draw.rectangle([0, 0, W, 8], fill=red)
-    if LOGO_PATH.exists():
-        logo = Image.open(LOGO_PATH).convert("RGBA")
-        logo_h = 70
-        ratio = logo_h / logo.height
-        logo = logo.resize((max(1, int(logo.width * ratio)), logo_h), Image.Resampling.LANCZOS)
-        img.paste(logo, (48, 36), logo)
-    try:
-        font_tag = ImageFont.truetype(str(FONT_PATH), 28)
-        font_h = ImageFont.truetype(str(FONT_PATH), 52)
-        font_s = ImageFont.truetype(str(FONT_PATH), 28)
-        font_f = ImageFont.truetype(str(FONT_PATH), 26)
-    except Exception:
-        font_tag = font_h = font_s = font_f = ImageFont.load_default()
-    tag = (it.get("tag") or "Weird").upper()
-    tw = int(draw.textlength(tag, font=font_tag)) + 28
-    draw.rectangle([48, 128, 48 + tw, 166], fill=red)
-    draw.text((62, 132), tag, font=font_tag, fill=(255, 255, 255))
-    title = it["title"].upper()
-    lines = _wrap_text(draw, title, font_h, W - 96)
-    y = 186
-    for line in lines[:5]:
-        draw.text((48, y), line, font=font_h, fill=text_c)
-        y += 58
-    take = it.get("one_liner") or ""
-    draw.text((48, min(y + 12, 470)), "CONSPIRAPARTY TAKE", font=font_s, fill=red)
-    ty = min(y + 48, 510)
-    for line in _wrap_text(draw, take, font_s, W - 96)[:2]:
-        draw.text((48, ty), line, font=font_s, fill=dim)
-        ty += 34
-    draw.rectangle([0, H - 56, W, H], fill=(20, 20, 20))
-    draw.rectangle([0, H - 56, 8, H], fill=red)
-    draw.text((48, H - 42), "conspiraparty.com/weird-news", font=font_f, fill=text_c)
-    img.save(out, "JPEG", quality=88, optimize=True)
+    import zlib
+    accents = ["#A9D6F2", "#FED43B", "#F7C9C0"]
+    img = render_card(
+        it["title"],
+        choose(it["title"] + " " + slug),
+        subtitle=it.get("one_liner") or "",
+        accent=accents[zlib.crc32(slug.encode()) % 3],
+        footer="conspiraparty.com/weird-news",
+    )
+    img.save(out, "JPEG", quality=65, optimize=True, progressive=True)
     return out
 
 
@@ -96,7 +68,7 @@ def render_share_page(it: dict, slug: str) -> Path:
     source = html.escape(it["source"])
     src_url = html.escape(it["url"], quote=True)
     canon = f"https://conspiraparty.com/weird-news/s/{slug}.html"
-    og_img = f"https://conspiraparty.com/assets/og/weird-news/{slug}.jpg"
+    og_img = f"https://conspiraparty.com/img/brand/weird-news/{slug}.jpg"
     anchor = f"https://conspiraparty.com/weird-news.html#story-{slug}"
     anchor_js = json.dumps(anchor)
     page = f"""<!doctype html>
@@ -124,7 +96,7 @@ def render_share_page(it: dict, slug: str) -> Path:
 <meta name="twitter:image" content="{html.escape(og_img, quote=True)}">
 <meta http-equiv="refresh" content="2;url={html.escape(anchor, quote=True)}">
 <meta name="theme-color" content="#000000">
-<link rel="icon" type="image/png" href="/assets/img/favicon-64.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/brand/eye-32.png">
 <link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/redesign.css?v=v2">
 <style>
 .share-landing{{max-width:720px;margin:0 auto;padding:48px 24px}}

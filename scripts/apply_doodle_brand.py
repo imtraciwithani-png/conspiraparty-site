@@ -45,7 +45,7 @@ def art(n,cls,prefix='/',eager=False):
  return f'<img class="{cls}" src="{prefix}assets/doodle/v2/{n}.webp" alt="" aria-hidden="true" width="{w}" height="{h}" {load} decoding="async">'
 
 def wordmark():
- return f'<img src="/assets/doodle/v2/wordmark.png" alt="Conspiraparty" width="{word[0]}" height="{word[1]}">'
+ return '<img src="/img/brand/eye-wordmark.png" alt="Conspiraparty" width="617" height="150">'
 
 def intro(f,n):
  q=is_q(f)
@@ -94,7 +94,35 @@ def add_letter_gang(f,s):
  return s.replace('</head>','<link rel="stylesheet" href="/css/letter-gang.css?v=1"></head>',1)
 
 
-def transform_page(f,s):
+def update_brand_identity(s):
+ if '<html' not in s.lower() or '</head>' not in s:
+  return s
+ def image(m):
+  t=m.group(0)
+  if not re.search(r'\bsrc=["\'][^"\']*assets/doodle/v2/wordmark\.png(?:\?[^"\']*)?["\']',t):
+   return t
+  t=re.sub(r'\bsrc=(["\']).*?\1','src="/img/brand/eye-wordmark.png"',t)
+  t=re.sub(r'\bwidth=(["\']).*?\1','width="617"',t)
+  t=re.sub(r'\bheight=(["\']).*?\1','height="150"',t)
+  return t
+ s=re.sub(r'<img\b[^>]*>',image,s,flags=re.I)
+ if '/img/brand/eye-32.png' not in s:
+  icons=('<link rel="icon" type="image/png" sizes="32x32" href="/img/brand/eye-32.png">'
+         '<link rel="icon" type="image/png" sizes="512x512" href="/img/brand/eye-512.png">'
+         '<link rel="apple-touch-icon" sizes="180x180" href="/img/brand/eye-180.png">')
+  s=re.sub(r'<link\b[^>]*\brel=["\'](?:shortcut icon|icon|apple-touch-icon)["\'][^>]*>','',s,flags=re.I)
+  s=s.replace('</head>',icons+'</head>',1)
+ s=re.sub(r'<meta\b[^>]*>',default_social,s,flags=re.I)
+ s=s.replace('https://conspiraparty.com/assets/img/logo.png','https://conspiraparty.com/img/brand/eye-512.png')
+ return s
+
+def default_social(m):
+ t=m.group(0)
+ if re.search(r'(?:property|name)=["\'](?:og:image|twitter:image)["\']',t,re.I):
+  t=re.sub(r'https://conspiraparty\.com/assets/(?:og/index|og/blog)\.jpg','https://conspiraparty.com/img/brand/og-letter-gang.jpg',t)
+ return t
+
+def _transform_page(f,s):
  if 'data-brand="doodles"' in s:return add_letter_gang(f,s)
  # Preserve every original link and existing content; only style and decorative artwork change.
  s=convert_html_styles(s)
@@ -172,6 +200,10 @@ def transform_page(f,s):
  # Meta and remaining CSS references to the old red.
  s=re.sub(r'#c8102e\b','#E66455',s,flags=re.I)
  return add_letter_gang(f,s)
+
+
+def transform_page(f,s):
+ return update_brand_identity(_transform_page(f,s))
 
 
 if __name__ == "__main__":

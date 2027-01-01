@@ -699,7 +699,7 @@ def render_card(it: dict) -> str:
     url_q = html.escape(quote(share_path, safe=""), quote=True)
     # Per-story OG image for Pinterest / cards
     media_q = html.escape(
-        quote(f"https://conspiraparty.com/assets/og/weird-news/{slug}.jpg", safe=""),
+        quote(f"https://conspiraparty.com/img/brand/weird-news/{slug}.jpg", safe=""),
         quote=True,
     )
     x_href = f"https://x.com/intent/post?text={text_q}&url={url_q}"
