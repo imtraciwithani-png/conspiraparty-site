@@ -133,7 +133,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
   }
   function stamp(c,text,x,y,rot,color,size){
     c.save();c.translate(x,y);c.rotate(rot);
-    c.font=size+'px Anton, Impact, sans-serif';c.textAlign='center';c.textBaseline='middle';
+    c.font='700 '+size+'px Poppins, sans-serif';c.textAlign='center';c.textBaseline='middle';
     var w=c.measureText(text).width+40;
     c.globalAlpha=0.9;c.strokeStyle=color;c.lineWidth=8;c.strokeRect(-w/2,-size*0.75,w,size*1.5);
     c.lineWidth=3;c.strokeRect(-w/2+10,-size*0.75+10,w-20,size*1.5-20);
@@ -183,11 +183,11 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
       grain(c,'#5a4628',5000,5);
       c.strokeStyle='#111';c.lineWidth=10;c.strokeRect(40,40,S-80,S-80);
       c.fillStyle='#111';c.fillRect(40,40,S-80,120);
-      c.fillStyle='#F8F8EE';c.font='64px Anton, Impact, sans-serif';c.textAlign='center';c.fillText('CASE FILE',S/2,122);
+      c.fillStyle='#F8F8EE';c.font='700 64px Poppins, sans-serif';c.textAlign='center';c.fillText('CASE FILE',S/2,122);
       stamp(c,'TOP SECRET',S/2,S/2+40,-0.18,'#E66455',120);
       c.fillStyle='#111';
       [[120,760,300],[450,760,180],[660,760,280],[120,830,220],[370,830,340],[740,830,200]].forEach(function(b){c.fillRect(b[0],b[1],b[2],42);});
-      c.font='28px "Special Elite", monospace';c.textAlign='left';c.fillStyle='#F3ECDD';c.fillText('REDACTED',140,790);
+      c.font='500 28px Poppins, sans-serif';c.textAlign='left';c.fillStyle='#F3ECDD';c.fillText('REDACTED',140,790);
     }},
     {name:'UFO Night', draw:function(c){
       var g=c.createLinearGradient(0,0,0,S);g.addColorStop(0,'#05060d');g.addColorStop(1,'#1b2440');
@@ -210,7 +210,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
       c.strokeStyle='#E66455';c.lineWidth=14;c.strokeRect(36,36,S-72,S-72);
       c.strokeStyle='#8E0B1F';c.lineWidth=4;c.strokeRect(60,60,S-120,S-120);
       stamp(c,'CLASSIFIED',S/2,540,0.0,'#E66455',150);
-      c.fillStyle='#F3ECDD';c.font='30px "Special Elite", monospace';c.textAlign='center';
+      c.fillStyle='#F3ECDD';c.font='700 30px Poppins, sans-serif';c.textAlign='center';
       c.fillText('CONSPIRAPARTY FIELD OFFICE',S/2,880);
     }},
     {name:'Corkboard Note', draw:function(c){
@@ -241,9 +241,9 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
       c.fillStyle='#F8F8EE';c.fillRect(0,0,S,S);
       grain(c,'#333',5000,4);
       c.fillStyle='#111';c.textAlign='center';
-      c.font='92px Anton, Impact, sans-serif';c.fillText('THE DAILY COVER-UP',S/2,150);
+      c.font='700 92px Poppins, sans-serif';c.fillText('THE DAILY COVER-UP',S/2,150);
       c.fillRect(70,175,S-140,6);c.fillRect(70,190,S-140,2);
-      c.font='26px "Special Elite", monospace';c.fillText('VOL. 17   ·   ALL THE NEWS THEY DIDN\'T PRINT   ·   PRICE: YOUR SANITY',S/2,228);
+      c.font='500 26px Poppins, sans-serif';c.fillText('VOL. 17   ·   ALL THE NEWS THEY DIDN\'T PRINT   ·   PRICE: YOUR SANITY',S/2,228);
       c.strokeStyle='#111';c.lineWidth=3;
       c.strokeRect(80,640,420,300);
       saucer(c,290,790,0.8,'#111');
@@ -258,16 +258,16 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
       c.beginPath();c.arc(S/2,S/2,430,0,Math.PI*2);c.stroke();
       c.lineWidth=3;c.beginPath();c.arc(S/2,S/2,400,0,Math.PI*2);c.stroke();
       eye(c,S/2,S/2+20,2.4,'#111');
-      c.fillStyle='#E66455';c.font='40px Anton, Impact, sans-serif';c.textAlign='center';
+      c.fillStyle='#E66455';c.font='700 40px Poppins, sans-serif';c.textAlign='center';
       c.fillText('EYES ONLY',S/2,880);
     }},
     {name:'Evidence Bag', draw:function(c){
       c.fillStyle='#d9d3c4';c.fillRect(0,0,S,S);
       grain(c,'#555',4000,13);
       c.fillStyle='#E66455';c.fillRect(0,0,S,150);
-      c.fillStyle='#fff';c.font='70px Anton, Impact, sans-serif';c.textAlign='center';c.fillText('EVIDENCE',S/2,105);
+      c.fillStyle='#fff';c.font='700 70px Poppins, sans-serif';c.textAlign='center';c.fillText('EVIDENCE',S/2,105);
       c.strokeStyle='#111';c.lineWidth=6;c.strokeRect(70,210,S-140,780);
-      c.fillStyle='#111';c.font='30px "Special Elite", monospace';c.textAlign='left';
+      c.fillStyle='#111';c.font='700 30px Poppins, sans-serif';c.textAlign='left';
       c.fillText('CASE NO. CP-0017',100,260);
       c.fillText('ITEM: ONE (1) SUSPICIOUS MEME',100,950);
       c.fillStyle='#8E0B1F';c.fillRect(0,150,S,18);
@@ -279,8 +279,8 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
       for(var i=0;i<2500;i++){c.fillStyle='rgba(255,255,255,'+(r()*0.25)+')';c.fillRect(r()*S,r()*S,3,3);}
       c.strokeStyle='#F3ECDD';c.lineWidth=10;c.strokeRect(50,50,S-100,S-100);
       c.fillStyle='#E66455';c.fillRect(80,80,260,70);
-      c.fillStyle='#fff';c.font='44px Anton, Impact, sans-serif';c.textAlign='left';c.fillText('ON AIR',110,132);
-      c.fillStyle='#F3ECDD';c.font='30px "Special Elite", monospace';c.textAlign='right';c.fillText('CH 17',S-90,128);
+      c.fillStyle='#fff';c.font='700 44px Poppins, sans-serif';c.textAlign='left';c.fillText('ON AIR',110,132);
+      c.fillStyle='#F3ECDD';c.font='700 30px Poppins, sans-serif';c.textAlign='right';c.fillText('CH 17',S-90,128);
     }}
   ];
 
@@ -298,7 +298,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
   function memeText(c,text,y,fromTop,size){
     text=(text||'').toUpperCase();
     if(!text) return;
-    c.font=size+'px Anton, Impact, sans-serif';
+    c.font='700 '+size+'px Poppins, sans-serif';
     var lines=wrapLines(c,text,S-120);
     var lh=size*1.05;
     c.textAlign='center';c.lineJoin='round';
@@ -317,7 +317,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
     ctx.textBaseline='bottom';
     memeText(ctx,document.getElementById('mmBottom').value,S-50,false,size);
     ctx.textBaseline='alphabetic';
-    ctx.font='24px "Special Elite", monospace';ctx.textAlign='right';
+    ctx.font='700 24px Poppins, sans-serif';ctx.textAlign='right';
     ctx.fillStyle='rgba(255,255,255,.85)';ctx.strokeStyle='rgba(0,0,0,.6)';ctx.lineWidth=4;
     ctx.strokeText('conspiraparty.com',S-40,S-18);ctx.fillText('conspiraparty.com',S-40,S-18);
   }
@@ -357,7 +357,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
     },'image/png');
   });
   if(document.fonts && document.fonts.load){
-    Promise.all([document.fonts.load('72px Anton'),document.fonts.load('24px "Special Elite"')]).then(function(){
+    Promise.all([document.fonts.load('700 72px Poppins'),document.fonts.load('700 24px Poppins')]).then(function(){
       draw();
       [].forEach.call(holder.children,function(b,i){var cv=b.querySelector('canvas');var tc=cv.getContext('2d');tc.clearRect(0,0,180,180);tc.save();tc.scale(180/S,180/S);templates[i].draw(tc);tc.restore();});
     });

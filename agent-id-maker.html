@@ -99,53 +99,27 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
   const W=800,H=1200;
   canvas.width=W; canvas.height=H;
   let photo=null;
-  const logo=new Image(); logo.src='assets/img/logo-concept-c.png'; logo.onload=draw;
+  const logo=new Image(); logo.src='img/brand/eye-512.png'; logo.onload=draw;
+  const INK='#1A1A1A', CREAM='#FEF6EC', RED='#E66455', SUN='#FED43B', SKY='#65B5E4', TEAL='#167E87';
+  const BOLD='700 %spx Poppins, sans-serif', REG='%spx Poppins, sans-serif';
 
   function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
   function noise(seed){let s=seed;return function(){s=(s*16807)%2147483647;return (s-1)/2147483646;};}
-  function paper(){
-    ctx.fillStyle='#F3ECDD'; ctx.fillRect(0,0,W,H);
-    const rnd=noise(7);
-    for(let i=0;i<9000;i++){
-      const a=rnd()*0.07;
-      ctx.fillStyle=rnd()>0.5?'rgba(90,70,40,'+a+')':'rgba(255,255,255,'+(a+0.05)+')';
-      ctx.fillRect(rnd()*W,rnd()*H,1.6,1.6);
-    }
-    // faint guilloche lines
-    ctx.save(); ctx.globalAlpha=0.07; ctx.strokeStyle='#8E0B1F'; ctx.lineWidth=1.2;
-    for(let k=0;k<14;k++){
-      ctx.beginPath();
-      for(let x=0;x<=W;x+=6){const y=H*0.55+Math.sin(x/38+k*0.45)*70+k*9; if(x===0)ctx.moveTo(x,y); else ctx.lineTo(x,y);}
-      ctx.stroke();
-    }
-    ctx.restore();
-  }
-  function barcode(x,y,w,h,seed){
-    const rnd=noise(seed); let cx=x;
-    ctx.fillStyle='#111';
-    while(cx<x+w){const bw=1.5+Math.floor(rnd()*5)*1.6; if(rnd()>0.42) ctx.fillRect(cx,y,bw,h); cx+=bw+1.5+rnd()*2;}
+  function sparkle(x,y,s,color){
+    ctx.save(); ctx.translate(x,y); ctx.beginPath();
+    const p=[[10,0],[12.2,7.8],[20,10],[12.2,12.2],[10,20],[7.8,12.2],[0,10],[7.8,7.8]];
+    p.forEach((q,i)=>{const X=(q[0]-10)/20*s, Y=(q[1]-10)/20*s; if(i===0)ctx.moveTo(X,Y); else ctx.lineTo(X,Y);});
+    ctx.closePath(); ctx.fillStyle=color; ctx.fill(); ctx.strokeStyle=INK; ctx.lineWidth=2.5; ctx.stroke(); ctx.restore();
   }
   function seal(cx,cy,R){
-    ctx.save(); ctx.translate(cx,cy);
-    ctx.fillStyle='#E66455'; ctx.beginPath(); ctx.arc(0,0,R,0,Math.PI*2); ctx.fill();
-    ctx.strokeStyle='#F3ECDD'; ctx.lineWidth=3; ctx.beginPath(); ctx.arc(0,0,R-7,0,Math.PI*2); ctx.stroke();
-    ctx.lineWidth=1.5; ctx.beginPath(); ctx.arc(0,0,R-13,0,Math.PI*2); ctx.stroke();
-    // ticks
-    for(let i=0;i<48;i++){const a=i/48*Math.PI*2; ctx.beginPath(); ctx.moveTo(Math.cos(a)*(R-14),Math.sin(a)*(R-14)); ctx.lineTo(Math.cos(a)*(R-19),Math.sin(a)*(R-19)); ctx.stroke();}
-    // circular text
-    ctx.fillStyle='#F8F8EE'; ctx.font='bold 15px "Special Elite", monospace'; ctx.textAlign='center'; ctx.textBaseline='middle';
-    const top='CONSPIRAPARTY  ·  FIELD OFFICE';
-    arcText(top, R-30, -Math.PI/2, false);
-    const bot='TRUST  NO  ONE  ·  EST. 2026';
-    arcText(bot, R-30, Math.PI/2, true);
-    // eye in triangle
-    ctx.strokeStyle='#F8F8EE'; ctx.lineWidth=3;
-    ctx.beginPath(); ctx.moveTo(0,-30); ctx.lineTo(30,22); ctx.lineTo(-30,22); ctx.closePath(); ctx.stroke();
-    ctx.beginPath(); ctx.ellipse(0,6,17,9,0,0,Math.PI*2); ctx.stroke();
-    ctx.fillStyle='#F8F8EE'; ctx.beginPath(); ctx.arc(0,6,5,0,Math.PI*2); ctx.fill();
-    // rays
-    ctx.lineWidth=1.5;
-    for(let i=0;i<8;i++){const a=-Math.PI/2+ (i-3.5)*0.28; if(Math.abs(i-3.5)<1) continue; ctx.beginPath(); ctx.moveTo(Math.cos(a)*36,6+Math.sin(a)*36); ctx.lineTo(Math.cos(a)*42,6+Math.sin(a)*42); ctx.stroke();}
+    ctx.save(); ctx.translate(cx,cy); ctx.rotate(-0.18);
+    ctx.fillStyle='#fff'; ctx.beginPath(); ctx.arc(0,0,R,0,Math.PI*2); ctx.fill();
+    ctx.strokeStyle=RED; ctx.lineWidth=5; ctx.beginPath(); ctx.arc(0,0,R,0,Math.PI*2); ctx.stroke();
+    ctx.lineWidth=2; ctx.beginPath(); ctx.arc(0,0,R-9,0,Math.PI*2); ctx.stroke();
+    ctx.fillStyle=RED; ctx.font=BOLD.replace('%s','15'); ctx.textAlign='center'; ctx.textBaseline='middle';
+    arcText('CONSPIRAPARTY  ·  FIELD OFFICE', R-24, -Math.PI/2, false);
+    arcText('PARTY  AGENT  ·  EST. 2026', R-24, Math.PI/2, true);
+    if(logo.complete && logo.naturalWidth){ const s=R*1.05; ctx.drawImage(logo,-s/2,-s/2+2,s,s); }
     ctx.restore();
   }
   function arcText(str, radius, centerAngle, bottom){
@@ -163,131 +137,113 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
   }
   function stamp(text,cx,cy,rot){
     ctx.save(); ctx.translate(cx,cy); ctx.rotate(rot);
-    ctx.font='bold 54px Anton, Impact, sans-serif'; ctx.textAlign='center'; ctx.textBaseline='middle';
-    const w=ctx.measureText(text).width+56;
-    ctx.globalAlpha=0.88;
-    ctx.strokeStyle='#E66455'; ctx.lineWidth=6; rr(-w/2,-44,w,88,8); ctx.stroke();
-    ctx.lineWidth=2; rr(-w/2+8,-36,w-16,72,5); ctx.stroke();
-    ctx.fillStyle='#E66455'; ctx.fillText(text,0,4);
-    // distress
-    ctx.globalCompositeOperation='destination-out';
-    const rnd=noise(99);
-    for(let i=0;i<160;i++){ctx.globalAlpha=0.35+rnd()*0.4; ctx.fillRect(-w/2+rnd()*w,-46+rnd()*92,2+rnd()*5,1+rnd()*3);}
+    ctx.font=BOLD.replace('%s','50'); ctx.textAlign='center'; ctx.textBaseline='middle';
+    const w=Math.max(ctx.measureText(text).width+70, 300);
+    ctx.fillStyle=SUN; rr(-w/2,-46,w,92,46); ctx.fill();
+    ctx.strokeStyle=INK; ctx.lineWidth=5; rr(-w/2,-46,w,92,46); ctx.stroke();
+    ctx.fillStyle=INK; ctx.fillText(text,0,3);
     ctx.restore();
   }
 
   function draw(){
-    paper();
+    ctx.fillStyle=CREAM; ctx.fillRect(0,0,W,H);
     // lanyard slot
-    ctx.fillStyle='#111'; rr(W/2-70,26,140,26,13); ctx.fill();
-    ctx.fillStyle='#F3ECDD'; rr(W/2-52,33,104,12,6); ctx.fill();
+    ctx.fillStyle='#fff'; rr(W/2-70,24,140,26,13); ctx.fill();
+    ctx.strokeStyle=INK; ctx.lineWidth=5; rr(W/2-70,24,140,26,13); ctx.stroke();
 
-    // outer card border
-    ctx.strokeStyle='#111'; ctx.lineWidth=10; rr(22,66,W-44,H-90,26); ctx.stroke();
-    ctx.lineWidth=2; rr(38,82,W-76,H-122,18); ctx.stroke();
-
+    // card
+    ctx.fillStyle='#fff'; rr(22,66,W-44,H-90,30); ctx.fill();
+    ctx.save(); rr(22,66,W-44,H-90,30); ctx.clip();
     // header band
-    ctx.save(); rr(38,82,W-76,H-122,18); ctx.clip();
-    ctx.fillStyle='#111'; ctx.fillRect(38,82,W-76,150);
-    ctx.fillStyle='#E66455'; ctx.fillRect(38,232,W-76,14);
-    // diagonal stripes on header edges
-    ctx.fillStyle='#E66455';
-    for(let i=0;i<6;i++){ctx.save(); ctx.translate(60+i*16,232); ctx.rotate(-0.6); ctx.fillRect(0,-150,7,150); ctx.restore();}
-    for(let i=0;i<6;i++){ctx.save(); ctx.translate(W-150+i*16,232); ctx.rotate(-0.6); ctx.fillRect(0,-150,7,150); ctx.restore();}
+    ctx.fillStyle=SKY; ctx.fillRect(22,66,W-44,190);
+    ctx.fillStyle=INK; ctx.fillRect(22,250,W-44,6);
+    // footer band
+    ctx.fillStyle=SUN; ctx.fillRect(22,1010,W-44,110);
+    ctx.fillStyle=INK; ctx.fillRect(22,1004,W-44,6);
     ctx.restore();
-    ctx.fillStyle='#F8F8EE'; ctx.font='78px Anton, Impact, sans-serif'; ctx.textAlign='center'; ctx.textBaseline='alphabetic';
-    ctx.fillText('AGENT ID', W/2, 172);
-    ctx.fillStyle='#F3ECDD'; ctx.font='20px "Special Elite", monospace';
-    ctx.fillText('FIELD OFFICE  ·  AUTHORIZED PERSONNEL ONLY', W/2, 212);
+    ctx.strokeStyle=INK; ctx.lineWidth=10; rr(22,66,W-44,H-90,30); ctx.stroke();
+
+    if(logo.complete && logo.naturalWidth) ctx.drawImage(logo,52,92,120,120);
+    ctx.fillStyle=INK; ctx.font=BOLD.replace('%s','76'); ctx.textAlign='center'; ctx.textBaseline='alphabetic';
+    ctx.fillText('AGENT ID', W/2+50, 172);
+    ctx.font=BOLD.replace('%s','19'); ctx.fillStyle=INK;
+    ctx.fillText('FIELD OFFICE  ·  AUTHORIZED PERSONNEL ONLY', W/2+50, 214);
+    sparkle(720,110,34,SUN); sparkle(70,222,22,'#fff');
 
     const name=(document.getElementById('agentName').value.trim()||'AGENT').toUpperCase();
     const rank=document.getElementById('agentRank').value.toUpperCase();
     const clear=document.getElementById('agentClearance').value.toUpperCase();
 
     // photo area
-    const px=78, py=290, pw=270, ph=330;
-    ctx.fillStyle='#e6dcc6'; ctx.fillRect(px,py,pw,ph);
+    const px=78, py=296, pw=270, ph=330;
+    ctx.save(); rr(px,py,pw,ph,18); ctx.clip();
+    ctx.fillStyle=CREAM; ctx.fillRect(px,py,pw,ph);
     if(photo){
       const r=Math.max(pw/photo.width, ph/photo.height);
       const sw=pw/r, sh=ph/r, sx=(photo.width-sw)/2, sy=(photo.height-sh)/2;
-      ctx.save(); ctx.beginPath(); ctx.rect(px,py,pw,ph); ctx.clip();
-      ctx.drawImage(photo,sx,sy,sw,sh,px,py,pw,ph); ctx.restore();
+      ctx.drawImage(photo,sx,sy,sw,sh,px,py,pw,ph);
     } else {
-      // silhouette
-      ctx.fillStyle='#b9ad95';
+      ctx.fillStyle=SKY;
       ctx.beginPath(); ctx.arc(px+pw/2, py+130, 62, 0, Math.PI*2); ctx.fill();
       ctx.beginPath(); ctx.moveTo(px+30, py+ph); ctx.quadraticCurveTo(px+pw/2, py+200, px+pw-30, py+ph); ctx.fill();
-      ctx.fillStyle='#6e6a63'; ctx.font='20px "Special Elite", monospace'; ctx.textAlign='center';
+      ctx.fillStyle=INK; ctx.font=BOLD.replace('%s','20'); ctx.textAlign='center';
       ctx.fillText('ADD PHOTO', px+pw/2, py+ph-18);
     }
-    ctx.strokeStyle='#111'; ctx.lineWidth=6; ctx.strokeRect(px,py,pw,ph);
-    ctx.lineWidth=2; ctx.strokeRect(px-8,py-8,pw+16,ph+16);
-    // photo corner marks
-    ctx.fillStyle='#E66455'; ctx.fillRect(px-8,py-8,26,8); ctx.fillRect(px-8,py-8,8,26);
+    ctx.restore();
+    ctx.strokeStyle=INK; ctx.lineWidth=6; rr(px,py,pw,ph,18); ctx.stroke();
 
     // details right of photo
     const dx=390;
     ctx.textAlign='left';
     const field=(label,value,y,color,size)=>{
-      ctx.fillStyle='#6e6a63'; ctx.font='20px "Special Elite", monospace'; ctx.fillText(label,dx,y);
-      ctx.fillStyle=color; ctx.font=size+'px Anton, Impact, sans-serif';
+      ctx.fillStyle=TEAL; ctx.font=BOLD.replace('%s','19'); ctx.fillText(label,dx,y);
+      ctx.fillStyle=color; ctx.font=BOLD.replace('%s',String(size));
       fitText(value,dx,y+46,330,size);
-      ctx.strokeStyle='#111'; ctx.lineWidth=2; ctx.beginPath(); ctx.moveTo(dx,y+60); ctx.lineTo(dx+330,y+60); ctx.stroke();
+      ctx.strokeStyle=INK; ctx.lineWidth=3; ctx.beginPath(); ctx.moveTo(dx,y+60); ctx.lineTo(dx+330,y+60); ctx.stroke();
     };
-    field('CODENAME', name, 312, '#111', 46);
-    field('RANK', rank, 410, '#E66455', 38);
-    field('AGENT NO.', agentNo(name), 500, '#111', 36);
-    ctx.fillStyle='#6e6a63'; ctx.font='20px "Special Elite", monospace'; ctx.fillText('STATUS', dx, 596);
-    ctx.fillStyle='#111'; ctx.font='30px Anton, Impact, sans-serif'; ctx.fillText('ACTIVE  ·  EYES OPEN', dx, 630);
+    field('CODENAME', name, 318, INK, 44);
+    field('RANK', rank, 416, RED, 36);
+    field('AGENT NO.', agentNo(name), 506, INK, 34);
+    ctx.fillStyle=TEAL; ctx.font=BOLD.replace('%s','19'); ctx.fillText('STATUS', dx, 600);
+    ctx.fillStyle=INK; ctx.font=BOLD.replace('%s','28'); ctx.fillText('ACTIVE  ·  EYES OPEN', dx, 634);
 
     // redacted strip
-    const ry=672;
-    ctx.fillStyle='#6e6a63'; ctx.font='20px "Special Elite", monospace'; ctx.fillText('REAL IDENTITY', 78, ry);
-    ctx.fillStyle='#111';
+    const ry=684;
+    ctx.fillStyle=TEAL; ctx.font=BOLD.replace('%s','19'); ctx.fillText('REAL IDENTITY', 78, ry);
+    ctx.fillStyle=INK;
     const blocks=[[250,150],[410,90],[510,120],[640,80]];
-    blocks.forEach(b=>ctx.fillRect(b[0],ry-24,b[1],32));
-    ctx.fillStyle='#F3ECDD'; ctx.font='16px "Special Elite", monospace';
-    ctx.fillText('REDACTED', 262, ry-2);
+    blocks.forEach(b=>{rr(b[0],ry-26,b[1],34,8); ctx.fill();});
+    ctx.fillStyle=CREAM; ctx.font=BOLD.replace('%s','16');
+    ctx.fillText('REDACTED', 262, ry-3);
 
-    // clearance stamp
-    stamp(clear, W/2, 790, -0.06);
+    // clearance pill
+    stamp(clear, W/2-60, 800, -0.05);
+    seal(660, 800, 80);
 
     // signature
     ctx.textAlign='left';
-    ctx.fillStyle='#6e6a63'; ctx.font='20px "Special Elite", monospace'; ctx.fillText('AGENT SIGNATURE', 78, 900);
-    ctx.strokeStyle='#111'; ctx.lineWidth=3; ctx.beginPath(); ctx.moveTo(78,960); ctx.lineTo(440,960); ctx.stroke();
-    // faux signature scribble based on name
+    ctx.fillStyle=TEAL; ctx.font=BOLD.replace('%s','18'); ctx.fillText('AGENT SIGNATURE', 78, 912);
+    ctx.strokeStyle=INK; ctx.lineWidth=3; ctx.beginPath(); ctx.moveTo(78,968); ctx.lineTo(440,968); ctx.stroke();
     ctx.save(); ctx.strokeStyle='#1d2a6b'; ctx.lineWidth=3; ctx.beginPath();
     const rnd=noise(name.length*31+name.charCodeAt(0));
-    let sx=92, sy=948; ctx.moveTo(sx,sy);
-    for(let i=0;i<9;i++){const nx=sx+28+rnd()*14; const ny=930+rnd()*26; ctx.quadraticCurveTo(sx+14, 920+rnd()*40, nx, ny); sx=nx;}
+    let sx=92, sy=956; ctx.moveTo(sx,sy);
+    for(let i=0;i<9;i++){const nx=sx+28+rnd()*14; const ny=938+rnd()*26; ctx.quadraticCurveTo(sx+14, 928+rnd()*40, nx, ny); sx=nx;}
     ctx.stroke(); ctx.restore();
-    ctx.fillStyle='#6e6a63'; ctx.font='18px "Special Elite", monospace'; ctx.fillText('ISSUED BY', 500, 900);
-    ctx.fillStyle='#111'; ctx.font='26px Anton, Impact, sans-serif'; ctx.fillText('THE COMMITTEE', 500, 934);
-    ctx.strokeStyle='#111'; ctx.lineWidth=3; ctx.beginPath(); ctx.moveTo(500,960); ctx.lineTo(722,960); ctx.stroke();
+    ctx.fillStyle=TEAL; ctx.font=BOLD.replace('%s','18'); ctx.fillText('ISSUED BY', 500, 912);
+    ctx.fillStyle=INK; ctx.font=BOLD.replace('%s','26'); ctx.fillText('THE COMMITTEE', 500, 946);
+    ctx.strokeStyle=INK; ctx.lineWidth=3; ctx.beginPath(); ctx.moveTo(500,968); ctx.lineTo(722,968); ctx.stroke();
 
-    // seal overlapping
-    seal(640, 790, 78);
-
-    // bottom band with barcode
-    ctx.save(); rr(38,82,W-76,H-122,18); ctx.clip();
-    ctx.fillStyle='#111'; ctx.fillRect(38,1000,W-76,112);
-    ctx.restore();
-    ctx.fillStyle='#fff'; ctx.fillRect(70,1016,400,62);
-    barcode(78,1022,384,50, 17+name.length);
-    ctx.fillStyle='#F8F8EE'; ctx.font='18px "Special Elite", monospace'; ctx.textAlign='left';
-    ctx.fillText(agentNo(name)+'  ·  '+clear, 78, 1100);
-    ctx.textAlign='right'; ctx.fillStyle='#F8F8EE'; ctx.font='30px Anton, Impact, sans-serif';
-    ctx.fillText('CONSPIRAPARTY.COM', W-72, 1056);
-    ctx.font='16px "Special Elite", monospace'; ctx.fillStyle='#F3ECDD';
-    ctx.fillText('ENTERTAINMENT USE ONLY', W-72, 1086);
-
-    // magnetic stripe hint
-    ctx.fillStyle='#2a2a2a'; ctx.fillRect(48,1130,W-96,0);
+    // footer
+    ctx.textAlign='left'; ctx.fillStyle=INK; ctx.font=BOLD.replace('%s','20');
+    ctx.fillText(agentNo(name)+'  ·  '+clear, 64, 1072);
+    ctx.textAlign='right'; ctx.fillStyle=INK; ctx.font=BOLD.replace('%s','30');
+    ctx.fillText('conspiraparty.com', W-64, 1062);
+    ctx.font=REG.replace('%s','16');
+    ctx.fillText('ENTERTAINMENT USE ONLY', W-64, 1092);
   }
   function fitText(text,x,y,maxW,size){
-    let s=size; ctx.font=s+'px Anton, Impact, sans-serif';
-    while(ctx.measureText(text).width>maxW && s>18){s-=2; ctx.font=s+'px Anton, Impact, sans-serif';}
+    let s=size; ctx.font=BOLD.replace('%s',String(s));
+    while(ctx.measureText(text).width>maxW && s>18){s-=2; ctx.font=BOLD.replace('%s',String(s));}
     ctx.fillText(text,x,y);
   }
   function agentNo(name){
@@ -308,6 +264,7 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
     draw(); const w=window.open(''); w.document.write('<img alt="Printable agent ID badge" src="'+canvas.toDataURL('image/png')+'" style="width:100%"/>'); w.document.close(); w.focus(); w.print();
   };
   if(document.fonts && document.fonts.ready){ document.fonts.ready.then(draw); }
+  Promise.all([document.fonts.load('700 40px Poppins'),document.fonts.load('40px Poppins')]).then(draw,draw);
   draw();
 })();
 

@@ -337,8 +337,8 @@ html body.theme-dark-dossier main section .gc-card .gc-stamp,html body.theme-dar
   });
 
   /* ---------- Canvas PNG renderer (1600x1000, pure client-side) ---------- */
-  var W=1600,H=1000,INK='#1a1a1a',RED='#E66455',PAPER='#FBF6EA';
-  var F={anton:'Anton, Impact, sans-serif',type:'"Special Elite", ui-monospace, monospace',pop:'Inter,system-ui,sans-serif'};
+  var W=1600,H=1000,INK='#1a1a1a',RED='#E66455',PAPER='#FEF6EC';
+  var F={anton:'Poppins, sans-serif',type:'Poppins, sans-serif',pop:'Poppins, sans-serif'};
   function font(weight,size,fam){return weight+' '+size+'px '+fam;}
   function wrap(ctx,text,maxW){
     var words=String(text).split(/\s+/),lines=[],line='';
@@ -358,18 +358,23 @@ html body.theme-dark-dossier main section .gc-card .gc-stamp,html body.theme-dar
     for(;;){ctx.font=font(weight,size,fam);lines=wrap(ctx,text,maxW);if(lines.length<=maxLines||size<=min)break;size-=2;}
     return {size:size,lines:lines.slice(0,maxLines)};
   }
+  function rr(ctx,x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
   function frame(ctx){
     ctx.fillStyle=PAPER;ctx.fillRect(0,0,W,H);
-    ctx.strokeStyle=INK;ctx.lineWidth=9;ctx.strokeRect(38,38,W-76,H-76);
-    ctx.lineWidth=3;ctx.strokeRect(56,56,W-112,H-112);
+    ctx.fillStyle='#FFFFFF';rr(ctx,38,38,W-76,H-76,36);ctx.fill();
+    ctx.strokeStyle=INK;ctx.lineWidth=9;rr(ctx,38,38,W-76,H-76,36);ctx.stroke();
+    ctx.save();rr(ctx,38,38,W-76,H-76,36);ctx.clip();
+    ctx.fillStyle='#65B5E4';ctx.fillRect(38,38,W-76,22);
+    ctx.fillStyle='#FED43B';ctx.fillRect(38,H-60,W-76,22);
+    ctx.restore();
   }
   function stamp(ctx,text,cx,cy,rot,size){
     ctx.save();ctx.translate(cx,cy);ctx.rotate(rot*Math.PI/180);
-    ctx.font=font('',size,F.type);
-    var tw=ctx.measureText(text).width, padX=22, padY=10, h=size+padY*2;
-    ctx.globalAlpha=.88;ctx.strokeStyle=RED;ctx.lineWidth=6;
-    ctx.strokeRect(-tw/2-padX,-h/2,tw+padX*2,h);
-    ctx.fillStyle=RED;ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.font=font('700',size,F.type);
+    var tw=ctx.measureText(text).width, padX=26, padY=12, h=size+padY*2;
+    ctx.fillStyle='#FED43B';rr(ctx,-tw/2-padX,-h/2,tw+padX*2,h,h/2);ctx.fill();
+    ctx.strokeStyle=INK;ctx.lineWidth=4;rr(ctx,-tw/2-padX,-h/2,tw+padX*2,h,h/2);ctx.stroke();
+    ctx.fillStyle=INK;ctx.textAlign='center';ctx.textBaseline='middle';
     ctx.fillText(text,0,2);ctx.restore();
   }
   function spaced(ctx,text,x,y,sp,align){
@@ -387,7 +392,7 @@ html body.theme-dark-dossier main section .gc-card .gc-stamp,html body.theme-dar
     spaced(ctx,'CONSPIRAPARTY FIELD OFFICE',92,112,3,'left');
     stamp(ctx,'CLASSIFIED',1340,160,-11,32);
     ctx.textAlign='center';
-    ctx.fillStyle=INK;ctx.font=font('',84,F.anton);
+    ctx.fillStyle=INK;ctx.font=font('700',84,F.anton);
     ctx.fillText('CLASSIFIED GIFT CERTIFICATE',W/2,272);
     ctx.fillStyle='#2b2723';ctx.font=font('600',30,F.pop);
     ctx.fillText('This certifies that',W/2,330);
@@ -439,8 +444,8 @@ html body.theme-dark-dossier main section .gc-card .gc-stamp,html body.theme-dar
     stamp(ctx,'TOP SECRET',W/2,156,-4,32);
     ctx.textAlign='center';
     var title=val('n-title','OPERATION: 2027 — NYE CONSPIRACY PARTY');
-    var tf=fitLines(ctx,title,1320,2,76,44,'',F.anton);
-    ctx.fillStyle=INK;ctx.font=font('',tf.size,F.anton);
+    var tf=fitLines(ctx,title,1320,2,76,44,'700',F.anton);
+    ctx.fillStyle=INK;ctx.font=font('700',tf.size,F.anton);
     tf.lines.forEach(function(l,i){ctx.fillText(l,W/2,280+i*(tf.size+6));});
     var y=tf.lines.length>1?392:362;
     var guest=val('n-guest','Agent ___');
@@ -471,8 +476,8 @@ html body.theme-dark-dossier main section .gc-card .gc-stamp,html body.theme-dar
   function fontsReady(){
     if(!document.fonts||!document.fonts.load) return Promise.resolve();
     return Promise.all([
-      document.fonts.load('100px Anton'),document.fonts.load('40px "Special Elite"'),
-      document.fonts.load('800 40px Inter'),document.fonts.load('600 30px Inter'),document.fonts.load('italic 600 28px Inter')
+      document.fonts.load('700 100px Poppins'),document.fonts.load('700 40px Poppins'),
+      document.fonts.load('800 40px Poppins'),document.fonts.load('600 30px Poppins'),document.fonts.load('italic 600 28px Poppins')
     ]).catch(function(){}).then(function(){return document.fonts.ready;});
   }
   function drawTo(canvas){

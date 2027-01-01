@@ -84,20 +84,28 @@ src="https://www.facebook.com/tr?id=741103192736588&ev=PageView&noscript=1"
 (function(){
   var c=document.getElementById('ecard'), x=c.getContext('2d');
   function draw(){
-    x.fillStyle='#F3ECDD'; x.fillRect(0,0,900,600);
-    x.strokeStyle='#111'; x.lineWidth=8; x.strokeRect(24,24,852,552);
-    x.fillStyle='#E66455'; x.fillRect(24,24,852,16);
-    x.fillStyle='#111'; x.font='64px Anton, Impact, sans-serif';
-    x.fillText('CLASSIFIED INVITE', 56, 140);
-    x.font='32px Inter, sans-serif';
-    x.fillText(document.getElementById('ec-name').value || 'Agent', 56, 240);
-    x.fillText(document.getElementById('ec-date').value || '', 56, 300);
-    x.font='28px "Special Elite", monospace';
-    x.fillText(document.getElementById('ec-line').value || '', 56, 380);
-    x.font='22px Inter, sans-serif';
-    x.fillText('conspiraparty.com', 56, 500);
+    var INK='#1A1A1A';
+    function rr(a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath();}
+    x.fillStyle='#FEF6EC'; x.fillRect(0,0,900,600);
+    x.fillStyle='#FFFFFF'; rr(24,24,852,552,32); x.fill();
+    x.save(); rr(24,24,852,552,32); x.clip();
+    x.fillStyle='#65B5E4'; x.fillRect(24,24,852,120);
+    x.fillStyle=INK; x.fillRect(24,144,852,6);
+    x.fillStyle='#FED43B'; x.fillRect(24,520,852,56);
+    x.fillStyle=INK; x.fillRect(24,514,852,6);
+    x.restore();
+    x.strokeStyle=INK; x.lineWidth=8; rr(24,24,852,552,32); x.stroke();
+    x.fillStyle=INK; x.font='700 60px Poppins, sans-serif';
+    x.fillText('CLASSIFIED INVITE', 60, 112);
+    x.font='600 32px Poppins, sans-serif';
+    x.fillText(document.getElementById('ec-name').value || 'Agent', 60, 240);
+    x.fillText(document.getElementById('ec-date').value || '', 60, 300);
+    x.font='500 28px Poppins, sans-serif';
+    x.fillText(document.getElementById('ec-line').value || '', 60, 380);
+    x.font='700 22px Poppins, sans-serif';
+    x.fillText('conspiraparty.com', 60, 556);
   }
-  document.fonts.load('64px Anton').then(draw, draw);
+  Promise.all([document.fonts.load('700 60px Poppins'),document.fonts.load('600 32px Poppins'),document.fonts.load('500 28px Poppins')]).then(draw, draw);
   ['ec-name','ec-date','ec-line'].forEach(function(id){document.getElementById(id).addEventListener('input', draw);});
   document.getElementById('ecard-form').addEventListener('submit', function(e){
     e.preventDefault(); draw();
