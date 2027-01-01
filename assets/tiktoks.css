@@ -10,9 +10,9 @@
 .tt-section h2{font-family:Poppins, sans-serif;font-weight:400;font-size:clamp(2rem,5vw,3.2rem);line-height:1;color:#1A1A1A !important;margin:0 0 6px;text-align:center;letter-spacing:.02em}
 .tt-section h2 .n{color:#167E87}
 .tt-blurb{text-align:center;max-width:720px;margin:0 auto 22px;color:#1A1A1A !important}
-.tt-grid{display:grid;gap:22px;grid-template-columns:1fr}
-@media(min-width:700px){.tt-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1080px){.tt-grid{grid-template-columns:repeat(3,1fr)}}
+.tt-grid{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:700px){.tt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1080px){.tt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .tt-card{background:#FFFFFF;color:#1A1A1A;border:3px solid #1A1A1A;box-shadow:6px 6px 0 #1A1A1A;padding:12px;display:flex;flex-direction:column;gap:10px;scroll-margin-top:90px}
 .tt-card:target{outline:4px solid #E66455;outline-offset:3px}
 .tt-card h3{margin:0;color:#1A1A1A !important;text-transform:none;font-family:Poppins, sans-serif;font-weight:800;font-size:1.05rem;line-height:1.3;text-shadow:none}
@@ -48,3 +48,14 @@ html body .hero h1{margin-left:auto !important;margin-right:auto !important;max-
 html body .hero .sub{margin-left:auto !important;margin-right:auto !important;text-align:center !important;max-width:780px}
 html body .hero .wrap.center > .stamp{display:inline-block !important;position:relative !important;inset:auto !important;margin:0 auto 18px !important;top:auto !important}
 html body .hero h1{margin-top:8px !important;padding-top:4px}
+
+/* Keep TikTok cards and embeds within the available page width */
+#tt-sections,.tt-section .wrap,.tt-promo{min-width:0;max-width:100%;box-sizing:border-box}
+#tt-sections .tt-grid{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+#tt-sections .tt-card{min-width:0;width:100%;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+#tt-sections .tt-card>*{min-width:0;max-width:100%}
+#tt-sections .tt-media{min-width:0;width:100%;max-width:100%;box-sizing:border-box}
+#tt-sections .tt-media blockquote.tiktok-embed{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box}
+#tt-sections .tt-media blockquote.tiktok-embed>section{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+#tt-sections .tt-media iframe{max-width:100%!important;min-width:0!important;box-sizing:border-box}
+#tt-sections .tt-share>*{max-width:100%;box-sizing:border-box}
