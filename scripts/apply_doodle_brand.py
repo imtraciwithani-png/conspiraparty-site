@@ -70,8 +70,32 @@ def bust(s):
   return re.sub(r'href=(["\'])([^"\']+)\1',href,tag)
  return re.sub(r'<link\b[^>]*>',link,s,flags=re.I)
 
+def add_letter_gang(f,s):
+ if 'cp-letter-gang-footer' in s:
+  return s
+ if '</head>' not in s or '</body>' not in s:
+  return s
+ fm=re.search(r'<footer(?:\s[^>]*)?>\s*<div\b[^>]*class=["\']wrap["\'][^>]*>',s,re.I)
+ attrs='alt="" aria-hidden="true"' if f=='index.html' else 'alt="Conspiraparty spelled out by doodle letter characters"'
+ strip=('<div class="cp-letter-gang cp-letter-gang-footer no-print"><picture>'
+        '<source srcset="/img/letter-gang/letter-gang-900.webp" type="image/webp">'
+        '<img src="/img/letter-gang/letter-gang-900.png" '+attrs+' width="900" height="107" loading="lazy" decoding="async">'
+        '</picture></div>')
+ if fm:
+  s=s[:fm.end()]+strip+'\n'+s[fm.end():]
+ elif f.startswith('weird-news/s/'):
+  footer='<footer class="cp-letter-gang-story-footer no-print">'+strip+'</footer>\n'
+  pos=s.rfind('<p class="bot-invite"')
+  if pos<s.rfind('</main>'):
+   pos=s.rfind('</body>')
+  s=s[:pos]+footer+s[pos:]
+ else:
+  return s
+ return s.replace('</head>','<link rel="stylesheet" href="/css/letter-gang.css?v=1"></head>',1)
+
+
 def transform_page(f,s):
- if 'data-brand="doodles"' in s:return s
+ if 'data-brand="doodles"' in s:return add_letter_gang(f,s)
  # Preserve every original link and existing content; only style and decorative artwork change.
  s=convert_html_styles(s)
  n=choose(f)
@@ -147,7 +171,7 @@ def transform_page(f,s):
  s=bust(s)
  # Meta and remaining CSS references to the old red.
  s=re.sub(r'#c8102e\b','#E66455',s,flags=re.I)
- return s
+ return add_letter_gang(f,s)
 
 
 if __name__ == "__main__":

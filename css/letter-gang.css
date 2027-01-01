@@ -1,0 +1,83 @@
+/* Conspiraparty Letter Gang */
+.cp-letter-gang {
+  display: block;
+  box-sizing: border-box;
+  margin: 0 auto 22px;
+  padding: 0;
+  text-align: center;
+  background: transparent;
+  line-height: 0;
+}
+.cp-letter-gang > picture { display: block; }
+html body .cp-letter-gang img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  object-fit: contain;
+}
+.cp-letter-gang-footer { width: 600px; max-width: 90%; }
+.cp-letter-gang-story-footer {
+  background: #FEF6EC;
+  padding: 20px 24px;
+  text-align: center;
+}
+.cp-letter-gang-story-footer .cp-letter-gang-footer { margin-bottom: 0; }
+
+html#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main #kit .v2-hero-copy .cp-letter-gang-hero {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto 20px;
+}
+.cp-letter-gang-hero img { aspect-ratio: 1600 / 190; }
+.cp-letter-gang-footer img { aspect-ratio: 900 / 107; }
+
+@media (min-width: 801px) {
+  html#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit {
+    grid-template-rows: auto auto;
+  }
+  html#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit::before {
+    content: "";
+    display: block !important;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    width: 100%;
+    aspect-ratio: 1600 / 190;
+  }
+  html#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit > .v2-hero-copy {
+    position: static !important;
+    grid-column: 1;
+    grid-row: 2;
+  }
+  html#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit > .pl-hero {
+    grid-column: 2;
+    grid-row: 2;
+  }
+  html#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main #kit .v2-hero-copy .cp-letter-gang-hero {
+    position: absolute;
+    top: 36px;
+    left: 44px;
+    right: 44px;
+    width: auto;
+    margin: 0;
+  }
+}
+@media (max-width: 800px) {
+  html#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main #kit .v2-hero-copy .cp-letter-gang-hero {
+    width: 90vw;
+    max-width: min(90vw, 100%);
+    margin: 0 auto 12px;
+    flex: none;
+  }
+  .cp-letter-gang-footer { width: 90vw; max-width: min(600px, 100%); margin-bottom: 18px; }
+}
+@media print {
+  .cp-letter-gang, .cp-letter-gang-story-footer { display: none !important; }
+}
