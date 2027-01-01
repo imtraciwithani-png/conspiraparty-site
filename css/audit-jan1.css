@@ -54,3 +54,23 @@ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[d
  html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit > .ca-hero-art {order:2 !important;}
  html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit {gap:14px !important;}
 }
+
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-review a,
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-kofi a,
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-more a {
+ display:inline !important;background:transparent !important;border:0 !important;
+ box-shadow:none !important;padding:0 !important;margin:0 !important;
+ min-height:0 !important;width:auto !important;border-radius:0 !important;
+ color:#1A1A1A !important;text-decoration:underline !important;font-size:inherit !important;
+ line-height:inherit !important;transform:none !important;
+}
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-review a::before,html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-review a::after,
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-kofi a::before,html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-kofi a::after,
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-more a::before,html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-more a::after {content:none !important;display:none !important;}
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main h2 {overflow-wrap:normal;}
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main #etsy-proof-strip .ca-rating {font:700 1.1rem/1.5 Poppins,Arial,sans-serif;color:#1A1A1A;text-align:center;}
+@media screen and (max-width:800px) {
+ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy p.ca-body {line-height:1.4 !important;margin-bottom:14px !important;}
+ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy h1 {font-size:1.95rem !important;}
+ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit {padding-top:12px !important;}
+}
