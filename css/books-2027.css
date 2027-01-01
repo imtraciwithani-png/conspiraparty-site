@@ -1,0 +1,31 @@
+/* 2027 doodle book covers */
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027 {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  background: transparent !important;
+  box-shadow: 0 5px 14px rgba(26,26,26,.16) !important;
+  margin: 0 auto !important;
+}
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[src="/img/books-2027/18-totally-not-paranoid-preppers-guide.webp"] { aspect-ratio: 800/1280 !important; }
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[src="/img/books-2027/22-things-that-dont-add-up.webp"] { aspect-ratio: 800/1208 !important; }
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[src="/img/books-2027/23-odd-occurrences-journal.webp"] { aspect-ratio: 800/1208 !important; }
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[src="/img/books-2027/24-ghost-hunting-field-notes.webp"] { aspect-ratio: 800/1208 !important; }
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[src="/img/books-2027/25-missing-sock-investigation-log.webp"] { aspect-ratio: 800/1208 !important; }
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[src="/img/books-2027/26-junior-agents-guide.webp"] { aspect-ratio: 800/1043 !important; }
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[src="/img/books-2027/28-suspicious-road-trip-guide.webp"] { aspect-ratio: 800/1043 !important; }
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[src="/img/books-2027/18-totally-not-paranoid-preppers-guide.webp"] { max-width: 340px !important; }
+html#hf-site#hf-site#hf-site:root body .cf-img img.cp-book-2027 { max-width: 210px !important; }
+
+html#hf-site#hf-site#hf-site:root body .card:has(> .badge) img.cp-book-2027 {
+  margin-top: 30px !important;
+}
+html#hf-site#hf-site#hf-site:root body img.cp-book-2027[style*="max-width:260px"] {
+  max-width: 260px !important;
+}
