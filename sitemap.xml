@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://conspiraparty.com/</loc><lastmod>2026-12-27</lastmod><image:image><image:loc>https://conspiraparty.com/img/kit-preview-2027/index-pin.jpg</image:loc></image:image></url>
+  <url><loc>https://conspiraparty.com/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://conspiraparty.com/img/kit-preview-2027/index-pin.jpg</image:loc></image:image></url>
   <url><loc>https://conspiraparty.com/12-days.html</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://conspiraparty.com/affiliates.html</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://conspiraparty.com/alien-gender-reveal-party-ideas.html</loc><lastmod>2026-10-26</lastmod><image:image><image:loc>https://conspiraparty.com/assets/pins/alien-gender-reveal-party-ideas-pin.jpg</image:loc></image:image></url>
@@ -267,7 +267,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <url><loc>https://conspiraparty.com/party-kits.html</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://conspiraparty.com/party-kits.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://conspiraparty.com/party-supplies.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://conspiraparty.com/case-files.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://conspiraparty.com/gift-shop.html</loc><lastmod>2026-11-11</lastmod></url>
@@ -347,4 +347,5 @@
     <priority>0.7</priority>
   </url>
   <url><loc>https://conspiraparty.com/anons.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://conspiraparty.com/meme-maker.html</loc></url>
 </urlset>
