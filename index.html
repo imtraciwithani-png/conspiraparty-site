@@ -100,17 +100,15 @@ html body.theme-dark-dossier .v2-hero .dd-hero-links{font-size:.95rem}
 <link rel="stylesheet" href="assets/dark-dossier.css?v=doodles-v2">
 <link rel="stylesheet" href="/assets/funnel-fixes.css?v=doodles-v2">
 <style>
-/* NYE sprint promo strip (Dec 28-31, 2026 MT, auto-expires) */
-.nye-promo{background:#FEF6EC;color:#1A1A1A;border-bottom:4px solid #E66455;font-family:Poppins, sans-serif;font-weight:700;font-size:.98rem;line-height:1.4}
-.nye-promo[hidden]{display:none !important}
-.nye-promo .wrap{max-width:1040px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center;text-align:center}
-.nye-promo,.nye-promo span{color:#1A1A1A}
-.nye-promo a{color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A;text-decoration:underline;text-underline-offset:3px}
-.nye-promo a.nye-promo-cta{color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A;background:#FEF6EC;border-bottom:3px solid #E66455;text-decoration:none;padding:6px 12px;border-radius:3px;display:inline-flex;align-items:center;min-height:40px}
+/* Evergreen Party Kit promo */
+html:root body.cp-home #partykit-promo,html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand].cp-home #partykit-promo{background:#65B5E4!important;color:#1A1A1A!important;border-bottom:2px solid #1A1A1A!important;font-family:Poppins,sans-serif!important;text-align:center!important;padding:0!important;margin:0!important}
+html:root body.cp-home #partykit-promo a.partykit-promo-link,html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand].cp-home #partykit-promo a.partykit-promo-link{display:block!important;max-width:1040px;margin:0 auto;padding:9px 14px!important;font:600 .88rem/1.35 Poppins,sans-serif!important;color:#1A1A1A!important;-webkit-text-fill-color:#1A1A1A!important;text-decoration:none!important;text-shadow:none!important;text-transform:none!important}
+html:root body.cp-home #partykit-promo a.partykit-promo-link span,html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand].cp-home #partykit-promo a.partykit-promo-link span{color:#1A1A1A!important;-webkit-text-fill-color:#1A1A1A!important;font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+html:root body.cp-home #partykit-promo a:focus-visible{outline:3px solid #1A1A1A;outline-offset:-4px}
+@media print{html:root body.cp-home #partykit-promo{display:none!important}}
 </style>
-<style>.nye-season-dup[hidden]{display:none !important}</style>
 <style>
-/* Temporary NYE hero callout (Dec 28-31, 2026 MT, auto-expires Jan 1, 2027 MT; ?nye-preview=1 forces it on) */
+/* January hero callout styles */
 .nye-hero-callout{background:#FEF6EC;border-bottom:4px solid #E66455;text-align:center;padding:12px 16px}
 .nye-hero-callout[hidden]{display:none !important}
 html body.theme-dark-dossier .nye-hero-callout a.nye-hero-callout-link{display:inline-block;font-family:Poppins, sans-serif;font-size:clamp(1.35rem,3vw,2.1rem);line-height:1.1;letter-spacing:.02em;text-transform:uppercase;color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A;text-decoration:none}
@@ -145,11 +143,10 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main #kit .v2-hero-
 <header class="top"><div class="bar"><a class="logo" href="/"><img alt="Conspiraparty.com – Top Secret Party Kit" height="150" src="/img/brand/eye-wordmark.png" width="632"/></a>
 <button aria-controls="nav" aria-expanded="false" class="menu-btn">Menu</button></div>
 <nav class="main" id="nav" aria-label="Main"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="free-printables.html">Freebies</a></li><li class="nav-memes"><a href="memes.html">Memes <span class="nav-new">NEW</span></a></li><li class="nav-tiktoks"><a href="tiktoks.html">TikToks</a></li><li><a href="#signup">Email Signup</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Dump</a></li><li><a href="meme-maker.html">Meme Maker</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li><a href="start-here.html">Start Here</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="new-years-eve-party-games.html">NYE Games</a></li><li><a href="conspiracy-gifts.html">Conspiracy Gifts</a></li><li><a href="weird-year-in-review-2026.html">Weird Year 2026</a></li></ul></nav></header>
-<div class="nye-promo" id="nye-promo" hidden><div class="wrap"><span>Ringing in 2027? Free prediction cards: <a href="free-new-year-prediction-cards.html">grab them here</a>. Want the whole night?</span><a class="nye-promo-cta" href="https://ko-fi.com/s/40c34c047d?ref=site" rel="noopener sponsored" target="_blank">NYE Conspiracy Party Kit &middot; $6.99</a></div></div>
+<aside id="partykit-promo" aria-label="Party Kit promotion" class="no-print"><a class="partykit-promo-link" href="https://www.etsy.com/listing/4652267519" target="_blank" rel="noopener sponsored">Game night, birthdays, or just because: 84 pages of party fun. <span>Party Kit on Etsy &middot; $12.99 &rarr;</span></a></aside>
 
 <main id="main">
 
-<div class="nye-hero-callout" id="nye-hero-callout" hidden><a class="nye-hero-callout-link" href="https://www.etsy.com/listing/4652267519?ref=site" rel="noopener sponsored" target="_blank">Hosting New Year's Eve? Print the whole party in 10 minutes <span class="nye-hero-price">&mdash; $12.99</span></a></div>
 <!-- Temporary January hero callout (Jan 1-31, 2027 MT, auto-expires Feb 1, 2027 MT; shown by the date script below) -->
 <div class="nye-hero-callout" id="jan-hero-callout" hidden><a class="nye-hero-callout-link" href="https://ko-fi.com/s/9e01724bfc?ref=site" rel="noopener sponsored" target="_blank">January's cure: a PowerPoint Night. 3 ready-made decks <span class="nye-hero-price">&mdash; $9.99</span></a></div>
 <section class="v2-hero" id="kit">
@@ -166,7 +163,7 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main #kit .v2-hero-
 
 
 <p class="dd-hero-links"><a href="party-kits.html">More kits</a></p>
-<p class="dd-hero-xmas dd-hero-season"><span class="nye-season-dup" id="nye-season-dup">Ringing in 2027? <a href="https://ko-fi.com/s/40c34c047d?ref=site" rel="noopener sponsored" target="_blank">New Year's Eve Conspiracy Party Kit, $6.99</a> &middot; </span>Planning Galentine's? <a href="valentines-conspiracy-party.html">Valentine's Conspiracy Party</a></p>
+<p class="dd-hero-xmas dd-hero-season">Planning Galentine's? <a href="valentines-conspiracy-party.html">Valentine's Conspiracy Party</a></p>
 </div>
 </section>
 <section class="hf-cast no-print" aria-labelledby="hf-cast-title"><div class="hf-cast-inner"><p class="hf-label">The usual suspects</p><h2 id="hf-cast-title">Meet the party.</h2><div class="hf-cast-grid"><figure><img class="hf-art" src="/assets/doodle/v2/agent.webp" alt="" aria-hidden="true" width="553" height="760" loading="lazy" decoding="async"><figcaption>Agent Shh</figcaption></figure><figure><img class="hf-art" src="/assets/doodle/v2/pigeon.webp" alt="" aria-hidden="true" width="588" height="760" loading="lazy" decoding="async"><figcaption>Agent Coo</figcaption></figure><figure><img class="hf-art" src="/assets/doodle/v2/bigfoot.webp" alt="" aria-hidden="true" width="549" height="760" loading="lazy" decoding="async"><figcaption>Boogie Bigfoot</figcaption></figure><figure><img class="hf-art" src="/assets/doodle/v2/alien.webp" alt="" aria-hidden="true" width="554" height="760" loading="lazy" decoding="async"><figcaption>Beam</figcaption></figure><figure><img class="hf-art" src="/assets/doodle/v2/cat.webp" alt="" aria-hidden="true" width="600" height="753" loading="lazy" decoding="async"><figcaption>Agent Mittens</figcaption></figure><figure><img class="hf-art" src="/assets/doodle/v2/lizard.webp" alt="" aria-hidden="true" width="535" height="760" loading="lazy" decoding="async"><figcaption>Larry the Lizard</figcaption></figure><figure><img class="hf-art" src="/assets/doodle/v2/mothman.webp" alt="" aria-hidden="true" width="600" height="757" loading="lazy" decoding="async"><figcaption>Mothy</figcaption></figure><figure><img class="hf-art" src="/assets/doodle/v2/red-string.webp" alt="" aria-hidden="true" width="476" height="760" loading="lazy" decoding="async"><figcaption>Ruby Strings</figcaption></figure></div></div></section>
@@ -347,11 +344,10 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main #kit .v2-hero-
 <script defer="" src="assets/printify-tees.js"></script><script defer src="assets/share.js"></script><script defer src="/assets/funnel-tracking.js?v=20261227"></script>
 <script data-goatcounter="https://conspiraparty.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-/* Show the NYE promo strip only Dec 28-31, 2026 in Mountain Time; hidden otherwise (and if JS is off). ?nye-preview=1 forces it on for review. */
-(function(){var bar=document.getElementById("nye-promo");if(!bar)return;try{
+/* January PowerPoint Night callout date check */
+(function(){try{
 var p={};new Intl.DateTimeFormat("en-US",{timeZone:"America/Denver",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
-var day=p.year+"-"+p.month+"-"+p.day;var preview=/[?&]nye-preview=1/.test(location.search);
-if(preview||(day>="2026-12-28"&&day<="2026-12-31")){var hc=document.getElementById("nye-hero-callout");if(hc)hc.hidden=false;bar.hidden=false;var dup=document.getElementById("nye-season-dup");if(dup)dup.hidden=true;}
+var day=p.year+"-"+p.month+"-"+p.day;
 /* January PowerPoint Night 3-Pack hero callout: show Jan 1-31, 2027 MT only. */
 var jc=document.getElementById("jan-hero-callout");if(jc&&day>="2027-01-01"&&day<="2027-01-31")jc.hidden=false;}catch(e){}})();
 </script>
