@@ -198,13 +198,3 @@ html body .home-signup form.home-email .notice{flex:1 1 100%}
   html body .home-signup form.home-email > div{flex:1 1 100%}
   html body .home-signup form.home-email button.btn{flex:1 1 100%;width:100%}
 }
-
-/* Free Booth Props card: keep the badge off the drawn "Photo Booth Props" title */
-html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] #free-booth-props img.card-stamp{
-  top:56% !important;
-  bottom:auto !important;
-  right:14px !important;
-  width:62px !important;
-  height:62px !important;
-  max-width:62px !important;
-}
