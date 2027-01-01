@@ -101,6 +101,64 @@
   document.addEventListener('click',onClick,true);
   document.addEventListener('auxclick',onClick,true);
 
+  var pptProducts=['powerpoint-night','deck-6pack','deck-3pack','powerpoint-invite'];
+  var deckIds=['d38774aa9a','9f66658fb3','3dbb8484ab','ee06b3b250','5c585f31bd','1d46d2f55d','b4f63cbaaa'];
+  function engagement(name,title){
+    record({path:name,title:title+' / '+location.pathname,event:true});
+  }
+  function engagementClick(e){
+    if(e.type==='auxclick'&&e.button!==1)return;
+    if(e.type==='click'&&e.button!==0)return;
+    var t=e.target;
+    if(t&&t.nodeType!==1)t=t.parentElement;
+    var a=t&&t.closest?t.closest('a[href]'):null;
+    if(!a)return;
+    var href=a.getAttribute('href'),u;
+    try{u=new URL(href,location.href);}catch(_){return;}
+    var c=classify(href);
+    if(c){
+      if(c.store==='kofi'&&c.product==='partykit')engagement('kofi-kit-click','Ko-fi Party Kit click');
+      var deck=deckIds.some(function(id){return u.pathname.split('/').indexOf(id)!==-1;});
+      if((c.store==='kofi'||c.store==='etsy')&&(pptProducts.indexOf(c.product)!==-1||deck))
+        engagement('powerpoint-purchase-click','PowerPoint purchase click');
+      return;
+    }
+    var same=u.origin===location.origin||u.hostname==='conspiraparty.com'||u.hostname==='www.conspiraparty.com';
+    if(!same)return;
+    if(u.hash&&(/^#peek-.+/.test(u.hash)||u.hash==='#peek')){
+      engagement('kit-preview-open','Party Kit preview opened');
+      return;
+    }
+    if(/^\/img\/kit-preview-2027\/.+-large\./.test(u.pathname)||a.closest('.peek-grid')){
+      engagement('kit-preview-open','Party Kit preview opened');
+      return;
+    }
+    var file=/\.(pdf|pptx|zip|png|jpe?g|webp)$/i.test(u.pathname);
+    if(a.hasAttribute('download')||(file&&(/\.(pdf|pptx)$/i.test(u.pathname)||/\/(free|downloads|printables|wallpapers)\//.test(u.pathname)))){
+      engagement('freebie-download','Freebie download click: '+u.pathname.split('/').pop());
+      return;
+    }
+    if(/\/free-[a-z0-9-]+\.html$/i.test(u.pathname)||/\/free-printables\.html$/i.test(u.pathname)){
+      // Visiting a free printable page is navigation, not a download.
+      return;
+    }
+  }
+  document.addEventListener('click',engagementClick,true);
+  document.addEventListener('auxclick',engagementClick,true);
+  document.addEventListener('submit',function(e){
+    var f=e.target;
+    if(!f||!f.matches||!f.action||f.action.indexOf('api.web3forms.com')===-1)return;
+    var honey=f.querySelector('[name=botcheck]');
+    if(honey&&honey.checked)return;
+    if(f.checkValidity&&!f.checkValidity())return;
+    var subject=f.querySelector('[name=subject]');
+    var bonus=f.querySelector('[name=bonus]');
+    var description=(f.id||'')+' '+(subject?subject.value:'')+' '+(bonus?bonus.value:'');
+    if(/mini[ -]?kit/i.test(description)||f.closest('#signup')&&f.classList.contains('home-email')){
+      engagement('mini-kit-signup-submit','Mini kit signup submitted');
+    }
+  },true);
+
   function init(){
     var boxes=document.querySelectorAll('[data-cv-trigger]');
     boxes.forEach(function(box){
