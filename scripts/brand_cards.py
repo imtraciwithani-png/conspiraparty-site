@@ -75,7 +75,7 @@ def paste_art(canvas, path, box):
 def brand(canvas, x=54, y=38, size=66):
     eye = Image.open(ROOT / "img/brand/eye-110.png").convert("RGBA").resize((size, size), Image.Resampling.LANCZOS)
     canvas.alpha_composite(eye, (x, y))
-    ImageDraw.Draw(canvas).text((x + size + 14, y + size / 2), "Conspiraparty", font=font(round(size * .48)), fill=INK, anchor="lm")
+    ImageDraw.Draw(canvas).text((x + size + 14, y + size / 2), "ConspiraParty™", font=font(round(size * .48)), fill=INK, anchor="lm")
 
 def render_card(title, art, subtitle="", size=(1200, 630), accent="#A9D6F2", footer="conspiraparty.com"):
     w, h = size

@@ -132,7 +132,7 @@ def page(title, desc, slug, current, body, extra_js=''):
 <link rel="stylesheet" href="assets/beginner-hub.css">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="bar"><a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
+<header class="top"><div class="bar"><a class="logo" href="index.html"><img src="/img/brand/eye-wordmark.png" alt="Conspiraparty.com – Top Secret Party Kit" width="632" height="150"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 {nav(current)}</header>
 <main id="main">
@@ -625,7 +625,7 @@ join_html = f'''<!doctype html>
 <link rel="stylesheet" href="assets/beginner-hub.css">
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="bar"><a class="logo" href="index.html"><img src="assets/img/logo.png" alt="Conspiraparty.com – Top Secret Party Kit" width="220" height="70"></a>
+<header class="top"><div class="bar"><a class="logo" href="index.html"><img src="/img/brand/eye-wordmark.png" alt="Conspiraparty.com – Top Secret Party Kit" width="632" height="150"></a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 {nav('join-the-agency.html')}</header>
 <main id="main">{join_body}</main>

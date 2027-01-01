@@ -45,7 +45,7 @@ def art(n,cls,prefix='/',eager=False):
  return f'<img class="{cls}" src="{prefix}assets/doodle/v2/{n}.webp" alt="" aria-hidden="true" width="{w}" height="{h}" {load} decoding="async">'
 
 def wordmark():
- return '<img src="/img/brand/eye-wordmark.png" alt="Conspiraparty" width="617" height="150">'
+ return '<img src="/img/brand/eye-wordmark.png" alt="Conspiraparty" width="632" height="150">'
 
 def intro(f,n):
  q=is_q(f)
@@ -102,7 +102,7 @@ def update_brand_identity(s):
   if not re.search(r'\bsrc=["\'][^"\']*assets/doodle/v2/wordmark\.png(?:\?[^"\']*)?["\']',t):
    return t
   t=re.sub(r'\bsrc=(["\']).*?\1','src="/img/brand/eye-wordmark.png"',t)
-  t=re.sub(r'\bwidth=(["\']).*?\1','width="617"',t)
+  t=re.sub(r'\bwidth=(["\']).*?\1','width="632"',t)
   t=re.sub(r'\bheight=(["\']).*?\1','height="150"',t)
   return t
  s=re.sub(r'<img\b[^>]*>',image,s,flags=re.I)
