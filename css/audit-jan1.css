@@ -47,3 +47,10 @@ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[d
  html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit > .ca-hero-art {max-width:600px;align-self:center;}
  html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit .v2-hero-copy .ca-secondary {gap:12px 16px;}
 }
+
+@media(max-width:800px) {
+ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit > .cp-letter-gang-hero {order:0 !important;max-width:300px !important;}
+ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit > .v2-hero-copy {order:1 !important;}
+ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit > .ca-hero-art {order:2 !important;}
+ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit {gap:14px !important;}
+}
