@@ -773,13 +773,13 @@ def render_html(items: list[dict], generated_at: str) -> str:
 <meta property="og:description" content="Weird news with skeptic Conspiraparty takes. Roast the spin. Bring snacks.">
 <meta property="og:url" content="https://conspiraparty.com/weird-news.html">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://conspiraparty.com/assets/og/index.jpg">
+<meta property="og:image" content="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Weird News | Conspiraparty">
 <meta name="twitter:description" content="Weird news. Skeptic takes. Updated automatically.">
-<meta name="twitter:image" content="https://conspiraparty.com/assets/og/index.jpg">
+<meta name="twitter:image" content="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">

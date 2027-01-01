@@ -63,11 +63,11 @@ def page(slug, title, desc, body, strip_idx=0, extra_head="", path_prefix=""):
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{share_url}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://conspiraparty.com/assets/og/index.jpg">
+<meta property="og:image" content="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{title} | Conspiraparty">
 <meta name="twitter:description" content="{desc}">
-<meta name="twitter:image" content="https://conspiraparty.com/assets/og/index.jpg">
+<meta name="twitter:image" content="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="{css_prefix}assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="{css_prefix}assets/img/apple-touch-icon.png">
@@ -82,7 +82,7 @@ def page(slug, title, desc, body, strip_idx=0, extra_head="", path_prefix=""):
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button></div>
 <nav class="main" id="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="party-kits.html">Party Kits</a></li><li><a href="case-files.html">Case Files</a></li><li><a href="memes.html">Meme Lab</a></li><li><a href="gift-guide.html">Gift Guide</a></li><li><a href="leak-it.html">Share</a></li><li class="nav-more"><details><summary>More</summary><ul><li><a href="friends-of-the-committee.html">Friends of the Committee</a></li><li><a href="start-here.html">Start Here</a></li><li><a href="quiz.html">Which Conspiracy Are You?</a></li><li><a href="quiz-cryptid.html">Which Cryptid Are You?</a></li><li><a href="quiz-theorist.html">Theorist Quiz</a></li><li><a href="theory-generator.html">Theory Generator</a></li><li><a href="supply-drop.html">Supply Drop</a></li><li><a href="field-guides.html">Field Guides</a></li><li><a href="shorts.html">Videos</a></li><li><a href="blog/index.html">Rabbit Holes Blog</a></li></ul></details></li></ul><ul class="occasion-nav"><li><a href="thanksgiving-host.html">Thanksgiving</a></li><li><a href="friendsgiving-games.html">Friendsgiving Games</a></li></ul></nav></header>
 <main id="main">
-{body.replace('__STRIP__', strip).replace('__SHARE__', f'''<div class="share-box page-share" data-share-url="{share_url}" data-share-text="{title} — via conspiraparty.com" data-share-image="https://conspiraparty.com/assets/og/index.jpg"><button class="btn sm share-native" data-share type="button">Share this</button><div class="share-links" hidden><a class="btn sm" href="https://x.com/intent/post?text={title.replace(' ', '%20')}%20%E2%80%94%20via%20conspiraparty.com&amp;url={share_url.replace(':','%3A').replace('/','%2F')}" rel="noopener noreferrer" target="_blank">X</a><button class="btn sm share-copy" data-copy type="button">Copy link</button></div></div>''')}
+{body.replace('__STRIP__', strip).replace('__SHARE__', f'''<div class="share-box page-share" data-share-url="{share_url}" data-share-text="{title} — via conspiraparty.com" data-share-image="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg"><button class="btn sm share-native" data-share type="button">Share this</button><div class="share-links" hidden><a class="btn sm" href="https://x.com/intent/post?text={title.replace(' ', '%20')}%20%E2%80%94%20via%20conspiraparty.com&amp;url={share_url.replace(':','%3A').replace('/','%2F')}" rel="noopener noreferrer" target="_blank">X</a><button class="btn sm share-copy" data-copy type="button">Copy link</button></div></div>''')}
 </main>
 {FOOT.replace('assets/', css_prefix + 'assets/').replace('href="', 'href="' + css_prefix) if False else FOOT}
 """
@@ -385,7 +385,7 @@ html = f"""<!doctype html>
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{share_url}">
 <meta property="og:type" content="article">
-<meta property="og:image" content="https://conspiraparty.com/assets/og/index.jpg">
+<meta property="og:image" content="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="../assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">

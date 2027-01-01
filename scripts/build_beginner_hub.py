@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def esc(s):
     return html.escape(s, quote=True)
 
-def share_box(url, text, image='https://conspiraparty.com/assets/og/index.jpg', cls='page-share'):
+def share_box(url, text, image='https://conspiraparty.com/img/kit-preview-2027/og-index.jpg', cls='page-share'):
     u = esc(url); t = esc(text); i = esc(image)
     qx = urllib.parse.quote(text); qu = urllib.parse.quote(url); qi = urllib.parse.quote(image)
     return (
@@ -118,11 +118,11 @@ def page(title, desc, slug, current, body, extra_js=''):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://conspiraparty.com/assets/og/index.jpg">
+<meta property="og:image" content="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)} | Conspiraparty">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="https://conspiraparty.com/assets/og/index.jpg">
+<meta name="twitter:image" content="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -151,7 +151,7 @@ quiz_js = r'''
 <script>
 (function(){
   var R = {
-    foil: {t:'The Tin Foil Couture Agent', d:'You dress for the job you want: antenna included. Every party needs a lookout.', u:'https://ko-fi.com/s/e35cf6ce46', e:'https://www.etsy.com/listing/4652267519', p:'Conspiraparty Party Kit', i:'assets/img/party-kit-hero.webp'},
+    foil: {t:'The Tin Foil Couture Agent', d:'You dress for the job you want: antenna included. Every party needs a lookout.', u:'https://ko-fi.com/s/e35cf6ce46', e:'https://www.etsy.com/listing/4652267519', p:'Conspiraparty Party Kit', i:'/img/kit-preview-2027/party-kit-hero.webp'},
     alien: {t:'The Friendly Abductee', d:'You waved at the lights. They waved back. Probably. You keep snacks for the mothership.', u:'https://ko-fi.com/s/af602f09e4', e:'https://www.etsy.com/listing/4652309303', p:'The Truth Is Out There alien kit', i:'assets/img/alien-kit.jpg'},
     leak: {t:'The Cheerful Leaker', d:'Secrets last about 12 seconds around you. Group chats fear your screenshots.', u:'https://ko-fi.com/s/48c4007b56', e:'https://www.etsy.com/listing/4652264278', p:'Who Leaked the Files? party game', i:'assets/img/wltf-01-kit-cover.webp'},
     bigfoot: {t:'The Trail-Cam Romantic', d:'You believe in blurry things and clean hiking boots. Forests whisper; you take notes.', u:'https://www.etsy.com/listing/4652279236', p:'Junior Cryptid Scout Birthday kit', i:'assets/img/cryptid-scout-kit.webp'},
@@ -614,7 +614,7 @@ join_html = f'''<!doctype html>
 <meta property="og:description" content="Join the Shadow Party Committee and get a free Top Secret Agent ID Badge printable.">
 <meta property="og:url" content="https://conspiraparty.com/join-the-agency.html">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://conspiraparty.com/assets/og/index.jpg">
+<meta property="og:image" content="https://conspiraparty.com/img/kit-preview-2027/og-index.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
