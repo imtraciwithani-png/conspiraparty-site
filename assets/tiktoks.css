@@ -52,10 +52,12 @@ html body .hero h1{margin-top:8px !important;padding-top:4px}
 /* Keep TikTok cards and embeds within the available page width */
 #tt-sections,.tt-section .wrap,.tt-promo{min-width:0;max-width:100%;box-sizing:border-box}
 #tt-sections .tt-grid{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
-#tt-sections .tt-card{min-width:0;width:100%;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
+#tt-sections .tt-card{min-width:0;width:100%;max-width:100%;box-sizing:border-box;overflow-wrap:break-word}
 #tt-sections .tt-card>*{min-width:0;max-width:100%}
 #tt-sections .tt-media{min-width:0;width:100%;max-width:100%;box-sizing:border-box}
 #tt-sections .tt-media blockquote.tiktok-embed{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box}
 #tt-sections .tt-media blockquote.tiktok-embed>section{min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
 #tt-sections .tt-media iframe{max-width:100%!important;min-width:0!important;box-sizing:border-box}
 #tt-sections .tt-share>*{max-width:100%;box-sizing:border-box}
+#tt-sections .tt-meta a{white-space:normal;overflow-wrap:anywhere}
+#tt-sections .tt-meta a[href*="/video/"]{white-space:nowrap;overflow-wrap:normal}
