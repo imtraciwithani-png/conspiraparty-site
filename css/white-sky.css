@@ -9,12 +9,10 @@ html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-
 main [data-cp-band],main [data-cp-note]{background-color:#FFFFFF!important}
 }
 
-/* Homepage hero doodle pattern with a solid text box (Jan 1, 2027) */
+/* Homepage hero with a white interior and a solid text box (Jan 1, 2027) */
 html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit, html body section.v2-hero#kit{
   background-color:#FFFFFF !important;
-  background-image:url("/img/brand/doodle-pattern.svg") !important;
-  background-size:240px 240px !important;
-  background-repeat:repeat !important;
+  background-image:none !important;
 }
 html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main > section#kit > div.v2-hero-copy{
   box-sizing:border-box !important;
