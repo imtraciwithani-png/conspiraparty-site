@@ -1,12 +1,12 @@
 /* Trending Conspiracy TikToks page */
 .tt-updated{font-family:Poppins, sans-serif;letter-spacing:.06em;color:#1A1A1A !important;margin:14px 0 0}
 .tt-jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 0}
-.tt-jump a{background:#FEF6EC;color:#1A1A1A !important;border:2px solid #1A1A1A;padding:7px 13px;font-family:Poppins, sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none !important;font-size:.95rem}
+.tt-jump a{background:#FFFFFF;color:#1A1A1A !important;border:2px solid #1A1A1A;padding:7px 13px;font-family:Poppins, sans-serif;letter-spacing:.04em;text-transform:uppercase;text-decoration:none !important;font-size:.95rem}
 .tt-jump a:hover,.tt-jump a:focus{background:#E66455;border-color:#1A1A1A}
-.tt-note{max-width:860px;margin:0 auto 8px;background:#FEF6EC;color:#1A1A1A !important;border-left:5px solid #E66455;padding:12px 16px;font-weight:600;line-height:1.5}
+.tt-note{max-width:860px;margin:0 auto 8px;background:#FFFFFF;color:#1A1A1A !important;border-left:5px solid #E66455;padding:12px 16px;font-weight:600;line-height:1.5}
 .tt-note a{color:#167E87 !important;text-decoration:underline}
 .tt-section{padding:34px 0 10px}
-.tt-section:nth-of-type(even){background:#FEF6EC}
+.tt-section:nth-of-type(even){background:#FFFFFF}
 .tt-section h2{font-family:Poppins, sans-serif;font-weight:400;font-size:clamp(2rem,5vw,3.2rem);line-height:1;color:#1A1A1A !important;margin:0 0 6px;text-align:center;letter-spacing:.02em}
 .tt-section h2 .n{color:#167E87}
 .tt-blurb{text-align:center;max-width:720px;margin:0 auto 22px;color:#1A1A1A !important}
@@ -18,29 +18,29 @@
 .tt-card h3{margin:0;color:#1A1A1A !important;text-transform:none;font-family:Poppins, sans-serif;font-weight:800;font-size:1.05rem;line-height:1.3;text-shadow:none}
 .tt-meta{margin:0;font-size:.88rem;color:#1A1A1A !important}
 .tt-meta a{color:#1A1A1A !important;font-weight:700;text-decoration:underline}
-.tt-views{display:inline-block;background:#FEF6EC;color:#1A1A1A !important;font-family:Poppins, sans-serif;font-size:.8rem;padding:2px 7px;margin-left:4px}
-.tt-media{position:relative;width:100%;background:#FEF6EC;border:2px solid #1A1A1A;overflow:hidden;aspect-ratio:9/16;max-height:720px}
+.tt-views{display:inline-block;background:#FFFFFF;color:#1A1A1A !important;font-family:Poppins, sans-serif;font-size:.8rem;padding:2px 7px;margin-left:4px}
+.tt-media{position:relative;width:100%;background:#FFFFFF;border:2px solid #1A1A1A;overflow:hidden;aspect-ratio:9/16;max-height:720px}
 .tt-media.is-loaded{aspect-ratio:auto;min-height:560px;background:#FFFFFF}
 .tt-poster{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;text-decoration:none !important}
 .tt-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tt-play{position:relative;z-index:1;margin:0 0 18px;background:#E66455;color:#1A1A1A !important;font-family:Poppins, sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:9px 16px;border:2px solid #1A1A1A;font-size:1rem}
 .tt-media blockquote.tiktok-embed{margin:0 auto !important;max-width:100% !important;min-width:0 !important}
 .tt-media iframe{max-width:100% !important}
-.tt-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;text-decoration:none !important;background:#FEF6EC}
+.tt-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;text-align:center;text-decoration:none !important;background:#FFFFFF}
 .tt-fallback img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}
-.tt-fallback span{position:relative;z-index:1;margin:0 12px 18px;background:#FEF6EC;color:#1A1A1A !important;font-weight:800;padding:9px 14px;border:2px solid #1A1A1A}
+.tt-fallback span{position:relative;z-index:1;margin:0 12px 18px;background:#FFFFFF;color:#1A1A1A !important;font-weight:800;padding:9px 14px;border:2px solid #1A1A1A}
 .tt-share{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:auto}
 .tt-share .lbl{font-family:Poppins, sans-serif;font-size:.82rem;color:#1A1A1A !important;margin-right:2px}
-.tt-share a,.tt-share button{font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#FEF6EC;color:#1A1A1A !important;border:2px solid #1A1A1A;padding:5px 9px;text-decoration:none !important;line-height:1.2}
+.tt-share a,.tt-share button{font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;background:#FFFFFF;color:#1A1A1A !important;border:2px solid #1A1A1A;padding:5px 9px;text-decoration:none !important;line-height:1.2}
 .tt-share a:hover,.tt-share button:hover{background:#E66455;border-color:#E66455}
 .tt-share button.copied{background:#E66455}
 .tt-promo{display:grid;gap:16px;grid-template-columns:1fr;margin:10px 0}
 @media(min-width:760px){.tt-promo{grid-template-columns:1fr 1fr}}
-.tt-promo .p{background:#FEF6EC;color:#1A1A1A;border:3px solid #1A1A1A;box-shadow:6px 6px 0 #1A1A1A;padding:18px}
+.tt-promo .p{background:#FFFFFF;color:#1A1A1A;border:3px solid #1A1A1A;box-shadow:6px 6px 0 #1A1A1A;padding:18px}
 .tt-promo h3{margin:0 0 6px;color:#1A1A1A !important;font-family:Poppins, sans-serif;font-weight:400;font-size:1.6rem;text-shadow:none}
 .tt-promo p{color:#1A1A1A !important;margin:0 0 12px}
 .tt-page-share{margin-top:14px}
-.tt-media.is-player{aspect-ratio:9/16;max-height:740px;background:#FEF6EC}
+.tt-media.is-player{aspect-ratio:9/16;max-height:740px;background:#FFFFFF}
 .tt-media.is-player iframe{position:absolute;inset:0;width:100% !important;height:100%;border:0}
 html body .hero .wrap {display:block !important}
 html body .hero .wrap.center {text-align:center !important}

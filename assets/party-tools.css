@@ -1,7 +1,7 @@
 /* Shared layout for the in-browser party tools. Uses the site palette.
    Result cards beat the odd .paper rule that paints a near-black box. */
 #result.paper{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   background-image:none !important;
   color:#1A1A1A !important;
 }
@@ -26,19 +26,19 @@
   border-color:#1A1A1A !important;
 }
 #result .btn.alt{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   color:#1A1A1A !important;
   border-color:#1A1A1A !important;
 }
 .tool-page{color:#1A1A1A}
 .tool-page h1,.tool-page h2,.tool-page p,.tool-page li,.tool-page label{color:#1A1A1A}
-.q label{display:block;margin:8px 0;padding:12px;background:#FEF6EC;border:2px solid #1A1A1A;color:#1A1A1A;font-weight:700;cursor:pointer}
+.q label{display:block;margin:8px 0;padding:12px;background:#FFFFFF;border:2px solid #1A1A1A;color:#1A1A1A;font-weight:700;cursor:pointer}
 .q input{margin-right:8px}
-.q fieldset{border:2px solid #1A1A1A;background:#FEF6EC;margin:0 0 14px;padding:12px}
+.q fieldset{border:2px solid #1A1A1A;background:#FFFFFF;margin:0 0 14px;padding:12px}
 .q legend{font-weight:700;padding:0 6px}
 .door,.doc,.seal,.rules-card{border:2px solid #1A1A1A;background:#FFFFFF;color:#1A1A1A;padding:14px;margin:0 0 12px}
 .door h3,.doc h3{margin:0 0 6px}
-.door.locked{background:#FEF6EC}
+.door.locked{background:#FFFFFF}
 .name-btn{display:block;width:100%;text-align:left;margin:8px 0;min-height:48px}
 .rules-card ol,.rules-card ul{padding-left:1.2rem}
 @media (max-width:700px){

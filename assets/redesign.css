@@ -4,11 +4,11 @@
   --red:#E66455;
   --red-deep:#E66455;
   --red-on-dark:#E66455;
-  --bg:#FEF6EC;
-  --bg-2:#FEF6EC;
-  --bg-3:#FEF6EC;
+  --bg:#FFFFFF;
+  --bg-2:#FFFFFF;
+  --bg-3:#FFFFFF;
   --ink:#1A1A1A;
-  --paper:#FEF6EC;
+  --paper:#FFFFFF;
   --paper-2:#FFFFFF;
   --text:#1A1A1A;
   --text-dim:#1A1A1A;
@@ -16,17 +16,17 @@
   --font-display:Poppins, sans-serif;
   --font-accent:Poppins, sans-serif;
   /* Site-wide page backgrounds only. Option A (default): very faint cipher. */
-  --bg-dark-wash:#FEF6EC;
-  --bg-paper-wash:#FEF6EC;
+  --bg-dark-wash:#FFFFFF;
+  --bg-paper-wash:#FFFFFF;
   --bg-dark-pattern:none;
   --bg-paper-pattern:none;
   --bg-tile-size:480px 480px;
   --bg-dark-image:none;
   --bg-paper-image:none;
 }
-html{background:#FEF6EC}
+html{background:#FFFFFF}
 body{
-  background-color:#FEF6EC;
+  background-color:#FFFFFF;
   background-image:none;
   background-size:var(--bg-tile-size);
   background-repeat:repeat;
@@ -34,18 +34,18 @@ body{
   font-family:Poppins, sans-serif;
 }
 header.top{
-  background-color:#FEF6EC;
+  background-color:#FFFFFF;
   background-image:none;
   background-size:var(--bg-tile-size);
   background-repeat:repeat;
   border-bottom:3px solid #E66455;
   color:#1A1A1A;
 }
-.promo{background:#FEF6EC;color:#1A1A1A;border-bottom:1px solid #1A1A1A}
+.promo{background:#FFFFFF;color:#1A1A1A;border-bottom:1px solid #1A1A1A}
 .promo a{color:#1A1A1A;border-color:#E66455}
 h1,h2,h3,.v2-kicker{font-family:Poppins, sans-serif}
 .paper,.cork,.v2-cream,section.paper,section.cork{
-  background-color:#FEF6EC !important;
+  background-color:#FFFFFF !important;
   background-image:none !important;
   background-size:var(--bg-tile-size) !important;
   background-repeat:repeat !important;
@@ -97,7 +97,7 @@ nav.main .occasion-nav a{font-family:Poppins, sans-serif;font-size:.78rem;letter
 .v2-hero{
   position:relative;
   display:block;
-  background:#FEF6EC;
+  background:#FFFFFF;
   color:#1A1A1A;
   padding:0;
   border-bottom:3px solid #E66455;
@@ -132,24 +132,24 @@ nav.main a{display:inline-block;padding:8px 10px}
   padding:12px;text-decoration:none;color:#1A1A1A !important;background:#FFFFFF;
   border:2px solid #1A1A1A;box-shadow:4px 4px 0 #1A1A1A;min-height:100%;
 }
-.v2-tile img,.v2-door img{width:100%;height:140px;object-fit:cover;background:#FEF6EC}
+.v2-tile img,.v2-door img{width:100%;height:140px;object-fit:cover;background:#FFFFFF}
 .v2-tile h3,.v2-door h3{margin:0;font-size:1.35rem}
 .v2-tile p,.v2-door p{margin:0;color:#1A1A1A}
 .v2-price{color:#167E87 !important;font-family:Poppins, sans-serif;letter-spacing:.04em}
 .v2-section{padding:36px 0}
 .v2-section h2{font-size:clamp(2rem,4vw,3rem);text-transform:uppercase;margin:0 0 8px}
 .v2-quotes{display:grid;gap:12px;margin:16px 0}
-.v2-quotes blockquote{margin:0;padding:12px 14px;border-left:4px solid #E66455;background:#FEF6EC}
+.v2-quotes blockquote{margin:0;padding:12px 14px;border-left:4px solid #E66455;background:#FFFFFF}
 .v2-quotes cite{display:block;margin-top:6px;font-style:normal;font-size:.85rem}
 .v2-includes{margin:8px 0 0;padding-left:1.1em}
 .v2-compare{grid-template-columns:1fr 1fr;margin-top:16px}
-.v2-compare article{padding:16px;border:2px solid #1A1A1A;background:#FEF6EC;color:#1A1A1A}
+.v2-compare article{padding:16px;border:2px solid #1A1A1A;background:#FFFFFF;color:#1A1A1A}
 .v2-compare h3{margin-top:0}
 .v2-banner{width:100%;height:auto;display:block;border-bottom:3px solid #E66455}
 .dossier{display:grid;grid-template-columns:minmax(180px,280px) 1fr;gap:22px;align-items:start}
-.meter{height:14px;background:#FEF6EC;border:2px solid #1A1A1A;margin:8px 0}
+.meter{height:14px;background:#FFFFFF;border:2px solid #1A1A1A;margin:8px 0}
 .meter span{display:block;height:100%;background:#E66455}
-.party-box{border:2px dashed #1A1A1A;padding:14px;background:#FEF6EC}
+.party-box{border:2px dashed #1A1A1A;padding:14px;background:#FFFFFF}
 .meme-lab{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
 .meme-card{background:#FFFFFF;color:#1A1A1A;border:2px solid #1A1A1A;padding:10px}
 .meme-card img{width:100%;height:auto}
@@ -180,7 +180,7 @@ img.meme-full{
   aspect-ratio:auto !important;
   object-fit:contain !important;
   margin:12px auto;
-  background:#FEF6EC;
+  background:#FFFFFF;
   border:2px solid #1A1A1A;
 }
 #meme-share-note,
@@ -188,14 +188,14 @@ img.meme-full{
 .black #meme-share-note{
   color:#1A1A1A !important;
   font-weight:700;
-  background:#FEF6EC;
+  background:#FFFFFF;
   border:2px solid #1A1A1A;
   padding:10px 12px;
   margin:12px 0 0;
 }
 .maker input,.maker select{width:100%;padding:10px;border:2px solid #1A1A1A;font:inherit;background:#FFFFFF}
 .finder-bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
-.finder-bar button{font:inherit;cursor:pointer;background:#FEF6EC;border:2px solid #1A1A1A;padding:8px 12px;min-height:44px}
+.finder-bar button{font:inherit;cursor:pointer;background:#FFFFFF;border:2px solid #1A1A1A;padding:8px 12px;min-height:44px}
 .finder-bar button[aria-pressed=true]{background:#E66455;color:#1A1A1A}
 .legacy-sunset{display:none !important}
 @media(max-width:800px){
@@ -212,7 +212,7 @@ img.meme-full{
 .folder p,.folder li,.folder h1,.folder h2,.folder h3,.folder .sub{color:#1A1A1A !important}
 .folder a:not(.btn){color:#E66455 !important}
 .hero,.black,.holiday-banner,.promo,header.top{
-  background-color:#FEF6EC !important;
+  background-color:#FFFFFF !important;
   background-image:none !important;
   background-size:var(--bg-tile-size) !important;
   background-repeat:repeat !important;
@@ -238,7 +238,7 @@ img.meme-full{
   aspect-ratio:1 !important;
   object-fit:contain !important;
   object-position:center !important;
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   padding:8px !important;
   border:14px solid #1A1A1A !important;
   box-shadow:0 0 0 2px #1A1A1A, 4px 6px 0 rgba(26,26,26,0.18) !important;
@@ -249,7 +249,7 @@ img.v2-banner.share-hero{
   aspect-ratio:auto !important;
   object-fit:contain !important;
   object-position:center !important;
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
 }
 html{scroll-padding-top:140px}
 #conspiraparty-party-kit,
@@ -281,7 +281,7 @@ html{scroll-padding-top:140px}
   content:"";
   position:absolute;top:-12px;left:50%;
   width:64px;height:18px;
-  background:#FEF6EC;
+  background:#FFFFFF;
   border:1px solid rgba(26,26,26,0.28);
   transform:translateX(-50%) rotate(-3deg);
   z-index:3;pointer-events:none;
@@ -459,7 +459,7 @@ img.card-stamp{
   aspect-ratio:2400/1000;
   object-fit:contain;
   object-position:center center;
-  background:#FEF6EC;
+  background:#FFFFFF;
 }
 .v2-hero .v2-hero-copy{
   position:absolute;
@@ -520,13 +520,13 @@ img.card-stamp{
 .free-card > p:not(.upsell):not(:has(.btn)){flex:1 1 auto}
 .kitgal img{
   width:100% !important;aspect-ratio:1 !important;object-fit:contain !important;
-  background:#FEF6EC !important;border:8px solid #1A1A1A !important;border-radius:0 !important;
+  background:#FFFFFF !important;border:8px solid #1A1A1A !important;border-radius:0 !important;
   box-shadow:0 0 0 2px #1A1A1A !important;
 }
 
 /* One sale bar: near-black bold type on cream, red rule. */
 .promo{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   background-image:none !important;
   color:#1A1A1A !important;
   border-bottom:3px solid #E66455 !important;
@@ -569,7 +569,7 @@ nav.main .nav-more ul{
   z-index:40;
   left:0;
   top:100%;
-  background:#FEF6EC;
+  background:#FFFFFF;
   color:#1A1A1A;
   border:2px solid #1A1A1A;
   min-width:320px;
@@ -590,7 +590,7 @@ nav.main .nav-more ul a:hover{text-decoration:underline}
   nav.main .nav-more ul{position:static;min-width:0;width:100%}
 }
 .print-sheet{
-  background:#FEF6EC;
+  background:#FFFFFF;
   color:#1A1A1A;
   border:2px solid #1A1A1A;
   padding:16px;
@@ -665,7 +665,7 @@ nav.main .nav-more ul a:hover{text-decoration:underline}
 }
 .topic-filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .topic-filters button{
-  background:#FEF6EC;
+  background:#FFFFFF;
   color:#1A1A1A;
   border:2px solid #1A1A1A;
   font-weight:700;
@@ -679,7 +679,7 @@ nav.main .nav-more ul a:hover{text-decoration:underline}
 /* Party supplies: cream paper, dark type. Beats the odd-paper dark band. */
 #party-supplies.paper,
 section.paper.keep-cream{
-  background-color:#FEF6EC !important;
+  background-color:#FFFFFF !important;
   background-image:none !important;
   background-size:var(--bg-tile-size) !important;
   background-repeat:repeat !important;
@@ -843,7 +843,7 @@ section.bundle-promo{
 html body .paper:nth-of-type(n),
 html body .cork:nth-of-type(n),
 html body fieldset.paper{
-  background-color:#FEF6EC !important;
+  background-color:#FFFFFF !important;
   background-image:none !important;
   background-size:var(--bg-tile-size) !important;
   background-repeat:repeat !important;
@@ -852,7 +852,7 @@ html body fieldset.paper{
 
 /* 2. Dark cards that sit on light bands become cream cards with dark bold text */
 html body .checklist>div{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   color:#1A1A1A !important;
   border:2px solid #1A1A1A !important;
   border-left:6px solid #E66455 !important;
@@ -860,7 +860,7 @@ html body .checklist>div{
 html body .checklist h3{color:#1A1A1A !important}
 html body .checklist ul,html body .checklist li{color:#1A1A1A !important}
 
-html body .kitlist li{background:#FEF6EC !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important}
+html body .kitlist li{background:#FFFFFF !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important}
 html body .kitlist li strong,html body .kitlist li .ic{color:#1A1A1A !important}
 html body .kitlist li small{color:#1A1A1A !important;opacity:1}
 
@@ -876,17 +876,17 @@ html body .faq summary,html body .faq details p,html body .faq details li,
 html body .plan-sheet .faq summary,html body .plan-sheet .faq details p{color:#1A1A1A !important;font-weight:800}
 html body .faq details a,html body .plan-sheet .faq details a{color:#167E87 !important;font-weight:800}
 
-html body article.entry{background:#FEF6EC !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important}
+html body article.entry{background:#FFFFFF !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important}
 html body article.entry h2,html body article.entry dd,html body article.entry p,html body article.entry li{color:#1A1A1A !important}
 html body article.entry dt{color:#167E87 !important}
 
-html body label.fg-check,html body .fg-check{background:#FEF6EC !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important}
+html body label.fg-check,html body .fg-check{background:#FFFFFF !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important}
 html body .fg-check span,html body .fg-check *{color:#1A1A1A !important}
 html body ul.fg-notes li{color:#1A1A1A !important}
 
 /* 3. Light callout boxes with light text -> cream box, dark text */
 html body .family-safe-box,html body .spicy-box{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   border:2px dashed #1A1A1A !important;
   color:#1A1A1A !important;
 }
@@ -900,7 +900,7 @@ html body .cork figure.card figcaption{color:#1A1A1A !important;font-weight:700}
 
 /* 5. Cream notes / cards inside dark .black bands kept cream text by .black p rules */
 html body .sk-note,html body .sk-note *{color:#1A1A1A !important}
-html body .sk-tag,html body .black .sk-tag,html body .hero .sk-tag{color:#1A1A1A !important;background:#FEF6EC !important}
+html body .sk-tag,html body .black .sk-tag,html body .hero .sk-tag{color:#1A1A1A !important;background:#FFFFFF !important}
 html body .sk-kind,html body .black .sk-kind{color:#1A1A1A !important}
 html body .sk-event,html body .sk-event p,html body .sk-event .when,
 html body .lw-card,html body .lw-card .meta,html body .lw-card .meta *,
@@ -925,10 +925,10 @@ html body .plan-sheet,html body section.plan-sheet,html body .thanks-sale,html b
 /* Meme Wall nav highlight */
 nav.main li.nav-memes a{background:#E66455 !important;color:#1A1A1A !important;border:2px solid #1A1A1A;border-radius:999px;padding:6px 12px !important;display:inline-flex;align-items:center;gap:6px;line-height:1.1}
 nav.main li.nav-memes a:hover,nav.main li.nav-memes a[aria-current=page]{background:#E66455 !important;color:#1A1A1A !important}
-nav.main li.nav-memes .nav-new{background:#FEF6EC;color:#167E87;font-family:Poppins, sans-serif;font-size:.68rem;letter-spacing:.08em;padding:2px 5px;border-radius:3px;line-height:1}
+nav.main li.nav-memes .nav-new{background:#FFFFFF;color:#167E87;font-family:Poppins, sans-serif;font-size:.68rem;letter-spacing:.08em;padding:2px 5px;border-radius:3px;line-height:1}
 
 /* Homepage Meme Wall feature */
-.mw-feature{background:#FEF6EC;color:#1A1A1A;padding:46px 0 50px;border-top:6px solid #E66455;border-bottom:6px solid #E66455;text-align:center}
+.mw-feature{background:#FFFFFF;color:#1A1A1A;padding:46px 0 50px;border-top:6px solid #E66455;border-bottom:6px solid #E66455;text-align:center}
 .mw-feature .mw-feature-kicker{font-family:Poppins, sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#1A1A1A !important;margin:0 0 6px}
 .mw-feature .mw-feature-kicker .nav-new{background:#E66455;color:#1A1A1A;font-family:Poppins, sans-serif;font-size:.8rem;padding:2px 7px;border-radius:3px;margin-left:6px}
 .mw-feature h2{font-family:Poppins, sans-serif;font-weight:400;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1;color:#1A1A1A !important;margin:0 0 10px;letter-spacing:.02em}
@@ -938,13 +938,13 @@ nav.main li.nav-memes .nav-new{background:#FEF6EC;color:#167E87;font-family:Popp
 .mw-feature-card{display:block;background:#FFFFFF;border:3px solid #1A1A1A;box-shadow:6px 6px 0 #1A1A1A;text-decoration:none !important;transform:rotate(-1.2deg);transition:transform .15s}
 .mw-feature-card:nth-child(even){transform:rotate(1.4deg)}
 .mw-feature-card:hover{transform:rotate(0) scale(1.02)}
-.mw-feature-card img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#FEF6EC}
+.mw-feature-card img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;background:#FFFFFF}
 .mw-feature-card span{display:block;padding:7px 6px;font-family:Poppins, sans-serif;font-weight:700;color:#1A1A1A;font-size:.9rem}
 .mw-feature-cta{margin:26px 0 0;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;align-items:center}
 .mw-feature-cta .btn.big{font-size:1.25rem;padding:16px 28px}
 
 /* Meme Wall callout */
-.mw-callout{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:#FEF6EC;color:#1A1A1A;border:3px solid #E66455;box-shadow:6px 6px 0 #1A1A1A;padding:18px 22px;margin:26px auto;max-width:920px;text-align:left}
+.mw-callout{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;background:#FFFFFF;color:#1A1A1A;border:3px solid #E66455;box-shadow:6px 6px 0 #1A1A1A;padding:18px 22px;margin:26px auto;max-width:920px;text-align:left}
 .mw-callout p{margin:0;color:#1A1A1A !important;font-weight:700;line-height:1.45}
 .mw-callout strong{display:block;font-family:Poppins, sans-serif;font-weight:400;font-size:1.6rem;letter-spacing:.03em;color:#1A1A1A !important}
 .mw-callout .btn{background:#E66455;color:#FFFFFF !important;border-color:#1A1A1A}

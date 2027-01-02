@@ -1,6 +1,6 @@
 /* Q & Anons hub and reusable Anon Starter Pack signup */
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-section {
- background:#FEF6EC !important;color:#1A1A1A !important;padding:48px 0 !important;margin:0 !important;border:0 !important;
+ background:#FFFFFF !important;color:#1A1A1A !important;padding:48px 0 !important;margin:0 !important;border:0 !important;
 }
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-section *,
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-signup *,
@@ -9,7 +9,7 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-signup,
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-signup *,
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-hero {box-sizing:border-box;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-hero {
- display:block;padding:36px 0 44px !important;background:#FEF6EC !important;
+ display:block;padding:36px 0 44px !important;background:#FFFFFF !important;
 }
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-hero-grid {
  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"head signup" "art signup";gap:12px 40px;align-items:center;
@@ -43,7 +43,7 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-signup for
 }
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-signup input[type=email] {
  display:block;order:1;width:100% !important;min-width:0 !important;max-width:100% !important;min-height:48px;margin:0 !important;padding:10px 14px !important;
- background:#FEF6EC !important;color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;border:2px solid #1A1A1A !important;border-radius:10px !important;font-size:16px !important;
+ background:#FFFFFF !important;color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A !important;border:2px solid #1A1A1A !important;border-radius:10px !important;font-size:16px !important;
 }
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-signup .ah-submit{order:2;width:100%;margin:0 !important;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-signup p.ah-consent{order:3;font-size:.78rem !important;font-weight:400 !important;line-height:1.4 !important;width:100%;}
@@ -74,7 +74,7 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-card{grid-
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-grid .ah-card:nth-child(n+4){grid-column:span 3;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-card-art{height:210px;display:flex;align-items:center;justify-content:center;border-radius:12px;padding:12px;background:#65B5E4;box-sizing:border-box;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-card:nth-child(3n+2) .ah-card-art{background:#FED43B;}
-html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-card:nth-child(3n) .ah-card-art{background:#FEF6EC;}
+html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-card:nth-child(3n) .ah-card-art{background:#FFFFFF;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-card-art img{width:100%;height:100%;object-fit:contain;margin:0 !important;box-shadow:none !important;border-radius:8px;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-card p{margin:0 !important;line-height:1.5;flex:1;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-card h3{margin:4px 0 0 !important;}
@@ -84,7 +84,7 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-inside{dis
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-inside li{padding:18px;background:#fff;border:2px solid #1A1A1A;border-radius:14px;line-height:1.5;margin:0;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-inside strong{display:block;font-weight:700;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-reading{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;padding-left:22px;line-height:1.5;}
-html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-offer{padding:30px 20px 45px !important;background:#FEF6EC !important;}
+html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-offer{padding:30px 20px 45px !important;background:#FFFFFF !important;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-compact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 26px;align-items:center;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-compact form{margin-top:0 !important;grid-column:2;grid-row:1;}
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] main .ah-compact>div{grid-column:1;grid-row:1;}

@@ -24,7 +24,7 @@ html body .cp-letter-gang img {
 }
 .cp-letter-gang-footer { width: 600px; max-width: 90%; }
 .cp-letter-gang-story-footer {
-  background: #FEF6EC;
+  background: #FFFFFF;
   padding: 20px 24px;
   text-align: center;
 }
@@ -83,7 +83,7 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"].cp-home main #kit .
 }
 
 /* Weird Map: cream doodle field map (Jan 1 cleanup) */
-html#hf-site body[data-brand="doodles"] .map-wrap svg{background:#FEF6EC;border:3px solid #1A1A1A;border-radius:22px}
+html#hf-site body[data-brand="doodles"] .map-wrap svg{background:#FFFFFF;border:3px solid #1A1A1A;border-radius:22px}
 html#hf-site body[data-brand="doodles"] .map-pin{fill:#E66455;stroke:#1A1A1A;stroke-width:3.5;transition:fill .15s ease}
 html#hf-site body[data-brand="doodles"] .map-pin:hover,html#hf-site body[data-brand="doodles"] .map-pin:focus{fill:#FED43B;stroke:#1A1A1A;outline:none}
 html#hf-site body[data-brand="doodles"] .map-pin:focus-visible{stroke:#167E87;stroke-width:6}

@@ -1,0 +1,10 @@
+/* White pages with soft sky-blue alternating content sections. */
+:root{--sky-soft:#F0FAFF}
+@media screen {
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body main [data-cp-band="white"],html:not(#hf-site):root body main [data-cp-band="white"]{background-color:#FFFFFF!important}
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body main [data-cp-band="blue"],html:not(#hf-site):root body main [data-cp-band="blue"]{background-color:#F0FAFF!important}
+html#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site#hf-site:root body main [data-cp-note="blue"],html:not(#hf-site):root body main [data-cp-note="blue"]{background-color:#F0FAFF!important;border-radius:12px;padding:10px 14px}
+}
+@media print{
+main [data-cp-band],main [data-cp-note]{background-color:#FFFFFF!important}
+}

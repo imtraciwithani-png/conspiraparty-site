@@ -1,7 +1,7 @@
 /* Classic Dark Dossier (Option A, approved by Traci Dec 19, 2026).
    Scoped to body.theme-dark-dossier (index.html + party-kits.html only). */
 html body.theme-dark-dossier{
-  background-color:#FEF6EC !important;
+  background-color:#FFFFFF !important;
   background-image:none !important;
   background-size:480px 480px !important;
   background-repeat:repeat !important;
@@ -15,14 +15,14 @@ html body.theme-dark-dossier section.paper:nth-of-type(n),
 html body.theme-dark-dossier .v2-cream,
 html body.theme-dark-dossier section.black,
 html body.theme-dark-dossier footer{
-  background-color:#FEF6EC !important;
+  background-color:#FFFFFF !important;
   background-image:none !important;
   background-size:480px 480px !important;
   background-repeat:repeat !important;
   color:#1A1A1A !important;
 }
 html body.theme-dark-dossier main > section.v2-hero{
-  background-color:#FEF6EC !important;
+  background-color:#FFFFFF !important;
   background-image:none !important;
 }
 html body.theme-dark-dossier main section h1,
@@ -62,7 +62,7 @@ html body.theme-dark-dossier blockquote,
 html body.theme-dark-dossier .checklist>div,
 html body.theme-dark-dossier .faq details,
 html body.theme-dark-dossier .bundle-promo{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   background-image:none !important;
   border:2px solid #1A1A1A !important;
   color:#1A1A1A !important;
@@ -107,15 +107,15 @@ html body.theme-dark-dossier main .card p{
 html body.theme-dark-dossier .peek-zoom .peek-x{color:#1A1A1A !important}
 
 /* Firefly rotating party banner (party-kits.html) */
-.v2-banner-rotator{position:relative;display:block;width:100%;background:#FEF6EC;border-top:3px solid #E66455;border-bottom:3px solid #E66455;cursor:pointer;overflow:hidden;outline-offset:-4px}
-.v2-banner-rotator-stage{position:relative;width:100%;aspect-ratio:1344/768;background:#FEF6EC}
-.v2-banner-rotator .v2-banner-slide{position:absolute;inset:0;width:100% !important;height:100% !important;object-fit:cover !important;object-position:center !important;opacity:0;transition:opacity .9s ease-in-out;pointer-events:none;display:block;margin:0;border:0;padding:0;background:#FEF6EC}
+.v2-banner-rotator{position:relative;display:block;width:100%;background:#FFFFFF;border-top:3px solid #E66455;border-bottom:3px solid #E66455;cursor:pointer;overflow:hidden;outline-offset:-4px}
+.v2-banner-rotator-stage{position:relative;width:100%;aspect-ratio:1344/768;background:#FFFFFF}
+.v2-banner-rotator .v2-banner-slide{position:absolute;inset:0;width:100% !important;height:100% !important;object-fit:cover !important;object-position:center !important;opacity:0;transition:opacity .9s ease-in-out;pointer-events:none;display:block;margin:0;border:0;padding:0;background:#FFFFFF}
 .v2-banner-rotator .v2-banner-slide.is-active{opacity:1}
-.v2-banner-dots{position:absolute;left:14px;bottom:12px;display:flex;gap:8px;padding:7px 10px;background:#FEF6EC;border:1px solid #1A1A1A;border-radius:999px;z-index:3}
+.v2-banner-dots{position:absolute;left:14px;bottom:12px;display:flex;gap:8px;padding:7px 10px;background:#FFFFFF;border:1px solid #1A1A1A;border-radius:999px;z-index:3}
 .v2-banner-dot{width:12px;height:12px;min-width:12px;min-height:12px;padding:0;border-radius:50%;border:2px solid #1A1A1A;background:transparent;cursor:pointer}
 .v2-banner-dot.is-active{background:#E66455;border-color:#E66455}
 .v2-banner-dot:focus-visible,.v2-banner-next:focus-visible{outline:2px solid #1A1A1A;outline-offset:2px}
-.v2-banner-next{position:absolute;right:14px;bottom:12px;z-index:3;font-family:Poppins, sans-serif;font-size:.9rem;letter-spacing:.04em;color:#1A1A1A;background:#FEF6EC;border:1px solid #1A1A1A;border-radius:999px;padding:7px 14px;cursor:pointer;line-height:1.2}
+.v2-banner-next{position:absolute;right:14px;bottom:12px;z-index:3;font-family:Poppins, sans-serif;font-size:.9rem;letter-spacing:.04em;color:#1A1A1A;background:#FFFFFF;border:1px solid #1A1A1A;border-radius:999px;padding:7px 14px;cursor:pointer;line-height:1.2}
 .v2-banner-next:hover{background:#E66455;border-color:#E66455;color:#1A1A1A}
 @media (max-width:600px){
   .v2-banner-dots{left:8px;bottom:8px;gap:6px;padding:6px 8px}
@@ -126,7 +126,7 @@ html body.theme-dark-dossier .peek-zoom .peek-x{color:#1A1A1A !important}
   .v2-banner-rotator .v2-banner-slide{transition:none}
 }
 /* Seasonal kits kept for next year (party-kits.html) */
-html body.theme-dark-dossier .v2-seasonal{margin:26px 0 6px;border:2px dashed #1A1A1A;padding:12px 16px;background:#FEF6EC;color:#1A1A1A}
+html body.theme-dark-dossier .v2-seasonal{margin:26px 0 6px;border:2px dashed #1A1A1A;padding:12px 16px;background:#FFFFFF;color:#1A1A1A}
 html body.theme-dark-dossier .v2-seasonal>summary{cursor:pointer;font-weight:800;color:#1A1A1A !important;font-size:1.05rem;padding:6px 0}
 html body.theme-dark-dossier .v2-seasonal .lead{color:#1A1A1A !important}
 html body.theme-dark-dossier .v2-seasonal .v2-tiles{margin-top:12px}
@@ -138,7 +138,7 @@ html body.theme-dark-dossier .v2-seasonal .v2-tiles{margin-top:12px}
 
 /* "Host a party in 3 steps": lighter charcoal cards, visible border, red top bar, bold red number badges. */
 html body.theme-dark-dossier .steps li{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   background-image:none !important;
   border:1px solid rgba(26,26,26,0.28) !important;
   border-top:4px solid #E66455 !important;

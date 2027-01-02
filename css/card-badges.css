@@ -37,7 +37,7 @@ html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] #free-booth-props >
   pointer-events:none !important;
 }
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] .card:nth-child(even) > img.card-stamp:not([src*="/img/brand/eye-"]){
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
 }
 /* The eye image already contains its own sky fill and coral ring. */
 html#hf-site#hf-site#hf-site:root body[data-brand="doodles"] .card > img.card-stamp[src*="/img/brand/eye-"],

@@ -18,7 +18,7 @@
   margin:0 auto 14px;
 }
 .rh-mission{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   color:#1A1A1A !important;
   border:3px solid #1A1A1A;
   border-left:6px solid #E66455;
@@ -32,7 +32,7 @@
 .rh-mission strong{color:#1A1A1A !important}
 
 .rh-how{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   color:#1A1A1A !important;
   border:3px solid #1A1A1A;
   box-shadow:6px 6px 0 #1A1A1A;
@@ -59,7 +59,7 @@
   margin:0 0 14px;
 }
 .rh-toolbar .btn{
-  background:#FEF6EC !important;color:#FFFFFF !important;border:2px solid #1A1A1A !important;
+  background:#FFFFFF !important;color:#FFFFFF !important;border:2px solid #1A1A1A !important;
   font-weight:700;
 }
 .rh-toolbar .btn.is-on,
@@ -171,7 +171,7 @@
 
 /* Panel */
 .rh-panel{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   color:#1A1A1A !important;
   border:3px solid #1A1A1A;
   box-shadow:6px 6px 0 #1A1A1A;
@@ -203,7 +203,7 @@
 .rh-panel a:not(.btn){color:#1A1A1A !important;text-decoration:underline;text-underline-offset:3px}
 .rh-panel a:not(.btn):hover{color:#E66455 !important}
 .rh-panel .btn{
-  background:#FEF6EC !important;color:#FFFFFF !important;border:2px solid #1A1A1A !important;
+  background:#FFFFFF !important;color:#FFFFFF !important;border:2px solid #1A1A1A !important;
   margin:4px 6px 4px 0;
 }
 .rh-panel .btn:hover{background:#E66455 !important;border-color:#E66455 !important}
@@ -231,7 +231,7 @@
 }
 
 .rh-break{
-  background:#FEF6EC !important;
+  background:#FFFFFF !important;
   border:2px solid #1A1A1A;
   padding:10px 12px;
   margin:10px 0;
@@ -254,7 +254,7 @@
 }
 
 .rh-antisem{
-  background:#FEF6EC !important;color:#1A1A1A !important;
+  background:#FFFFFF !important;color:#1A1A1A !important;
   border:2px solid #1A1A1A;padding:10px 12px;margin:10px 0;font-size:.95rem;
 }
 
@@ -264,7 +264,7 @@
 }
 .rh-list button{
   text-align:left;
-  background:#FEF6EC !important;color:#1A1A1A !important;
+  background:#FFFFFF !important;color:#1A1A1A !important;
   border:3px solid #1A1A1A;box-shadow:4px 4px 0 #1A1A1A;
   padding:12px 14px;font-size:1.05rem;font-weight:700;
   cursor:pointer;
@@ -275,7 +275,7 @@
   display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:20px 0 8px;
 }
 .rh-related a{
-  background:#FEF6EC !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important;
+  background:#FFFFFF !important;color:#1A1A1A !important;border:2px solid #1A1A1A !important;
   padding:8px 12px;text-decoration:none !important;font-weight:700;font-size:.9rem;
 }
 .rh-related a:hover{background:#E66455 !important;border-color:#E66455 !important;color:#1A1A1A !important}
@@ -293,9 +293,9 @@
   display:inline-block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;
   font-weight:700;padding:2px 7px;border:2px solid #1A1A1A;margin-right:6px;background:#FFFFFF;color:#1A1A1A !important;
 }
-.rh-kind-mainstream{background:#FEF6EC}
-.rh-kind-independent{background:#FEF6EC}
-.rh-kind-believers{background:#FEF6EC;border-color:#E66455;color:#167E87 !important}
+.rh-kind-mainstream{background:#FFFFFF}
+.rh-kind-independent{background:#FFFFFF}
+.rh-kind-believers{background:#FFFFFF;border-color:#E66455;color:#167E87 !important}
 
 
 /* Affiliate dig-deeper hints — quiet, not salesy */
@@ -303,7 +303,7 @@
   margin:16px 0 10px;
   padding:12px 14px;
   border:1px dashed #1A1A1A;
-  background:#FEF6EC;
+  background:#FFFFFF;
   border-radius:6px;
 }
 .rh-aff-label{

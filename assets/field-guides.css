@@ -7,7 +7,7 @@
 .fg-checklist{display:flex;flex-direction:column;gap:8px}
 .fg-check{
   display:flex;gap:12px;align-items:flex-start;
-  background:#FEF6EC;border:1px solid rgba(26,26,26,0.28);
+  background:#FFFFFF;border:1px solid rgba(26,26,26,0.28);
   padding:12px 14px;border-radius:6px;cursor:pointer;
   font-size:.95rem;line-height:1.35;
 }
@@ -17,7 +17,7 @@
 .fg-progress{margin-top:16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;color:#1A1A1A}
 .fg-spots{display:grid;gap:14px;margin-top:18px}
 @media(min-width:720px){.fg-spots{grid-template-columns:1fr 1fr}}
-.fg-spot{background:#FEF6EC;border:1px solid rgba(26,26,26,0.28);padding:16px 18px;border-radius:6px}
+.fg-spot{background:#FFFFFF;border:1px solid rgba(26,26,26,0.28);padding:16px 18px;border-radius:6px}
 .fg-spot h3{margin:0 0 8px;font-family:Poppins, sans-serif;letter-spacing:.02em;font-size:1.15rem}
 .fg-spot p{margin:0;color:#1A1A1A;font-size:.92rem}
 .fg-notes{margin:12px 0 0;padding-left:1.1em;color:#1A1A1A}
@@ -26,7 +26,7 @@
   margin:16px 0 0;padding:12px 14px;border:1px solid #E66455;
   background:rgba(230,100,85,0.12);border-radius:6px;font-size:.92rem;
 }
-.fg-grid .fg-card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:#FEF6EC}
+.fg-grid .fg-card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;background:#FFFFFF}
 .fg-card .btn.sm{margin-top:10px;display:inline-flex}
 @media(max-width:720px){
   .fg-page .share-native{display:inline-flex}
@@ -43,7 +43,7 @@
   margin:28px 0 8px;
   padding:16px 18px;
   border:1px dashed #1A1A1A;
-  background:#FEF6EC;
+  background:#FFFFFF;
   border-radius:8px;
 }
 .aff-dig h2, .aff-dig .aff-label{

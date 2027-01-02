@@ -15,7 +15,7 @@ html body:is(.theme-dark-dossier,.cp-playful) .pl-bubble,
 html body:is(.theme-dark-dossier,.cp-playful) main section .pl .pl-bubble,
 html body:is(.theme-dark-dossier,.cp-playful) footer .pl .pl-bubble{
  position:relative;display:inline-block;max-width:100%;
- padding:9px 16px 8px;background-color:#FEF6EC;
+ padding:9px 16px 8px;background-color:#FFFFFF;
  background-image:none;
  background-size:5px 5px;
  color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A;
@@ -27,11 +27,11 @@ html body:is(.theme-dark-dossier,.cp-playful) footer .pl .pl-bubble{
 }
 html body:is(.theme-dark-dossier,.cp-playful) .pl-bubble::after{
  content:"";position:absolute;left:24px;bottom:-11px;width:17px;height:13px;
- background:#FEF6EC;clip-path:polygon(0 0,100% 0,20% 100%);
+ background:#FFFFFF;clip-path:polygon(0 0,100% 0,20% 100%);
 }
 html body:is(.theme-dark-dossier,.cp-playful) .pl-bubble::before{
  content:"";position:absolute;left:22px;bottom:-15px;width:23px;height:18px;
- background:#FEF6EC;clip-path:polygon(0 0,100% 0,22% 100%);
+ background:#FFFFFF;clip-path:polygon(0 0,100% 0,22% 100%);
 }
 html body:is(.theme-dark-dossier,.cp-playful) .pl .pl-bubble.up::after,
 html body:is(.theme-dark-dossier,.cp-playful) .pl .pl-bubble.up::before{transform:scaleY(-1);top:-11px;bottom:auto}
@@ -41,7 +41,7 @@ html body:is(.theme-dark-dossier,.cp-playful) .pl-stamp,
 html body:is(.theme-dark-dossier,.cp-playful) main section .pl .pl-stamp,
 html body:is(.theme-dark-dossier,.cp-playful) footer .pl .pl-stamp{
  display:inline-block;padding:6px 11px 5px;
- background:#FEF6EC;
+ background:#FFFFFF;
  color:#167E87 !important;-webkit-text-fill-color:#167E87;
  border:3px double #E66455;outline:1px solid #1A1A1A;outline-offset:-6px;
  border-radius:3px;box-shadow:2px 3px 0 rgba(26,26,26,0.18);
@@ -99,7 +99,7 @@ html body.cp-home main > section#kit .pl-hero-topstamp{
 html body:is(.theme-dark-dossier,.cp-playful) .pl-file{
  display:flex;align-items:center;justify-content:center;gap:14px;
  max-width:720px;margin:18px auto 22px;padding:15px 18px 12px;
- background-color:#FEF6EC;
+ background-color:#FFFFFF;
  background-image:none;
  background-size:8px 8px,100% 100%;
  border:2px solid #1A1A1A;box-shadow:4px 4px 0 #1A1A1A;
@@ -107,7 +107,7 @@ html body:is(.theme-dark-dossier,.cp-playful) .pl-file{
 }
 html body:is(.theme-dark-dossier,.cp-playful) .pl-file::before{
  content:attr(data-tab);position:absolute;left:16px;top:-23px;
- padding:3px 13px 2px;background:#FEF6EC;border:2px solid #1A1A1A;border-bottom:0;
+ padding:3px 13px 2px;background:#FFFFFF;border:2px solid #1A1A1A;border-bottom:0;
  border-radius:5px 5px 0 0;color:#1A1A1A;-webkit-text-fill-color:#1A1A1A;
  font-family:Poppins, sans-serif;font-size:12px;line-height:1.3;letter-spacing:.08em;
  text-transform:uppercase;
@@ -325,7 +325,7 @@ html body footer .cp-doodle{
  line-height:1 !important;letter-spacing:.03em !important;text-transform:uppercase;
  text-shadow:none !important;
  color:#167E87 !important;-webkit-text-fill-color:#167E87 !important;
- background:#FEF6EC !important;border:2px solid #E66455;
+ background:#FFFFFF !important;border:2px solid #E66455;
  padding:3px 7px;margin:0 6px;transform:rotate(-3deg);
  pointer-events:none;white-space:nowrap;
 }
@@ -356,7 +356,7 @@ html body.cp-home main section#signup h2{
 html body .pl-intro{
  display:flex;align-items:center;justify-content:center;gap:16px;
  max-width:1040px;margin:0 auto 8px;padding:10px 16px;
- background-color:#FEF6EC;
+ background-color:#FFFFFF;
  background-image:none;
  background-size:9px 9px;
  border:2px solid #1A1A1A;box-shadow:4px 4px 0 #1A1A1A;
@@ -651,7 +651,7 @@ html body.cp-playful-extra main .plx{
 html body.cp-playful-extra main .plx-intro{
  width:calc(100% - 6px);max-width:1040px;min-height:108px;
  padding:4px 20px 4px 12px;
- background-color:#FEF6EC;
+ background-color:#FFFFFF;
  background-image:none;
  background-size:7px 7px;
  border:2px solid #1A1A1A;border-top:5px solid #E66455;
@@ -674,7 +674,7 @@ html body.cp-playful-extra .plx .plx-mascot{
 html body.cp-playful-extra main .plx .plx-bubble{
  display:inline-block;position:relative;flex:0 1 auto;min-width:0;
  padding:10px 18px;margin:4px 4px 4px 8px;
- background:#FEF6EC;color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A;
+ background:#FFFFFF;color:#1A1A1A !important;-webkit-text-fill-color:#1A1A1A;
  border:2px solid #1A1A1A;border-radius:22px 18px 23px 17px;
  box-shadow:2px 3px 0 #1A1A1A;
  font-family:Poppins, sans-serif;
@@ -703,7 +703,7 @@ html body.cp-playful-extra .plx .plx-icon{
 }
 html body.cp-playful-extra main .plx .plx-stamp{
  display:inline-block;flex:none;max-width:100%;margin:4px;
- padding:8px 12px 6px;background:#FEF6EC;
+ padding:8px 12px 6px;background:#FFFFFF;
  color:#167E87 !important;-webkit-text-fill-color:#167E87;
  border:3px double #E66455;border-radius:3px;
  box-shadow:2px 3px 0 rgba(26,26,26,0.18);
